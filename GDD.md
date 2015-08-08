@@ -259,6 +259,3 @@ Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
 
 *Filmes, livros, jogos e qualquer coisa que tenha ajudado no desenvolvimento.*
 
--------------------------------
-
-*Ao completar a lista, seguir formatação original*
