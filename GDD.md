@@ -1,0 +1,264 @@
+#DOCUMENTO de GAME DESIGN#
+
+Aqui é o GDD reunido, e deve-se criar uma tarefa pra cada ponto, e postar o link aqui. Nem todas as tarefas são do setor 'Game Design', mas o resumo ficara nesse Board. Muitas das tarefas são interdependentes.
+
+#VISÃO GERAL DO JOGO#
+
+##High Concept (síntese)##
+
+*Frase que sintetiza do que se trata seu jogo, fala um pouco do enredo e um pouco do game play. Fazendo esse exercício de tentar resumir seu jogo a uma única frase pode se ter uma melhor noção do que realmente é importante em seu jogo.*
+
+**O jogador controla um namorado que pede a mão de sua amada em casamento para o sogro, que só aceitara o casamento se o namorado provar seu amor fazendo os desafios propostos.**
+
+Card: https://trello.com/c/pkgsZchW/6-highconcept
+
+##Resumo da narrativa##
+
+*Breve resumo do que vai acontecer dento do jogo, a história, a ação do ponto de vista de dentro do jogo.*
+
+Card: 
+
+##Resumo do Game Play##
+
+*Explique como é o game play de seu jogo, qual o gênero ele melhor se encaixa e qualquer elemento que ajude a entender a jogabilidade do jogo.*
+
+Discussões: https://trello.com/c/xgHWXOZL/2-jogabilidade
+
+Card: https://trello.com/c/Ng5cgQl1/7-gameplay
+
+##Concorrentes/Referências##
+
+*Quais jogos tem relação com o jogo que esta sendo desenvolvido, seja no game play ou direção de arte.*
+
+##Diferencial##
+
+*Qual maior atrativo de seu jogo? O que diferencia ele dos outros.*
+
+#TECNOLOGIAS#
+
+*Tecnologias empregadas no desenvolvimento e necessárias a utilização do jogo.*
+
+##Plataforma##
+
+*Para que plataforma é seu jogo. Ex.: PC, mobile, PS3, etc.*
+
+**PC primeiramente.** https://trello.com/c/8T6sEnPQ/2-resumo-da-live-001-05-06
+
+##Engine##
+
+*Em qual engine o jogo esta sendo desenvolvido. Ex.: UKD, Unity 3D, game maker, etc.*
+
+**Unity.** https://trello.com/c/8T6sEnPQ/2-resumo-da-live-001-05-06
+
+
+##Periféricos##
+
+*Recursos extras necessários além da plataforma. Ex.: Kinect, Ps move, touch screen, etc.*
+
+# CONTEXTO DO JOGO (Narrativa)#
+
+*Nesta sessão pode-se entrar a fundo a historia e universo do jogo se eles existirem. Explicar os fatos anteriores ao jogo, e o ponto de vista do que acontece que o jogador não vê por exemplo.*
+
+##Personagens##
+
+*Apresentar todos os personagens que tenham importância do ponto de vista da história.*
+
+##Estilo gráfico do jogo (Estética)##
+
+*Explique qual a atmosfera do jogo e como pretende passar esta impressão, estilo da arte (cartoon, anime, realista, etc.), qual estilo sonoro, o clima geral que os ambientes devem passar.*
+
+Card: https://trello.com/c/Ud1HtpIi/58-estilo-grafico-do-jogo-estetica
+
+#ELEMENTOS DO JOGO#
+
+*Explicação de tudo que compõem o game play. Serve não somente para listar o que deve ser feito, mas explicar como as coisas funcionam.*
+
+##Personagens jogadores##
+
+*Quais as habilidades e características dos personagens.*
+
+Haverão dois personagens jogáveis.
+Cada um dos dois personagens vai representar um arquétipo mecânico diferente. A partir daqui vamos chamar de **Personagem Forte** e **Personagem Rápido**.
+
+ **Personagem Forte** : É o personagem forte e espaçoso. Todas as ações que envolvam força ou peso são melhor praticadas por esse personagem. Como empurrar objetos, ou pular em cima de plataformas que acionam por peso, carregar o outro jogador etc.
+O peso do **Personagem Forte** equivale a 100kg.
+
+**Personagem Ágil**: É o personagem ágil, seus pulos são mais altos, corre mais rápido e por ser mais baixo consegue passar por locais onde  Personagem Forte não consegue.
+O peso do **Personagem Ágil** equivale a 50kg.
+
+Game Design: https://trello.com/c/RQwvSHsM/30-mecanica-detalhada-personagens-jogaveis-tarefa-para-multiplos-designers
+
+Roteiro: https://trello.com/c/ZPh5rJSU/6-principal
+
+Definir como vai ser a tela do jogo onde se escolhe os personagens. O que vai ter de Interface do usuário (botoes, ícones, etc), e como vai funcionar.
+
+Descrever minunciosamente cada detalhe da tela.
+
+Levar em conta:
+
+- https://trello.com/c/V8BWECLX/43-roteiro-base
+
+##Aonde sera feito##
+
+As descrições serão feitas diretamente nesse card. Não é aconselhado trabalhar em documento externo, pois dessa forma, todos podem acompanhar o andamento, e opinar sobre.
+
+Deve-se colocar nessa descrição deste card, apos a linha abaixo. Lembrar de seguir uma formatação legível e limpa.
+
+----------------------------------------------------
+
+##Menu Inicial##
+
+O jogo inicia-se com a logo e a intro da Muvuca Games.
+
+Seguido pelo logo e a intro do jogo (já mostrada pelo Didi).
+
+Depois em fade in aparece o texto “Pressione um botão para casar”. Somos apresentados ao menu inicial com as respectivas seis Opções:
+
+Continuar: - Continua o último jogo salvo (opção invisível caso inexistente)
+
+Novo jogo: - Leva à uma tela com as memórias disponíveis (creio que quatro são ideais). Uma vez selecionada uma memória somos levados à dois possíveis resultados:
+
+- Caso houver uma memória no espaço selecionado recebemos a opção de a reescrever a memória que é seguida por uma tela de confirmação em caso de resposta positiva.
+
+- Caso não houver uma memória no espaço selecionado, uma nova memória é criada neste espaço e somos levados ao início de um novo jogo.
+
+Carregar jogo: - Leva à mesma tela do “Novo jogo”. Uma vez selecionada uma memória somos levados a uma tela com as opções de carregar a memória ou deleta-la.
+
+Configurações: - Leva ao menu de configurações, o qual possui cinco respectivas opções:
+
+- Vídeo: (estou aberto a sugestões, mas obviamente devem haver resolução e tela cheia no mínimo)
+
+- Áudio: Mestre, Música e Efeitos especiais (não acredito que precise de algo mais)
+
+- Controles: Configurar as hotkeys e poder alternar entre teclado e controle
+
+- Retornar as configurações padrões
+
+- Retornar ao menu principal
+
+Créditos
+
+Fechar o jogo
+
+------------------------------------------------------------------------------------------
+
+##Criação de personagens##
+
+Após escolhermos uma memória para começar a jogatina somos apresentados a tela de criação de personagens que segue da seguinte forma:
+
+- Olá seja bem-vindo, conte nos um pouco sobre você.
+
+Segue o menu com os dois tipos de personagem a sua escolha Forte e Rápido demonstrado apenas pela silhueta é o nome do arquétipo abaixo.
+
+Os dois gêneros possíveis para seu personagem, Masculino ou Feminino demonstrados pelos símbolos dos gêneros.
+
+Os possíveis sprites para o personagem demonstrados com os próprios sprites em display (eu apresentei a proposta de no mínimo dois para cada tipo de personagem totalizando oito tipos possíveis, porém quanto mais sprites melhor, mas aí vem da paixão e vontade dos spriters o número de sprites que existirão).
+
+o espaço para escrever seu nome que ja vem com uns dez nomes aleatórios (ou mais, isso fica para programação).
+
+Segue o menu de confirmação
+
+- Agora quanto a seu cônjuge por favor nos diga a respeito dele.
+
+Caso esteja no modo de um jogador essas escolhas serão suas, caso esteja no modo de dois jogadores essas escolhas serão feitas pelo segundo 
+jogador.
+
+Segue o um menu com as mesmas opções  menos a primeira.
+
+Segue o menu de confirmação.
+
+- Acho que isso é tudo continuemos com sua aventura.
+
+Por fim inicia-se a jogatina de fato.
+
+##NPC (non player character)##
+
+*Quais as habilidades e características dos personagens não jogáveis que interferem no game play, mas não são inimigos. Ex.: vendedores, Montarias, ajudantes, etc.*
+
+##Inimigos##
+
+*Quais as habilidades e características dos Mob’s que se opõem a jogador.*
+
+Game Design:__
+
+Roteiro: https://trello.com/c/UbgJO7w7/9-inimigos
+
+##Itens##
+
+*Que itens podem ser coletados e quais suas funções.*
+
+##Estruturas##
+
+*Quais e como os elementos do cenário influenciam no game play. Ex.: elevadores, Painéis de controle, save points, etc.*
+
+**Caixa Leve**
+.
+Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
+
+Dimensão: 100x100 centímetros.
+
+Peso: 50 Quilogramas, mesmo peso do personagem A.
+
+Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem A e metade do personagem F, elemento de plataforma, bloquear projéteis (argumentável), flutuar em água (argumentável).
+
+**Caixa Pesada**
+
+Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
+
+Dimensão: 150x150 centímetros.
+
+Peso: 100 Quilogramas, mesmo peso do personagem F.
+
+Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem F e dois personagens A, elemento de plataforma, bloquear projéteis (argumentável), afundar em água (argumentável).
+
+**Botão de Pressão Leve** 
+
+Física: Elemento Imóvel, sólido e opaco afetado por peso.
+
+Dimensão: 100x10 centímetros.
+
+Ativação: aplicação 50 Quilogramas sobre sua superficie, mesmo peso do personagem A e metade do o peso do personagem F.
+
+Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
+
+
+**Botão de Pressão Pesado** 
+
+Física: Elemento Imóvel, sólido e opaco afetado por peso.
+
+Dimensão: 150x10 centímetros.
+
+Ativação: aplicação 100 Quilogramas sobre sua superficie, mesmo peso do personagem F e duas veses o peso do personagem A.
+
+Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
+
+
+#HEADS-UP DISPLAY#
+
+*Especificações de toda a interface do jogo.*
+
+##Telas##
+
+*Quais as telas existem no jogo e quais elementos elas tem. Ex.: tela de inicio, tela de opções, tela de créditos, etc.*
+
+##Game play##
+
+*Elementos que compõem a interface durante o game play. Ex.: Barra de vida, contador de tempo, mini mapa, etc.*
+
+#CONTROLES#
+
+*Todos os inputs de acordo com as plataformas utilizadas. Ex.: pulo = barra de espaço(PC), L1 = mira a arma (PS3) touch screen = movimenta o personagem, etc.*
+
+*Caso existam formas diferentes de controles em ocasiões especiais como veículos, ou mini games, eles devem ser especificados.*
+
+#NÍVEIS (fluxo do jogo)#
+
+*Organização de todas as fases (incluindo fases bônus ou fazes extras) do jogo, o que existe nelas e onde se localizam, como transitar entre as partes do jogo.*
+
+#Referências#
+
+*Filmes, livros, jogos e qualquer coisa que tenha ajudado no desenvolvimento.*
+
+-------------------------------
+
+*Ao completar a lista, seguir formatação original*
