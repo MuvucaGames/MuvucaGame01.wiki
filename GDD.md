@@ -154,8 +154,6 @@ Os dois gêneros possíveis para seu personagem, Masculino ou Feminino demonstra
 
 Os possíveis sprites para o personagem demonstrados com os próprios sprites em display (eu apresentei a proposta de no mínimo dois para cada tipo de personagem totalizando oito tipos possíveis, porém quanto mais sprites melhor, mas aí vem da paixão e vontade dos spriters o número de sprites que existirão).
 
-o espaço para escrever seu nome que ja vem com uns dez nomes aleatórios (ou mais, isso fica para programação).
-
 Segue o menu de confirmação
 
 - Agora quanto a seu cônjuge por favor nos diga a respeito dele.
