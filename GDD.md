@@ -20,11 +20,7 @@ Card:
 
 ##Resumo do Game Play##
 
-*Explique como é o game play de seu jogo, qual o gênero ele melhor se encaixa e qualquer elemento que ajude a entender a jogabilidade do jogo.*
-
-Discussões: https://trello.com/c/xgHWXOZL/2-jogabilidade
-
-Card: https://trello.com/c/Ng5cgQl1/7-gameplay
+O game play se resume a uma série de Puzzles, agrupados em fases que representam partes diferentes do roteiro. 
 
 ##Concorrentes/Referências##
 
