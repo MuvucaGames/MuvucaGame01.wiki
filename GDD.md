@@ -250,6 +250,16 @@ Peso: 50 kilos
 
 Uso: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
 
+**Espinhos**
+
+Ativação: contato com os personagens.
+
+Física: Elemento Imovel , solido e opaco afetado pelo contato com os personagens.
+
+Dimensões: 80X100 centimetros
+
+Uso: Obstaculo de cenario, podendo involver puzzles.
+
 #HEADS-UP DISPLAY#
 
 *Especificações de toda a interface do jogo.*
@@ -275,4 +285,3 @@ Uso: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos 
 #Referências#
 
 *Filmes, livros, jogos e qualquer coisa que tenha ajudado no desenvolvimento.*
-
