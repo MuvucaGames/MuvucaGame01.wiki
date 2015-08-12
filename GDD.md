@@ -211,9 +211,9 @@ Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem F e
 
 **Botão de Pressão Leve** 
 
-Física: Elemento Imóvel, sólido e opaco afetado por peso.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado por peso.
 
-Dimensão: 100x10 centímetros.
+Dimensão: 100x20 centímetros.
 
 Ativação: aplicação 50 Quilogramas sobre sua superficie, mesmo peso do personagem A e metade do o peso do personagem F.
 
@@ -222,14 +222,31 @@ Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
 
 **Botão de Pressão Pesado** 
 
-Física: Elemento Imóvel, sólido e opaco afetado por peso.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado por peso.
 
-Dimensão: 150x10 centímetros.
+Dimensão: 150x20 centímetros.
 
 Ativação: aplicação 100 Quilogramas sobre sua superficie, mesmo peso do personagem F e duas veses o peso do personagem A.
 
 Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
 
+**Porta de Gatilho**
+
+Ativação: acionada apenas pelo comando de um objeto de gatilho.
+ 
+ - Botão de peso: ativado apenas enquanto o objeto estiver pressionado
+ 
+ - Alavanca: ativado até que o proximo comando seja dado.
+ 
+ - Chave: ativado permanentemente
+
+Física: Elemento Semimovel de deslocamento especifico e unidirecional, solido e opaco afetado pelo comando de gatilhos.
+
+Dimensões: 300X20 centimetros
+
+Peso: 50 kilos
+
+Uso: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
 
 #HEADS-UP DISPLAY#
 
