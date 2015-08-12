@@ -67,6 +67,29 @@ Durante os diálogos a câmera do jogo fica travada, mas a movimentação do jog
 
 ![Imagem da revista Bidu MSP, ilustrando diálogos não-textuais.](http://www.universohq.com/wp-content/uploads/2014/07/BiduCaminhosPreview03.jpg)
 
+##Forma de dialogo/narração:##
+
+O dialogo/narração feito através de emoticons será explicado dentro de balões que acompanharão os personagens, estes que em determinados pontos terão sua mobilidade reduzida para que não percam diálogos importantes.
+
+##Como será feito:##
+
+###Limitação de movimento do personagem:###
+Ainda está sendo desenvolvido com a programação como funcionara a mecânica, a ideia é que o personagem ande livremente por um espaço pré definido e no qual não possa pular o dialogo.
+
+###Balão de dialogo/narração:###
+Quando o narrador estiver contando a historia o balão de dialogo terá uma indicação de fala virada para cima.
+Quando o personagem estiver falando/pensando o balão terá uma indicação de fala virada para baixo.
+O balão seguira o personagem principal, como um balão de gás (o personagem irá andar em uma direção e o balão terá um delay para voltar a sua posição). 
+
+O dialogo acontecerá em um plano aberto, assim como a gameplay, com o balão de fala seguindo o personagem.
+O balão não ficara aparecendo durante todo o tempo.
+
+###Formatação de texto dentro dos balões:###
+
+Os emoticons seguirão uma linha unica dentro dos balões, assim não deixando que as ideias se confundam, se for necessário usar muitos emoticons, deve-se aumentar o tamanho do balão, que não irá acumular emoticons, eles irão sumindo gradativamente, e só se acumularão caso haja a necessidade, e mesmo assim estes também sumirão gradativamente.
+
+*Exemplo: Em um dialogo, o personagem ira falar uma frase de quatro emoticons. Então aparecera um balão de tamanho 4, e nela surgira sequencialmente os emoticons 1, depois o 2, 3 e finalmente o 4. Todos estarão visíveis no final, e desaparecerão ao mesmo tempo*
+
 ##Personagens##
 
 *Apresentar todos os personagens que tenham importância do ponto de vista da história.*
