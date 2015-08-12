@@ -59,6 +59,14 @@ Card: https://trello.com/c/Ng5cgQl1/7-gameplay
 
 *Nesta sessão pode-se entrar a fundo a historia e universo do jogo se eles existirem. Explicar os fatos anteriores ao jogo, e o ponto de vista do que acontece que o jogador não vê por exemplo.*
 
+##Estilo de narrativa##
+
+A narrativa do jogo vai ser conduzida em forma de diálogos rápidos dos personagens que têm algo para dizer. Sem cutscenes, durante o jogo mesmo.
+Esses diálogos não vão ser textuais, mas imagens que representem a intenção do personagem. No anexo tem exemplos disso.
+Durante os diálogos a câmera do jogo fica travada, mas a movimentação do jogador não. Os diálogos devem ser rápidos, sem travar o jogo durante muito tempo.
+
+![Imagem da revista Bidu MSP, ilustrando diálogos não-textuais.](https://www.google.com.br/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAcQjRxqFQoTCP3d27W5o8cCFYd_kAodLSgBBQ&url=http%3A%2F%2Fwww.universohq.com%2Fnoticias%2Fveja-primeiras-imagens-de-bidu-caminhos-proxima-graphic-msp%2F&ei=DS_LVb2jG4f_wQSt0IQo&bvm=bv.99804247,d.Y2I&psig=AFQjCNEBwkycMkCcIPgw4xV1Bz8gtg3zcg&ust=1439465587711324)
+
 ##Personagens##
 
 *Apresentar todos os personagens que tenham importância do ponto de vista da história.*
