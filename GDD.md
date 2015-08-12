@@ -189,6 +189,8 @@ Roteiro: https://trello.com/c/UbgJO7w7/9-inimigos
 
 *Quais e como os elementos do cenário influenciam no game play. Ex.: elevadores, Painéis de controle, save points, etc.*
 
+Obs: as dimensões estão em AlturaXLargura.
+
 **Caixa Leve**
 .
 Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
@@ -213,7 +215,7 @@ Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem F e
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado por peso.
 
-Dimensão: 100x20 centímetros.
+Dimensão: 20x100 centímetros.
 
 Ativação: aplicação 50 Quilogramas sobre sua superficie, mesmo peso do personagem A e metade do o peso do personagem F.
 
@@ -224,7 +226,7 @@ Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado por peso.
 
-Dimensão: 150x20 centímetros.
+Dimensão: 20x150 centímetros.
 
 Ativação: aplicação 100 Quilogramas sobre sua superficie, mesmo peso do personagem F e duas veses o peso do personagem A.
 
