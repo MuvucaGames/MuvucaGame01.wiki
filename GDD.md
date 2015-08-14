@@ -105,7 +105,7 @@ Card: https://trello.com/c/Ud1HtpIi/58-estilo-grafico-do-jogo-estetica
 *Quais as habilidades e características dos personagens.*
 
 Haverão dois personagens jogáveis.
-Cada um dos dois personagens vai representar um arquétipo mecânico diferente. A partir daqui vamos chamar de **Personagem Forte** e **Personagem Rápido**.
+Cada um dos dois personagens vai representar um arquétipo mecânico diferente. A partir daqui vamos chamar de **Personagem Forte** e **Personagem Ágil**.
 
  **Personagem Forte** : É o personagem forte e espaçoso. Todas as ações que envolvam força ou peso são melhor praticadas por esse personagem. Como empurrar objetos, ou pular em cima de plataformas que acionam por peso, carregar o outro jogador etc.
 O peso do **Personagem Forte** equivale a 100kg.
@@ -175,7 +175,7 @@ Após escolhermos uma memória para começar a jogatina somos apresentados a tel
 
 - Olá seja bem-vindo, conte nos um pouco sobre você.
 
-Segue o menu com os dois tipos de personagem a sua escolha Forte e Rápido demonstrado apenas pela silhueta é o nome do arquétipo abaixo.
+Segue o menu com os dois tipos de personagem a sua escolha Forte e Ágil demonstrado apenas pela silhueta é o nome do arquétipo abaixo.
 
 Os dois gêneros possíveis para seu personagem, Masculino ou Feminino demonstrados pelos símbolos dos gêneros.
 
@@ -224,9 +224,9 @@ Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
 
 Dimensão: 100x100 centímetros.
 
-Peso: 50 Quilogramas, mesmo peso do personagem A.
+Peso: 50 Quilogramas, mesmo peso do personagem Ágil.
 
-Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem A e metade do personagem F, elemento de plataforma, bloquear projéteis (argumentável), flutuar em água (argumentável).
+Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Ágil e metade do personagem Forte, elemento de plataforma, bloquear projéteis (argumentável), flutuar em água (argumentável).
 
 **Caixa Pesada**
 
@@ -234,9 +234,9 @@ Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
 
 Dimensão: 150x150 centímetros.
 
-Peso: 100 Quilogramas, mesmo peso do personagem F.
+Peso: 100 Quilogramas, mesmo peso do personagem Forte.
 
-Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem F e dois personagens A, elemento de plataforma, bloquear projéteis (argumentável), afundar em água (argumentável).
+Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Forte e dois personagens Ágil, elemento de plataforma, bloquear projéteis (argumentável), afundar em água (argumentável).
 
 **Botão de Pressão Leve** 
 
@@ -244,7 +244,7 @@ Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido
 
 Dimensão: 20x100 centímetros.
 
-Ativação: aplicação 50 Quilogramas sobre sua superficie, mesmo peso do personagem A e metade do o peso do personagem F.
+Ativação: aplicação 50 Quilogramas sobre sua superficie, mesmo peso do personagem Ágil e metade do o peso do personagem Forte.
 
 Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
 
@@ -255,7 +255,7 @@ Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido
 
 Dimensão: 20x150 centímetros.
 
-Ativação: aplicação 100 Quilogramas sobre sua superficie, mesmo peso do personagem F e duas veses o peso do personagem A.
+Ativação: aplicação 100 Quilogramas sobre sua superficie, mesmo peso do personagem Forte e duas veses o peso do personagem Ágil.
 
 Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
 
