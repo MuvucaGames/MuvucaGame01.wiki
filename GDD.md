@@ -222,7 +222,7 @@ Obs: as dimensões estão em AlturaXLargura.
 .
 Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
 
-Dimensão: 100x100 centímetros.
+Dimensões: 100x100 centímetros.
 
 Peso: 50 Quilogramas, mesmo peso do personagem Ágil.
 
@@ -232,7 +232,7 @@ Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Ág
 
 Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
 
-Dimensão: 150x150 centímetros.
+Dimensões: 150x150 centímetros.
 
 Peso: 100 Quilogramas, mesmo peso do personagem Forte.
 
@@ -240,24 +240,45 @@ Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem For
 
 **Botão de Pressão Leve** 
 
-Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado por peso.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso Precisa ser posicionado sobre uma superfície sólida.
 
-Dimensão: 20x100 centímetros.
+Dimensões: 20x100 centímetros.
 
 Ativação: aplicação 50 Quilogramas sobre sua superficie, mesmo peso do personagem Ágil e metade do o peso do personagem Forte.
 
-Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
+Utilidade: o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
 
 
 **Botão de Pressão Pesado** 
 
-Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado por peso.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso e Precisa ser posicionado sobre uma superfície sólida.
 
-Dimensão: 20x150 centímetros.
+Dimensões: 20x150 centímetros.
 
 Ativação: aplicação 100 Quilogramas sobre sua superficie, mesmo peso do personagem Forte e duas veses o peso do personagem Ágil.
 
-Utilidade: ativa mecanismos de gatilho enquanto estiver pressionado.
+Utilidade: o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
+
+**Alavanca**
+
+Física: Elemento imóvel, Solido, opaco, sem colisão física com outros objetos, Precisa ser posicionado uma camada atrás dos personagens e sobre uma superfície sólida.
+
+Dimensões:
+ - Objeto: 100x100 centímetros.
+ - Área de ativação: 130x160 centímetros.
+
+Ativação: Acionado quando o jogador usar o botão de ação dentro da área de ativação da alavanca, mantendo a acionada até que o comando seja dado novamente.
+
+Ela pode também estar associada a um contador de tempo que começa a correr quando ela receber o comando de ativação, ao término do tempo ela recebe o segundo comando de ativação retornando à posição original.
+
+O contador volta a correr assim que ela for acionada novamente.
+
+*A área de ativação é centralizada no elemento horizontalmente, mas verticalmente não. Verticalmente ela tem 100cm de altura mais um offset de 30 centimetros. (Na prática ela poderia ser 160x160 e centralizada na alavanca. Assim a parte inferior da área de ativação estaria sempre sob o terreno)*
+
+
+![Alt Alavanca](https://trello-attachments.s3.amazonaws.com/55c01c1d1e1161c0171a9096/237x246/e404d762f384e7ff9febd464ae576f71/Alavanca.jpg)
+
+Utilidade: A alavanca estará associada à um mecanismo de gatilho, o mantendo ativo enquanto ela não receber o comando de ativação novamente.
 
 **Porta de Gatilho**
 
