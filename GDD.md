@@ -298,7 +298,7 @@ Peso: 50 kilos
 
 Uso: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
 
-**Parede invisível de Repulsora**
+**Parede invisível Repulsora**
 
 Ativação por gatilho: Ativa ou desativa o elemento.
 
