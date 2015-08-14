@@ -280,17 +280,17 @@ O contador volta a correr assim que ela for acionada novamente.
 
 Utilidade: A alavanca estará associada à um mecanismo de gatilho, o mantendo ativo enquanto ela não receber o comando de ativação novamente.
 
-**Porta de Gatilho**
+**Porta Acionável por Gatilho**
 
 Ativação: acionada apenas pelo comando de um objeto de gatilho.
  
  - Botão de peso: ativado apenas enquanto o objeto estiver pressionado
  
- - Alavanca: ativado até que o proximo comando seja dado.
+ - Alavanca: ativado até que o próximo comando seja dado.
  
  - Chave: ativado permanentemente
 
-Física: Elemento Semimovel de deslocamento especifico e unidirecional, solido e opaco afetado pelo comando de gatilhos.
+Física: Elemento Semimovel de deslocamento especifico e unidirecional, sólido e opaco afetado pelo comando de gatilhos.
 
 Dimensões: 300X20 centimetros
 
