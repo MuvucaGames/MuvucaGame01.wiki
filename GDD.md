@@ -319,10 +319,10 @@ Posicionamento:
 `_Alavanca 1 > Buraco com Espinhos > Chão normal > Parede Invisível de Repulsão > Chão normal > Alavanca 2_`
 * O personagem 1 aciona a Alavanca 1, pula o buraco, passa pela parede, a parede se fecha, o personagem 1 aciona a alavanca 2.
 * O personagem 2 pula o buraco, passa pela parede, a parede se fecha.
-ou
+`_ou_`
 *  O jogador passa pela alavanca, bate na parede e é empurrado nos espinhos.
 
-_Opcional: A parede por de ser totalmente invisível até que a primeira colisão com ela seja detectada. Após a primeira colisão com a mesma ela se torna translucida._
+_Opcional: A parede pode ser totalmente invisível até que a primeira colisão com ela seja detectada. Após a primeira colisão com a mesma ela se torna translucida._
 
 **Espinhos**
 
