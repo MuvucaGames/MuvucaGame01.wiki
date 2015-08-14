@@ -308,20 +308,21 @@ Alavanca 1*: Desativa a parede por "Velocidade/distancia até a parede+1s". (o q
 
 Alavanca 2*: Alterna o estado da parede entre ativa e desativa.
 
-*cada alavanca deve ser posicionada de um lado do parede, assim sempre será possível atravessar a parede.
+*_cada alavanca deve ser posicionada de um lado do parede, assim sempre será possível atravessar a parede._
 
 Física: Elemento Imóvel e translucido(quase invisível).
 
 Uso: Empurrar o jogador para Espinhos e outros elementos mortais(ou não); Refletir projéteis; Impedir passagem.
 
 Exemplo de uso 1:
-	Posicionamento: Alavanca 1 > Buraco com Espinhos > Chão normal > Parede Invisível de Repulsão > Chão normal > Alavanca 2
-	- O personagem 1 aciona a Alavanca 1, pula o buraco, passa pela parede, a parede se fecha, o personagem 1 aciona a alavanca 2.
-	- O personagem 2 pula o buraco, passa pela parede, a parede se fecha.
-	ou
-	- O jogador passa pela alavanca, bate na parede e é empurrado nos espinhos.
+Posicionamento:
+`_Alavanca 1 > Buraco com Espinhos > Chão normal > Parede Invisível de Repulsão > Chão normal > Alavanca 2_`
+* O personagem 1 aciona a Alavanca 1, pula o buraco, passa pela parede, a parede se fecha, o personagem 1 aciona a alavanca 2.
+* O personagem 2 pula o buraco, passa pela parede, a parede se fecha.
+ou
+*  O jogador passa pela alavanca, bate na parede e é empurrado nos espinhos.
 
-Opcional: A parede por de ser totalmente invisível até que a primeira colisão com ela seja detectada. Após a primeira colisão com a mesma ela se torna translucida.
+_Opcional: A parede por de ser totalmente invisível até que a primeira colisão com ela seja detectada. Após a primeira colisão com a mesma ela se torna translucida._
 
 **Espinhos**
 
