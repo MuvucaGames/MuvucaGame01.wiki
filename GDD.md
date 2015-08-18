@@ -337,6 +337,7 @@ Dimensões: 80X100 centimetros
 Uso: Obstaculo de cenario, podendo involver puzzles.
 
 **Elevador**
+
 Plataforma que transita entre duas coordenadas no espaço em função do estado de algum objeto ativável, como alavancas ou botões.
 Se o objeto ativável ao qual o elevador está atrelado tem o seu estado alterado durante a trajetória do elevador, ele continua a transitar até o seu destino e, após o destino alcançado, volta para a posição original.
 
