@@ -336,6 +336,21 @@ Dimensões: 80X100 centimetros
 
 Uso: Obstaculo de cenario, podendo involver puzzles.
 
+**Elevador**
+Plataforma que transita entre duas coordenadas no espaço em função do estado de algum objeto ativável, como alavancas ou botões.
+Se o objeto ativável ao qual o elevador está atrelado tem o seu estado alterado durante a trajetória do elevador, ele continua a transitar até o seu destino e, após o destino alcançado, volta para a posição original.
+
+*Por exemplo:
+O elevador está na posição X e quando um botão é ativado ele se desloca até a posição Y. Ao desativar o botão ela volta para a posição X.
+Se o botão for ativado, a plataforma sai de X em direção a Y. Se no meio do trajeto o botão é desativado, o elevador continua indo até Y e depois volta para X.*
+
+O elevador colide com os personagens e outros objetos. Tem de haver um cuidado no Level Design para não posicionar elementos imóveis no meio do trajeto do elevador. Elementos móveis (personagens, caixas…) podem ser deslocados usando o elevador e também podem ser usados para bloquear a trajetória dele.
+
+Dimensões: Essencialmente o elevador é uma plataforma. A altura e largura dessa plataforma pode variar.
+
+Peso: 100kg. Se um personagem ficar embaixo do elevador as mecânicas de peso se aplicam da mesma forma que se aplicam para caixas sendo carregadas, com a exceção de que os personagens não podem carregar o elevador ao andar debaixo dele.
+O elevador pode ativar botões.
+
 #HEADS-UP DISPLAY#
 
 *Especificações de toda a interface do jogo.*
