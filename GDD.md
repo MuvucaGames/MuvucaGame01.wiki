@@ -240,7 +240,7 @@ Peso: 100 Quilogramas, mesmo peso do personagem Forte.
 
 Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Forte e dois personagens Ágil, elemento de plataforma, bloquear projéteis (argumentável), afundar em água (argumentável).
 
-####Botão de Pressão Leve#### 
+####Botão de Pressão Leve####
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso Precisa ser posicionado sobre uma superfície sólida.
 
