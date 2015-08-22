@@ -230,7 +230,7 @@ Peso: 50 Quilogramas, mesmo peso do personagem Ágil.
 
 Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Ágil e metade do personagem Forte, elemento de plataforma, bloquear projéteis (argumentável), flutuar em água (argumentável).
 
-**Caixa Pesada**
+####Caixa Pesada####
 
 Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
 
@@ -240,7 +240,7 @@ Peso: 100 Quilogramas, mesmo peso do personagem Forte.
 
 Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Forte e dois personagens Ágil, elemento de plataforma, bloquear projéteis (argumentável), afundar em água (argumentável).
 
-**Botão de Pressão Leve** 
+####Botão de Pressão Leve#### 
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso Precisa ser posicionado sobre uma superfície sólida.
 
@@ -251,7 +251,7 @@ Ativação: aplicação 50 Quilogramas sobre sua superficie, mesmo peso do perso
 Utilidade: o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
 
 
-**Botão de Pressão Pesado** 
+####Botão de Pressão Pesado####
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso e Precisa ser posicionado sobre uma superfície sólida.
 
@@ -261,7 +261,7 @@ Ativação: aplicação 100 Quilogramas sobre sua superficie, mesmo peso do pers
 
 Utilidade: o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
 
-**Alavanca**
+####Alavanca####
 
 Física: Elemento imóvel, Solido, opaco, sem colisão física com outros objetos, Precisa ser posicionado uma camada atrás dos personagens e sobre uma superfície sólida.
 
@@ -282,7 +282,7 @@ O contador volta a correr assim que ela for acionada novamente.
 
 Utilidade: A alavanca estará associada à um mecanismo de gatilho, o mantendo ativo enquanto ela não receber o comando de ativação novamente.
 
-**Porta Acionável por Gatilho**
+####Porta Acionável por Gatilho####
 
 Ativação: acionada apenas pelo comando de um objeto de gatilho.
  
@@ -300,7 +300,7 @@ Peso: 50 kilos
 
 Uso: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
 
-**Parede invisível Repulsora**
+####Parede invisível Repulsora####
 
 Ativação por gatilho: Ativa ou desativa o elemento.
 
@@ -326,7 +326,7 @@ Posicionamento:
 
 _Opcional: A parede pode ser totalmente invisível até que a primeira colisão com ela seja detectada. Após a primeira colisão com a mesma ela se torna translucida._
 
-**Espinhos**
+####Espinhos####
 
 Ativação: contato com os personagens.
 
@@ -336,7 +336,7 @@ Dimensões: 80X100 centimetros
 
 Uso: Obstaculo de cenario, podendo involver puzzles.
 
-**Plataforma móvel de dois estados acionável**
+####Plataforma móvel de dois estados acionável####
 
 Plataforma que transita entre duas coordenadas no espaço em função do estado de algum objeto ativável, como alavancas ou botões.
 Se o objeto ativável ao qual o Plataforma móvel está atrelado tem o seu estado alterado durante a trajetória do Plataforma móvel, ele continua a transitar até o seu destino e, após o destino alcançado, volta para a posição original.
