@@ -300,6 +300,18 @@ Ativação: acionada apenas pelo comando de um objeto de gatilho.
 
 Utilidade: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
 
+####Alçapão acionável por gatilho####
+
+Física: Elemento Semimovel de deslocamento especifico e unidirecional, sólido, opaco e afetado pelo comando de gatilhos.
+
+Dimensões: 20x200 centímetros.
+
+Peso: 50 kilos
+
+Ativação: acionada apenas pelo comando de um objeto de gatilho e possui ativação permanente.
+
+Utilidade: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
+
 ####Parede invisível Repulsora####
 
 Ativação por gatilho: Ativa ou desativa o elemento.
