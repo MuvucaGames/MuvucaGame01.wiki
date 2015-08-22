@@ -284,6 +284,12 @@ Utilidade: A alavanca estará associada à um mecanismo de gatilho, o mantendo a
 
 ####Porta Acionável por Gatilho####
 
+Física: Elemento Semimovel de deslocamento especifico e unidirecional, sólido e opaco afetado pelo comando de gatilhos.
+
+Dimensões: 300X20 centimetros
+
+Peso: 50 kilos
+
 Ativação: acionada apenas pelo comando de um objeto de gatilho.
  
  - Botão de peso: ativado apenas enquanto o objeto estiver pressionado
@@ -292,13 +298,7 @@ Ativação: acionada apenas pelo comando de um objeto de gatilho.
  
  - Chave: ativado permanentemente
 
-Física: Elemento Semimovel de deslocamento especifico e unidirecional, sólido e opaco afetado pelo comando de gatilhos.
-
-Dimensões: 300X20 centimetros
-
-Peso: 50 kilos
-
-Uso: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
+Utilidade: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
 
 ####Parede invisível Repulsora####
 
