@@ -437,7 +437,7 @@ O Plataforma móvel pode ativar botões.
 
 > E os dois casais saem juntos do set de filmagem com uma maleta.
 
-**CASO NÃO DECIDA PELA DIVISÃO:**
+####CASO NÃO DECIDA PELA DIVISÃO:####
 > P1 diz:
 > -Amor, nós ganhamos o prêmio por nosso mérito, eles perderam, você sabia que seria assim.
 > P2:
