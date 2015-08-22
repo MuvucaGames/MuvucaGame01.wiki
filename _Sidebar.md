@@ -1,0 +1,1 @@
+- [DOCUMENTO de GAME DESIGN](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#documento-de-game-design)
