@@ -372,7 +372,7 @@ O Plataforma móvel pode ativar botões.
 
 ### Roteiro Base
 
-**PRÓLOGO**
+####PRÓLOGO####
 > Após verem a desaprovação de sua família, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discutia acerca do quão jovens eles ainda eram para o casamento, sua vontade de casar agora é maior do que nunca.
 
 > Assim, o jantar acaba e o casal volta preocupado porém confiante pra casa. Lá, eles sentam no sofá em frente à TV e P1 fala preocupado:
@@ -394,7 +394,7 @@ O Plataforma móvel pode ativar botões.
 > (Neste momento pode ocorrer ou uma transição onde foca-se a TV e o plano vai se aproximando até a tela da TV tomar toda a tela do jogo e o casal aparecer lá, ou uma transição comum onde o narrador fala: 
 > -E assim, o casal decidiu participar e aceitar aquela promissora oportunidade que a TV lhes ofereceu)
 
-**NO GAMESHOW**
+####NO GAMESHOW####
 
 > O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. Junto com eles, está no programa um outro casal que vê-se na mesma situação que eles. No meio deles está um apresentador robusto usando um terno que mal cabe em seu corpo.
 
@@ -419,7 +419,7 @@ O Plataforma móvel pode ativar botões.
 
 > (Nesse momento há a escolha sugerida no roteiro base onde o jogador escolheria ajudar ou não o outro casal dividindo a recompensa com eles e tornando –os seus padrinhos)
 
-**CASO DECIDA PELA DIVISÃO:**
+####CASO DECIDA PELA DIVISÃO:####
 > P1 responde também comovido:
 
 > -Sim, não é justo com eles!
