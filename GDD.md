@@ -312,6 +312,16 @@ Ativação: acionada apenas pelo comando de um objeto de gatilho e possui ativa�
 
 Utilidade: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
 
+####Plataforma móvel####
+
+Física: Elemento Semimóvel de deslocamento especifico, sólido, opaco e afetado pelo comando de gatilhos.
+
+Dimensões: 20x200 centímetros.
+
+Ativação: pode ser acionada pelo comando de um mecanismo de gatilho ou pode ter funcionamento automatico.
+
+Utilidade (s): Superficie utilizavel para o deslocamento dos personagens.
+
 ####Parede invisível Repulsora####
 
 Ativação por gatilho: Ativa ou desativa o elemento.
