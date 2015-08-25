@@ -228,7 +228,7 @@ Dimensões: 100x100 centímetros.
 
 Peso: 50 Quilogramas, mesmo peso do personagem Ágil.
 
-Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Ágil e metade do personagem Forte, elemento de plataforma, bloquear projéteis (argumentável), flutuar em água (argumentável).
+Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Ágil e metade do personagem Forte, elemento de plataforma, bloquear projéteis, flutuar em água.
 
 ####Caixa Pesada####
 
@@ -242,7 +242,7 @@ Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem For
 
 ####Botão de Pressão Leve####
 
-Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso Precisa ser posicionado sobre uma superfície sólida.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso, Acionável e Precisa ser posicionado sobre uma superfície sólida.
 
 Dimensões: 100x20 centímetros.
 
@@ -253,7 +253,7 @@ Utilidade: o Botão estará associado à um mecanismo de gatilho, o mantendo ati
 
 ####Botão de Pressão Pesado####
 
-Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso e Precisa ser posicionado sobre uma superfície sólida.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso, Acionável e Precisa ser posicionado sobre uma superfície sólida.
 
 Dimensões: 150x20 centímetros.
 
@@ -263,7 +263,7 @@ Utilidade: o Botão estará associado à um mecanismo de gatilho, o mantendo ati
 
 ####Alavanca####
 
-Física: Elemento imóvel, Solido, opaco, sem colisão física com outros objetos, Precisa ser posicionado uma camada atrás dos personagens e sobre uma superfície sólida.
+Física: Elemento imóvel, Solido, opaco, sem colisão física com outros objetos, Acionável e Precisa ser posicionado uma camada atrás dos personagens e sobre uma superfície sólida.
 
 Dimensões:
  - Objeto: 100x100 centímetros.
