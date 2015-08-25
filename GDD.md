@@ -115,7 +115,7 @@ O peso do **Personagem Forte** equivale a 100kg.
 **Personagem Ágil**: É o personagem ágil, seus pulos são mais altos, corre mais rápido e por ser mais baixo consegue passar por locais onde  Personagem Forte não consegue.
 O peso do **Personagem Ágil** equivale a 50kg.
 
-Game Design: https://trello.com/c/RQwvSHsM/30-mecanica-detalhada-personagens-jogaveis-tarefa-para-multiplos-designers
+Game Design: https://trello.com/c/RQwvSHsM/30-mecânica-detalhada-personagens-jogaveis-tarefa-para-multiplos-designers
 
 Roteiro: https://trello.com/c/ZPh5rJSU/6-principal
 
@@ -350,6 +350,15 @@ Dimensões: Essencialmente o Plataforma móvel é uma plataforma. A altura e lar
 
 Peso: 100kg. Se um personagem ficar embaixo do Plataforma móvel as mecânicas de peso se aplicam da mesma forma que se aplicam para caixas sendo carregadas, com a exceção de que os personagens não podem carregar o Plataforma móvel ao andar debaixo dele. O Plataforma móvel pode ativar botões.
 
+##Mecânicas##
+
+####Carregar####
+
+Objetos Carregáveis podem ter suas posições alteradas por outras entidades e durante o processo comportam-se como se objeto e a entidade fossem um só, alterando ou não as Físicas e Dimensões de ambos.
+
+####Acionar####
+
+Objetos Acionáveis podem receber comandos de mecanismos de Gatilho que podem alterar suas posições, Dimensões e em alguns casos até sua Física (O Alçapão Acionável por Gatilho uma vez ativo perde permanentemente sua propriedade de objeto solido)
 
 #HEADS-UP DISPLAY#
 
