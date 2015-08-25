@@ -216,12 +216,12 @@ Roteiro: https://trello.com/c/UbgJO7w7/9-inimigos
 
 ##Estruturas##
 
-*Quais e como os elementos do cenário influenciam no game play. Ex.: elevadores, Painéis de controle, save points, etc.*
+Quais e como os elementos do cenário influenciam no game play. Ex.: elevadores, Painéis de controle, save points, etc.
 
 Obs: as dimensões estão em Largura x Altura.
 
-####Caixa Leve####
-.
+####Caixa Leve#####
+
 Física: Elemento Móvel, sólido, opaco, afetado pela gravidade e carregável (Incarregável pelo personagem leve).
 
 Dimensões: 100x100 centímetros.
@@ -238,36 +238,34 @@ Dimensões: 150x150 centímetros.
 
 Peso: 100 Quilogramas, mesmo peso do personagem Forte.
 
-Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Forte e dois personagens Ágil, elemento de plataforma, bloquear projéteis (argumentável), afundar em água (argumentável).
+Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Forte e dois personagens Ágil, elemento de plataforma, bloquear projéteis, afundar em água.
 
 ####Botão de Pressão Leve####
 
-Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso, Acionável e Precisa ser posicionado sobre uma superfície sólida.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso, acionável e precisa ser posicionado sobre uma superfície sólida.
 
 Dimensões: 100x20 centímetros.
 
-Ativação: aplicação 50 Quilogramas sobre sua superficie, mesmo peso do personagem Ágil e metade do o peso do personagem Forte.
+Ativação: aplicação 50 Quilogramas sobre sua superfície, mesmo peso do personagem Ágil e metade do o peso do personagem Forte.
 
-Utilidade: o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
+Utilidade (s): o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
+Botão de Pressão Pesado
 
-
-####Botão de Pressão Pesado####
-
-Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso, Acionável e Precisa ser posicionado sobre uma superfície sólida.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso, acionável e precisa ser posicionado sobre uma superfície sólida.
 
 Dimensões: 150x20 centímetros.
 
-Ativação: aplicação 100 Quilogramas sobre sua superficie, mesmo peso do personagem Forte e duas veses o peso do personagem Ágil.
+Ativação: aplicação 100 Quilogramas sobre sua superfície, mesmo peso do personagem Forte e duas vezes o peso do personagem Ágil.
 
-Utilidade: o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
+Utilidade (s): o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
 
 ####Alavanca####
 
-Física: Elemento imóvel, Solido, opaco, sem colisão física com outros objetos, Acionável e Precisa ser posicionado uma camada atrás dos personagens e sobre uma superfície sólida.
+Física: Elemento imóvel, solido, opaco, sem colisão física com outros objetos, acionável e precisa ser posicionado uma camada atrás dos personagens e sobre uma superfície sólida.
 
 Dimensões:
- - Objeto: 100x100 centímetros.
- - Área de ativação: 160x130 centímetros.
+•	Objeto: 100x100 centímetros.
+•	Área de ativação: 160x130 centímetros.
 
 Ativação: Acionado quando o jogador usar o botão de ação dentro da área de ativação da alavanca, mantendo a acionada até que o comando seja dado novamente.
 
@@ -275,104 +273,83 @@ Ela pode também estar associada a um contador de tempo que começa a correr qua
 
 O contador volta a correr assim que ela for acionada novamente.
 
-*A área de ativação é centralizada no elemento horizontalmente, mas verticalmente não. Verticalmente ela tem 100cm de altura mais um offset de 30 centimetros. (Na prática ela poderia ser 160x160 e centralizada na alavanca. Assim a parte inferior da área de ativação estaria sempre sob o terreno)*
+A área de ativação é centralizada no elemento horizontalmente, mas verticalmente não. Verticalmente ela tem 100cm de altura mais um offset de 30 centímetros. (Na prática ela poderia ser 160x160 e centralizada na alavanca. Assim a parte inferior da área de ativação estaria sempre sob o terreno)
 
-
-![Alt Alavanca](https://trello-attachments.s3.amazonaws.com/55c01c1d1e1161c0171a9096/237x246/e404d762f384e7ff9febd464ae576f71/Alavanca.jpg)
-
-Utilidade: A alavanca estará associada à um mecanismo de gatilho, o mantendo ativo enquanto ela não receber o comando de ativação novamente.
+Utilidade (s): A alavanca estará associada à um mecanismo de gatilho, o mantendo ativo enquanto ela não receber o comando de ativação novamente.
 
 ####Porta Acionável por Gatilho####
 
-Física: Elemento Semimovel de deslocamento especifico e unidirecional, sólido e opaco afetado pelo comando de gatilhos.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado pelo comando de gatilhos.
 
-Dimensões: 20x300 centimetros
+Dimensões: 20x300 centímetros
 
-Peso: 50 kilos
+Peso: 50 Quilogramas
 
-Ativação: acionada apenas pelo comando de um objeto de gatilho.
- 
- - Botão de peso: ativado apenas enquanto o objeto estiver pressionado
- 
- - Alavanca: ativado até que o próximo comando seja dado.
- 
- - Chave: ativado permanentemente
+Ativação: acionada apenas pelo comando de um mecanismo de gatilho possuindo efeito especifico para cada gatilho.
+•	Botão de peso: ativado apenas enquanto o objeto estiver pressionado
+•	Alavanca: ativado até que o próximo comando seja dado.
+•	Chave: ativado permanentemente
 
-Utilidade: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
+Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos, líquidos e ETC.
 
-####Alçapão acionável por gatilho####
+####Alçapão Acionável por gatilho####
 
-Física: Elemento Semimovel de deslocamento especifico e unidirecional, sólido, opaco e afetado pelo comando de gatilhos.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco e afetado pelo comando de gatilhos.
 
 Dimensões: 200x20 centímetros.
 
-Peso: 50 kilos
+Peso: 50 Quilogramas
 
 Ativação: acionada apenas pelo comando de um objeto de gatilho e possui ativação permanente.
 
-Utilidade: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liquidos e ETC.
-
-####Plataforma móvel####
-
-Física: Elemento Semimóvel de deslocamento especifico, sólido, opaco e afetado pelo comando de gatilhos.
-
-Dimensões: 200x20 centímetros.
-
-Ativação: pode ser acionada pelo comando de um mecanismo de gatilho ou pode ter funcionamento automatico.
-
-Utilidade (s): Superficie utilizavel para o deslocamento dos personagens.
+Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos, líquidos e ETC.
 
 ####Parede invisível Repulsora####
 
 Ativação por gatilho: Ativa ou desativa o elemento.
 
-Ativação ao toque: Empurra o jogador na direção oposta a sí. (Distância percorrida pelo jogador empurrado=Sua Velocidade*-2)
+Ativação ao toque: Empurra o jogador na direção oposta a si. (Distância percorrida pelo jogador empurrado=Sua 
+Velocidade*-2)
 
-Alavanca 1*: Desativa a parede por "Velocidade/distancia até a parede+1s". (o quê deve ser tempo suficiente para o personagem do jogador atravessar a parede.
+Alavanca 1*: Desativa a parede por "Velocidade/distância até a parede+1s". (O que deve ser tempo suficiente para o personagem do jogador atravessar a parede.
 
 Alavanca 2*: Alterna o estado da parede entre ativa e desativa.
+*cada alavanca deve ser posicionada de um lado da parede, assim sempre será possível atravessar a parede.
+Física: Elemento Imóvel e translucido (quase invisível).
 
-*_cada alavanca deve ser posicionada de um lado do parede, assim sempre será possível atravessar a parede._
+Utilidade (s): Empurrar o jogador para Espinhos e outros elementos mortais (ou não), refletir projéteis, bloquear o acesso de personagens, objetos, líquidos e ETC.
 
-Física: Elemento Imóvel e translucido(quase invisível).
+Exemplo de uso 1: Posicionamento: _Alavanca 1 > Buraco com Espinhos > Chão normal > Parede Invisível de Repulsão > Chão normal > Alavanca 2_
+•	O personagem 1 aciona a Alavanca 1, pula o buraco, passa pela parede, a parede se fecha, o personagem 1 aciona a alavanca 2.
+•	O personagem 2 pula o buraco, passa pela parede, a parede se fecha. _ou_ 
+•	O jogador passa pela alavanca, bate na parede e é empurrado nos espinhos.
 
-Uso: Empurrar o jogador para Espinhos e outros elementos mortais(ou não); Refletir projéteis; Impedir passagem.
-
-Exemplo de uso 1:
-Posicionamento:
-`_Alavanca 1 > Buraco com Espinhos > Chão normal > Parede Invisível de Repulsão > Chão normal > Alavanca 2_`
-* O personagem 1 aciona a Alavanca 1, pula o buraco, passa pela parede, a parede se fecha, o personagem 1 aciona a alavanca 2.
-* O personagem 2 pula o buraco, passa pela parede, a parede se fecha.
-`_ou_`
-*  O jogador passa pela alavanca, bate na parede e é empurrado nos espinhos.
-
-_Opcional: A parede pode ser totalmente invisível até que a primeira colisão com ela seja detectada. Após a primeira colisão com a mesma ela se torna translucida._
+Opcional: A parede pode ser totalmente invisível até que a primeira colisão com ela seja detectada. Após a primeira colisão com a mesma ela se torna translucida.
 
 ####Espinhos####
 
+Física: Elemento Imóvel, solido e opaco afetado pelo contato com os personagens.
+
+Dimensões: 100x80 centímetros
+
 Ativação: contato com os personagens.
 
-Física: Elemento Imovel , solido e opaco afetado pelo contato com os personagens.
-
-Dimensões: 100x80 centimetros
-
-Uso: Obstaculo de cenario, podendo involver puzzles.
+Utilidade (s): Obstáculo de cenário, podendo envolver puzzles.
 
 ####Plataforma móvel de dois estados acionável####
 
-Plataforma que transita entre duas coordenadas no espaço em função do estado de algum objeto ativável, como alavancas ou botões.
-Se o objeto ativável ao qual o Plataforma móvel está atrelado tem o seu estado alterado durante a trajetória do Plataforma móvel, ele continua a transitar até o seu destino e, após o destino alcançado, volta para a posição original.
+Plataforma que transita entre duas coordenadas no espaço em função do estado de algum objeto ativável, como alavancas ou botões. Se o objeto ativável ao qual o Plataforma móvel está atrelado tem o seu estado alterado durante a trajetória do Plataforma móvel, ele continua a transitar até o seu destino e, após o destino 
+alcançado, volta para a posição original.
 
-*Por exemplo:
-O Plataforma móvel está na posição X e quando um botão é ativado ele se desloca até a posição Y. Ao desativar o botão ela volta para a posição X.
-Se o botão for ativado, a plataforma sai de X em direção a Y. Se no meio do trajeto o botão é desativado, o Plataforma móvel continua indo até Y e depois volta para X.*
-
+Por exemplo: O Plataforma móvel está na posição X e quando um botão é ativado ele se desloca até a posição Y. Ao desativar o botão ela volta para a posição X. Se o botão for ativado, a plataforma sai de X em direção a Y. Se no meio do trajeto o botão é desativado, o Plataforma móvel continua indo até Y e depois volta para X.
 O elevador colide com os personagens e outros objetos. Tem de haver um cuidado no Level Design para não posicionar elementos imóveis no meio do trajeto do elevador. Elementos móveis (personagens, caixas…) podem ser deslocados usando o Plataforma móvel e também podem ser usados para bloquear a trajetória dele.
+
+Física: Elemento Semimóvel de deslocamento especifico, sólido, opaco e afetado pelo comando de gatilhos.
 
 Dimensões: Essencialmente o Plataforma móvel é uma plataforma. A altura e largura dessa plataforma pode variar.
 
-Peso: 100kg. Se um personagem ficar embaixo do Plataforma móvel as mecânicas de peso se aplicam da mesma forma que se aplicam para caixas sendo carregadas, com a exceção de que os personagens não podem carregar o Plataforma móvel ao andar debaixo dele.
-O Plataforma móvel pode ativar botões.
+Peso: 100kg. Se um personagem ficar embaixo do Plataforma móvel as mecânicas de peso se aplicam da mesma forma que se aplicam para caixas sendo carregadas, com a exceção de que os personagens não podem carregar o Plataforma móvel ao andar debaixo dele. O Plataforma móvel pode ativar botões.
+
 
 #HEADS-UP DISPLAY#
 
