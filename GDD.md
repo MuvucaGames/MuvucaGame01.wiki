@@ -222,7 +222,7 @@ Obs: as dimensões estão em Largura x Altura.
 
 ####Caixa Leve####
 .
-Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
+Física: Elemento Móvel, sólido, opaco, afetado pela gravidade e carregável (Incarregável pelo personagem leve).
 
 Dimensões: 100x100 centímetros.
 
@@ -232,7 +232,7 @@ Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Ág
 
 ####Caixa Pesada####
 
-Física: Elemento Móvel, sólido, opaco e afetado pela gravidade.
+Física: Elemento Móvel, sólido, opaco, afetado pela gravidade e carregável (Incarregável pelo personagem leve).
 
 Dimensões: 150x150 centímetros.
 
