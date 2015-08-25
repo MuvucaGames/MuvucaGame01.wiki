@@ -218,7 +218,7 @@ Roteiro: https://trello.com/c/UbgJO7w7/9-inimigos
 
 *Quais e como os elementos do cenário influenciam no game play. Ex.: elevadores, Painéis de controle, save points, etc.*
 
-Obs: as dimensões estão em AlturaXLargura.
+Obs: as dimensões estão em Largura x Altura.
 
 ####Caixa Leve####
 .
@@ -244,7 +244,7 @@ Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem For
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso Precisa ser posicionado sobre uma superfície sólida.
 
-Dimensões: 20x100 centímetros.
+Dimensões: 100x20 centímetros.
 
 Ativação: aplicação 50 Quilogramas sobre sua superficie, mesmo peso do personagem Ágil e metade do o peso do personagem Forte.
 
@@ -255,7 +255,7 @@ Utilidade: o Botão estará associado à um mecanismo de gatilho, o mantendo ati
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso e Precisa ser posicionado sobre uma superfície sólida.
 
-Dimensões: 20x150 centímetros.
+Dimensões: 150x20 centímetros.
 
 Ativação: aplicação 100 Quilogramas sobre sua superficie, mesmo peso do personagem Forte e duas veses o peso do personagem Ágil.
 
@@ -267,7 +267,7 @@ Física: Elemento imóvel, Solido, opaco, sem colisão física com outros objeto
 
 Dimensões:
  - Objeto: 100x100 centímetros.
- - Área de ativação: 130x160 centímetros.
+ - Área de ativação: 160x130 centímetros.
 
 Ativação: Acionado quando o jogador usar o botão de ação dentro da área de ativação da alavanca, mantendo a acionada até que o comando seja dado novamente.
 
@@ -286,7 +286,7 @@ Utilidade: A alavanca estará associada à um mecanismo de gatilho, o mantendo a
 
 Física: Elemento Semimovel de deslocamento especifico e unidirecional, sólido e opaco afetado pelo comando de gatilhos.
 
-Dimensões: 300X20 centimetros
+Dimensões: 20x300 centimetros
 
 Peso: 50 kilos
 
@@ -304,7 +304,7 @@ Utilidade: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liq
 
 Física: Elemento Semimovel de deslocamento especifico e unidirecional, sólido, opaco e afetado pelo comando de gatilhos.
 
-Dimensões: 20x200 centímetros.
+Dimensões: 200x20 centímetros.
 
 Peso: 50 kilos
 
@@ -316,7 +316,7 @@ Utilidade: Bloquear ou permitir o acesso de personagens, projeteis, objetos, liq
 
 Física: Elemento Semimóvel de deslocamento especifico, sólido, opaco e afetado pelo comando de gatilhos.
 
-Dimensões: 20x200 centímetros.
+Dimensões: 200x20 centímetros.
 
 Ativação: pode ser acionada pelo comando de um mecanismo de gatilho ou pode ter funcionamento automatico.
 
@@ -354,7 +354,7 @@ Ativação: contato com os personagens.
 
 Física: Elemento Imovel , solido e opaco afetado pelo contato com os personagens.
 
-Dimensões: 80X100 centimetros
+Dimensões: 100x80 centimetros
 
 Uso: Obstaculo de cenario, podendo involver puzzles.
 
