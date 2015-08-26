@@ -220,25 +220,35 @@ Quais e como os elementos do cenário influenciam no game play. Ex.: elevadores,
 
 Obs: as dimensões estão em Largura x Altura.
 
-####Caixa Leve#####
+####Alavanca####
 
-Física: Elemento Móvel, sólido, opaco, afetado pela gravidade e carregável (Incarregável pelo personagem leve).
+Física: Elemento imóvel, solido, opaco, sem colisão física com outros objetos, acionável e precisa ser posicionado uma camada atrás dos personagens e sobre uma superfície sólida.
 
-Dimensões: 100x100 centímetros.
+Dimensões:
+•	Objeto: 100x100 centímetros.
+•	Área de ativação: 160x130 centímetros.
 
-Peso: 50 Quilogramas, mesmo peso do personagem Ágil.
+Ativação: Acionado quando o jogador usar o botão de ação dentro da área de ativação da alavanca, mantendo a acionada até que o comando seja dado novamente.
 
-Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Ágil e metade do personagem Forte, elemento de plataforma, bloquear projéteis, flutuar em água.
+Ela pode também estar associada a um contador de tempo que começa a correr quando ela receber o comando de ativação, ao término do tempo ela recebe o segundo comando de ativação retornando à posição original.
 
-####Caixa Pesada####
+O contador volta a correr assim que ela for acionada novamente.
 
-Física: Elemento Móvel, sólido, opaco, afetado pela gravidade e carregável (Incarregável pelo personagem leve).
+A área de ativação é centralizada no elemento horizontalmente, mas verticalmente não. Verticalmente ela tem 100cm de altura mais um offset de 30 centímetros. (Na prática ela poderia ser 160x160 e centralizada na alavanca. Assim a parte inferior da área de ativação estaria sempre sob o terreno)
 
-Dimensões: 150x150 centímetros.
+Utilidade (s): A alavanca estará associada à um mecanismo de gatilho, o mantendo ativo enquanto ela não receber o comando de ativação novamente.
 
-Peso: 100 Quilogramas, mesmo peso do personagem Forte.
+####Alçapão Acionável por gatilho####
 
-Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Forte e dois personagens Ágil, elemento de plataforma, bloquear projéteis, afundar em água.
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco e afetado pelo comando de gatilhos.
+
+Dimensões: 200x20 centímetros.
+
+Peso: 50 Quilogramas
+
+Ativação: acionada apenas pelo comando de um objeto de gatilho e possui ativação permanente.
+
+Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos, líquidos e ETC.
 
 ####Botão de Pressão Leve####
 
@@ -259,50 +269,35 @@ Ativação: aplicação 100 Quilogramas sobre sua superfície, mesmo peso do per
 
 Utilidade (s): o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
 
-####Alavanca####
+####Caixa Leve#####
 
-Física: Elemento imóvel, solido, opaco, sem colisão física com outros objetos, acionável e precisa ser posicionado uma camada atrás dos personagens e sobre uma superfície sólida.
+Física: Elemento Móvel, sólido, opaco, afetado pela gravidade e carregável (Incarregável pelo personagem leve).
 
-Dimensões:
-•	Objeto: 100x100 centímetros.
-•	Área de ativação: 160x130 centímetros.
+Dimensões: 100x100 centímetros.
 
-Ativação: Acionado quando o jogador usar o botão de ação dentro da área de ativação da alavanca, mantendo a acionada até que o comando seja dado novamente.
+Peso: 50 Quilogramas, mesmo peso do personagem Ágil.
 
-Ela pode também estar associada a um contador de tempo que começa a correr quando ela receber o comando de ativação, ao término do tempo ela recebe o segundo comando de ativação retornando à posição original.
+Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Ágil e metade do personagem Forte, elemento de plataforma, bloquear projéteis, flutuar em água.
 
-O contador volta a correr assim que ela for acionada novamente.
+####Caixa Pesada####
 
-A área de ativação é centralizada no elemento horizontalmente, mas verticalmente não. Verticalmente ela tem 100cm de altura mais um offset de 30 centímetros. (Na prática ela poderia ser 160x160 e centralizada na alavanca. Assim a parte inferior da área de ativação estaria sempre sob o terreno)
+Física: Elemento Móvel, sólido, opaco, afetado pela gravidade e carregável (Incarregável pelo personagem leve).
 
-Utilidade (s): A alavanca estará associada à um mecanismo de gatilho, o mantendo ativo enquanto ela não receber o comando de ativação novamente.
+Dimensões: 150x150 centímetros.
 
-####Porta Acionável por Gatilho####
+Peso: 100 Quilogramas, mesmo peso do personagem Forte.
 
-Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado pelo comando de gatilhos.
+Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Forte e dois personagens Ágil, elemento de plataforma, bloquear projéteis, afundar em água.
 
-Dimensões: 20x300 centímetros
+####Espinhos####
 
-Peso: 50 Quilogramas
+Física: Elemento Imóvel, solido e opaco afetado pelo contato com os personagens.
 
-Ativação: acionada apenas pelo comando de um mecanismo de gatilho possuindo efeito especifico para cada gatilho.
-•	Botão de peso: ativado apenas enquanto o objeto estiver pressionado
-•	Alavanca: ativado até que o próximo comando seja dado.
-•	Chave: ativado permanentemente
+Dimensões: 100x80 centímetros
 
-Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos, líquidos e ETC.
+Ativação: contato com os personagens.
 
-####Alçapão Acionável por gatilho####
-
-Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco e afetado pelo comando de gatilhos.
-
-Dimensões: 200x20 centímetros.
-
-Peso: 50 Quilogramas
-
-Ativação: acionada apenas pelo comando de um objeto de gatilho e possui ativação permanente.
-
-Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos, líquidos e ETC.
+Utilidade (s): Obstáculo de cenário, podendo envolver puzzles.
 
 ####Parede invisível Repulsora####
 
@@ -326,16 +321,6 @@ Exemplo de uso 1: Posicionamento: _Alavanca 1 > Buraco com Espinhos > Chão norm
 
 Opcional: A parede pode ser totalmente invisível até que a primeira colisão com ela seja detectada. Após a primeira colisão com a mesma ela se torna translucida.
 
-####Espinhos####
-
-Física: Elemento Imóvel, solido e opaco afetado pelo contato com os personagens.
-
-Dimensões: 100x80 centímetros
-
-Ativação: contato com os personagens.
-
-Utilidade (s): Obstáculo de cenário, podendo envolver puzzles.
-
 ####Plataforma móvel de dois estados acionável####
 
 Plataforma que transita entre duas coordenadas no espaço em função do estado de algum objeto ativável, como alavancas ou botões. Se o objeto ativável ao qual o Plataforma móvel está atrelado tem o seu estado alterado durante a trajetória do Plataforma móvel, ele continua a transitar até o seu destino e, após o destino 
@@ -349,6 +334,21 @@ Física: Elemento Semimóvel de deslocamento especifico, sólido, opaco e afetad
 Dimensões: Essencialmente o Plataforma móvel é uma plataforma. A altura e largura dessa plataforma pode variar.
 
 Peso: 100kg. Se um personagem ficar embaixo do Plataforma móvel as mecânicas de peso se aplicam da mesma forma que se aplicam para caixas sendo carregadas, com a exceção de que os personagens não podem carregar o Plataforma móvel ao andar debaixo dele. O Plataforma móvel pode ativar botões.
+
+####Porta Acionável por Gatilho####
+
+Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado pelo comando de gatilhos.
+
+Dimensões: 20x300 centímetros
+
+Peso: 50 Quilogramas
+
+Ativação: acionada apenas pelo comando de um mecanismo de gatilho possuindo efeito especifico para cada gatilho.
+•	Botão de peso: ativado apenas enquanto o objeto estiver pressionado
+•	Alavanca: ativado até que o próximo comando seja dado.
+•	Chave: ativado permanentemente
+
+Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos, líquidos e ETC.
 
 ##Mecânicas##
 
