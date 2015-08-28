@@ -240,6 +240,8 @@ Utilidade (s): A alavanca estará associada à um mecanismo de gatilho, o manten
 
 ####Alçapão Acionável por gatilho####
 
+![Elemento Acionavel]
+
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco e afetado pelo comando de gatilhos.
 
 Dimensões: 200x20 centímetros.
@@ -474,3 +476,6 @@ Objetos Acionáveis podem receber comandos de mecanismos de Gatilho que podem al
 #Referências#
 
 *Filmes, livros, jogos e qualquer coisa que tenha ajudado no desenvolvimento.*
+
+
+[Elemento Acionavel] : http://i.imgur.com/vW8wQ7u.png
