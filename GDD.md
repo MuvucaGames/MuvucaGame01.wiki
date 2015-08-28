@@ -254,6 +254,8 @@ Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos,
 
 ####Botão de Pressão Leve####
 
+![Elemento Acionavel]
+
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso, acionável e precisa ser posicionado sobre uma superfície sólida.
 
 Dimensões: 100x20 centímetros.
@@ -264,6 +266,8 @@ Utilidade (s): o Botão estará associado à um mecanismo de gatilho, o mantendo
 Botão de Pressão Pesado
 
 ####Botão de Pressão Pesado####
+
+![Elemento Acionavel]
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso, acionável e precisa ser posicionado sobre uma superfície sólida.
 
@@ -305,6 +309,8 @@ Utilidade (s): Obstáculo de cenário, podendo envolver puzzles.
 
 ####Parede invisível Repulsora####
 
+![Elemento Acionavel]
+
 Ativação por gatilho: Ativa ou desativa o elemento.
 
 Ativação ao toque: Empurra o jogador na direção oposta a si. (Distância percorrida pelo jogador empurrado=Sua 
@@ -327,6 +333,8 @@ Opcional: A parede pode ser totalmente invisível até que a primeira colisão c
 
 ####Plataforma móvel de dois estados acionável####
 
+![Elemento Acionavel]
+
 Plataforma que transita entre duas coordenadas no espaço em função do estado de algum objeto ativável, como alavancas ou botões. Se o objeto ativável ao qual o Plataforma móvel está atrelado tem o seu estado alterado durante a trajetória do Plataforma móvel, ele continua a transitar até o seu destino e, após o destino 
 alcançado, volta para a posição original.
 
@@ -340,6 +348,8 @@ Dimensões: Essencialmente o Plataforma móvel é uma plataforma. A altura e lar
 Peso: 100kg. Se um personagem ficar embaixo do Plataforma móvel as mecânicas de peso se aplicam da mesma forma que se aplicam para caixas sendo carregadas, com a exceção de que os personagens não podem carregar o Plataforma móvel ao andar debaixo dele. O Plataforma móvel pode ativar botões.
 
 ####Porta Acionável por Gatilho####
+
+![Elemento Acionavel]
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido e opaco afetado pelo comando de gatilhos.
 
@@ -478,4 +488,4 @@ Objetos Acionáveis podem receber comandos de mecanismos de Gatilho que podem al
 *Filmes, livros, jogos e qualquer coisa que tenha ajudado no desenvolvimento.*
 
 
-[Elemento Acionavel]
+[Elemento Acionavel]: http://i.imgur.com/AtDunQS.png
