@@ -261,6 +261,8 @@ Ativação: aplicação 50 Quilogramas sobre sua superfície, mesmo peso do pers
 Utilidade (s): o Botão estará associado à um mecanismo de gatilho, o mantendo ativo enquanto estiver pressionado.
 Botão de Pressão Pesado
 
+####Botão de Pressão Pesado####
+
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco, afetado por peso, acionável e precisa ser posicionado sobre uma superfície sólida.
 
 Dimensões: 150x20 centímetros.
