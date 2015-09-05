@@ -364,6 +364,27 @@ Ativação: acionada apenas pelo comando de um mecanismo de gatilho possuindo ef
 
 Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos, líquidos e ETC.
 
+
+####Porta Acionável por Gatilho####
+
+![Elemento Acionavel]
+
+A esteira é uma plataforma que desloca objetos que estão em cima dela se esses objetos forem móveis (os personagens jogáveis, caixas…). O peso desses elementos não influencia na velocidade a qual ele são deslocados.
+Visualmente o elemento esteira pode ser posto sobre um chão já existente, ocupando o mesmo espaço.
+A esteira pode funcionar automaticamente, como também pode ser ativada ou desativada em função de algum objeto acionável.
+
+Atributos:
+
+Direção: Define se a plataforma vai deslocar os objetos para esquerda, ou para direita.
+Velocidade: A velocidade na qual esses objetos vão ser deslocados.
+
+*A princípio a esteira poderia ser disposta não apenas horizontalmente, mas também em um ângulo. Mas é algo que precisa ser testado ou discutido*
+
+
+(cm, largura x altura)
+*largura indefinida* x 25
+A esteira é uma plataforma que pode ter um tamanho variável de extensão.
+
 ##Mecânicas##
 
 ####Carregar####
