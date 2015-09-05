@@ -365,7 +365,7 @@ Ativação: acionada apenas pelo comando de um mecanismo de gatilho possuindo ef
 Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos, líquidos e ETC.
 
 
-####Porta Acionável por Gatilho####
+####Esteira####
 
 ![Elemento Acionavel]
 
