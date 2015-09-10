@@ -509,4 +509,4 @@ Objetos Acionáveis podem receber comandos de mecanismos de Gatilho que podem al
 *Filmes, livros, jogos e qualquer coisa que tenha ajudado no desenvolvimento.*
 
 
-[Elemento Acionavel](Elemento Acionável): http://i.imgur.com/ceC4ldD.png
+[Elemento Acionavel]: http://i.imgur.com/ceC4ldD.png
