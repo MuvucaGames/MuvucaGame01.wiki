@@ -240,7 +240,7 @@ Utilidade (s): A alavanca estará associada à um mecanismo de gatilho, o manten
 
 ####Alçapão Acionável por gatilho####
 
-![Elemento Acionavel]
+![Elemento Acionavel](Elemento Acionável)
 
 Física: Elemento Semimóvel de deslocamento especifico e unidirecional, sólido, opaco e afetado pelo comando de gatilhos.
 
