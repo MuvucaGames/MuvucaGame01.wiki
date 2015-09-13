@@ -58,6 +58,8 @@
 
 - [Caixa Pesada](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#caixa-pesada)
 
+- [Escada Fixa](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#escada-fixa)
+
 - [Botão de Pressão Leve](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#bot%C3%A3o-de-press%C3%A3o-leve)
 
 - [Botão de Pressão Pesado](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#bot%C3%A3o-de-press%C3%A3o-pesado)
