@@ -297,6 +297,22 @@ Peso: 100 Quilogramas, mesmo peso do personagem Forte.
 
 Utilidade (s): ativar mecanismos de peso conseguindo substituir o personagem Forte e dois personagens Ágil, elemento de plataforma, bloquear projéteis, afundar em água.
 
+####Escada Fixa####
+Física: Elemento imóvel, solido, opaco, sem colisão física com outros objetos e precisa ser posicionado uma camada atrás dos personagens. Algum lado (topo, base, esquerda, direita) precisa estar encostado em um objeto sólido.
+
+Dimensões: 100x? centímetros (a altura será variável).	
+
+Ativação: A Escada Fixa é acionada (faz efeito) quando o personagem está no topo da Escada Fixa ou quando mais de 50% da área do personagem está sobre a Escada Fixa e o botão de “subir/descer” estiver pressionado, caso contrário a Escada Fixa não deve ser acionada (o personagem continuará seu movimento normal).
+O personagem pode acionar a Escada Fixa a partir de qualquer ponto (ex: da base, do meio, do topo).
+O topo da Escada Fixa deve se comportar como área sólida quando o Personagem estiver sobre ela e não acionar os botões de “subir/descer”. (Exemplo: se o Personagem passar correndo pelo topo de uma escada posicionada entre 2 áreas de chão, deverá ter seu movimento contínuo, e não cair na escada).
+Uma vez acionada, a Escada Fixa permanece nesse estado até que o Personagem chegue ao Topo ou que mais de 50% da área do personagem saia da escada.
+
+Movimentos: A Escada Fixa permite movimentos para “subir”, “descer”, esquerda, direita, pulo para a esquerda e pulo para a direita. 
+A Escada Fixa não altera a velocidade de movimento do Personagem
+
+Utilidade (s): Permite que o personagem se mova para cima e para baixo no cenário (eixo Y)
+Posicionamento: A Escada Fixa precisa estar apoiada em algum objeto sólido (no topo, na base ou um dos lados). Deve ser discutido se a escada poderá ser adicionada ao cenário em ângulos distintos (diferentes de 90º ao eixo X)
+
 ####Espinhos####
 
 Física: Elemento Imóvel, solido e opaco afetado pelo contato com os personagens.
