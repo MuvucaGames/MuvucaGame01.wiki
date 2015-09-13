@@ -313,6 +313,8 @@ A Escada Fixa não altera a velocidade de movimento do Personagem
 Utilidade (s): Permite que o personagem se mova para cima e para baixo no cenário (eixo Y)
 Posicionamento: A Escada Fixa precisa estar apoiada em algum objeto sólido (no topo, na base ou um dos lados). Deve ser discutido se a escada poderá ser adicionada ao cenário em ângulos distintos (diferentes de 90º ao eixo X)
 
+card: https://trello.com/c/vTI0hLG9
+
 ####Espinhos####
 
 Física: Elemento Imóvel, solido e opaco afetado pelo contato com os personagens.
