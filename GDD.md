@@ -403,6 +403,26 @@ Velocidade: A velocidade na qual esses objetos vão ser deslocados.
 *largura indefinida* x 25
 A esteira é uma plataforma que pode ter um tamanho variável de extensão.
 
+
+##Bola Rolante##
+Trata-se de uma bola que ao ser lançada na direção do personagem pode atrasar sua movimentação.
+A bola pode ser spawnada em uma posição específica quando algum personagem passar por um trigger, ou pode permanecer estática em um local até que algum outro mecanismo empurre essa bola.
+*Ex1: O personagem começa a subir uma rampa, nesse instante uma bola é spawnada no topo da rampa (fora do campo de visão do jogador).
+Ex2: O personagem ativa um botão para abrir uma porta, mas esse botão também ative um mecânismo que empurra uma bola e a faz rolar na direção do personagem.*
+
+A bola pode quicar.
+A altura do primeiro quique deve ser maior que o personagem ágil e menor que o personagem forte. Assim existe a possibilidade do jogador se desvencilhar da bola tanto pulando, quanto calculando o timing para passar debaixo dela com o personagem ágil.
+Como é um elemento físico a física do jogo naturalmente vai fazer a bola quicar cada vez mais baixo.
+
+*Nesse aspecto é importante pro level design tentar projetar armadilhas com a bola rolante de maneira que ela esteja quicando em seu ápice no local onde é planejado que ela seja um obstáculo para os personagens. Justamente para criar essa dinâmica de possibilidades entre as maneiras das quais escapar da bola
+Se ela chegar neles muito tarde vai estar quicando pouco, deixando pouca opção pro jogador.*
+
+
+##Dimensões##
+(cm, largura x altura)
+40x40
+Peso: 50kg
+
 ##Mecânicas##
 
 ####Carregar####
