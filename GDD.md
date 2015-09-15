@@ -417,8 +417,7 @@ Como é um elemento físico a física do jogo naturalmente vai fazer a bola quic
 *Nesse aspecto é importante pro level design tentar projetar armadilhas com a bola rolante de maneira que ela esteja quicando em seu ápice no local onde é planejado que ela seja um obstáculo para os personagens. Justamente para criar essa dinâmica de possibilidades entre as maneiras das quais escapar da bola
 Se ela chegar neles muito tarde vai estar quicando pouco, deixando pouca opção pro jogador.*
 
-
-##Dimensões##
+Dimensões
 (cm, largura x altura)
 40x40
 Peso: 50kg
