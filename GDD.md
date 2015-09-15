@@ -418,6 +418,7 @@ Como é um elemento físico a física do jogo naturalmente vai fazer a bola quic
 Se ela chegar neles muito tarde vai estar quicando pouco, deixando pouca opção pro jogador.*
 
 Dimensões(cm, largura x altura): 40x40
+
 Peso: 50kg
 
 
