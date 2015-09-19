@@ -421,6 +421,23 @@ Dimensões(cm, largura x altura): 40x40
 
 Peso: 50kg
 
+##Escada Acionável ##
+
+![Elemento Acionavel]
+
+Uma escada que inicia-se retraída mas, ao ser acionada, abre-se para que possa ser utilizada pelos personagens. O acionamento da escada pode estar atrelado a um elemento acionável, como botões, alavancas etc…
+A escada fica em um layer posterior aos personagens, então eles não colidem.
+
+Dimensões (cm, largura x altura)
+
+Retraída: 100 x 100
+Acionada 50 x X
+
+A escada acionada pode ter tamanhos variáveis, fica a critério do level design estabelecer o tamanho de cada escada de acordo com o desejado.
+
+Ex:
+![Escada Acionável](https://trello-attachments.s3.amazonaws.com/55d9ff4450f17a9d4dd1002e/500x248/32f2ef2e53113a84ab30f2de8e45441f/Escada.jpg)
+
 
 ##Mecânicas##
 
