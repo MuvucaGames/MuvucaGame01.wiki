@@ -45,51 +45,7 @@ P1 fica estupefato e vira P2 e diz:
 
 ##NO GAMESHOW##
 
-
-O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. Junto com eles, está no programa um outro casal que vê-se na mesma situação que eles. No meio deles está um apresentador robusto usando um terno que mal cabe em seu corpo.
-
-
-Eles ouvem o diretor do programa começar a contagem e dizer :
-
-*-Ok! Estamos no ar!*
-
-O apresentador então começa a falar:
-
-*-Boa tarde minha senhora e meu senhor aí de casa! Começamos mais um Amantes Desesperados e hoje nós temos dois casais que estão em pé de guerra. Mas sem mais delongas, vamos à primeira prova do dia!*
-
-
-(Fica aqui a deixa para a galera do game design pensar e desenvolver cada uma das provas/dos puzzles do programa, como por exemplo: corrida com obstáculos sobre uma piscina de lama, ou até um desafio para atravessar uma piscina pulando em balões ao melhor estilo Olimpiadas do Faustão, lembrando sempre de incluir o apresentador na transição de fases apresentando cada prova e uma comemoração do casal ) 
-
-
-As provas vão se desenrolando e os noivos vão abrindo uma imensa vantagem ao completar cada um dos desafios propostos antes do casal rival que vai ficando cada vez mais e mais nervoso com a derrota.
-Ao fim das provas o apresentador volta à cena e diz:
-
-*-E parece que nós tivemos um massacre. E com uma vitória esmagadora o casal (sobrenome/nome dos noivos) é o campeão de hoje e ganhou 20 mil reais.*
-
-
-E o dinheiro é entregue em uma maleta para eles enquanto eles comemoram sua vitória e notas caem do teto enquanto o casal rival vai saindo do set triste e cabisbaixo. P2 os vê e diz para P1:
-
-*-Eles estão tão tristes, você não acha que a gente deveria dividir com eles?*
-
-
-P1 responde também comovido:
-
-*-Sim, não é justo com eles!*
-
-P2 vai até a noiva rival toca em seu ombro e diz:
-
-*-Nós queríamos dividir a grana com vocês*
-
-Sua rival diz:
-
-*-Dividir?*
-
-P2:
-
-*-Sim, não achamos justo vocês se humilharem e não levarem nada*
-
-E os dois casais saem juntos do set de filmagem com uma maleta.
-
+(aqui será adicionado o conteúdo do texto referente ao ato)
 
 #Salão#
 
