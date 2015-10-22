@@ -52,9 +52,8 @@ Os jogadores agora notarão os “poderes” dos noivos amplificados por seus tr
 
 
 Agora num ambiente selvagem e cheio de perigos num viveiro. A floricultura é um local onde as plantas criam vidas e esses serão os inimigos do casal.
+Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim conseguirem se livrar daqueles bichos e conseguir as flores para o casamento
 
-
-##..........ESCREVENDO.........##
 
 
 ##Final:##
