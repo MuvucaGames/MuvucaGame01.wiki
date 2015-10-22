@@ -11,7 +11,7 @@ O roteiro base é a parte mais "crua" do roteiro é de onde toda a história e d
 
 
 
-##FASE ZERO - PRÓLOGO (PEDIDO DE CASAMENTO E JANTAR)## 
+##FASE ZERO - PRÓLOGO (PEDIDO DE CASAMENTO E JANTAR) ## 
 
 
 Um casal de namorados decide se casar. Depois de alguns anos juntos namorando desde o colegial e já morando juntos, acham que agora é o momento ideal para se casar. Para dar a notícia da decisão o casal faz uma reunião com os familiares. Os pais, irmãos, tios e primos dos dois estão presentes.
