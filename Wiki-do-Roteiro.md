@@ -66,7 +66,150 @@ Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muv
 
 #Pedido de Casamento#
 
-(aqui será adicionado o conteúdo do texto referente ao ato)
+ ## Prólogo-P2##
+
+
+
+P2 está atrasado/a. Mais atrasado/a do que o normal. 
+
+O jantar na casa de seu sogro já estava para começar. Ele/a deveria ter saído mais cedo, mas agora era muito tarde para pensar nisso, o jantar não era a única coisa que ele faria naquela noite. Ele/a precisava ir para lá o mais rápido possível agora. E com isso em mente, ele/a saiu correndo de casa.
+
+
+
+##Prologo-P1##
+
+
+
+P1 está atrasado/a. Muito mais atrasado/a do que o normal
+
+O jantar na casa de seu pai já estava para começar e ele/a ainda não havia saído de casa. Para ele/a, esse não seria somente mais um jantar em família. E assim, P1 saiu correndo de casa.
+
+
+
+##O Encontro##
+
+ 
+Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do sogro de P1, se encontram se beijam rapidamente e logo, embarassado, P2 diz:
+
+
+-*Bom...Parece que a gente realmente não é muito bom com horários!*
+
+
+P1, logo responde:
+
+
+-*Pois é*
+
+
+E assim, vai entrando na casa, mas, rapidamente P2 o/a para e diz, muito nervoso/a:
+
+
+-*Ei...er...Você quer casar comigo?*
+
+
+P1 responde, muito surpreendida:
+
+
+-*Que?!*
+
+
+P2, rapidamente, se ajoelha e ainda mais nervoso/a lhe diz:
+
+
+-Você quer casar comigo?
+
+
+Se instaura aqui um silêncio mortal por alguns segundos até que, finalmente lhe diz:
+
+
+-*É claro que eu quero!*  
+
+
+Assim, P2 se levanta, os dois abraçam e eles adentram as portas da casa.  
+
+
+##O Jantar##
+ 
+
+Todos estavam lá, os sobrinhos, as noras, os cunhados, os sogros, os filhos, os tios, os primos, P2 sentia que aquele era o momento perfeito para anunciar à todos a união do casal, afinal agora estava feito, ela/e havia aceitado.
+
+
+Mas, ainda não era hora. Antes, todos precisavam falar aqueles mesmos clichês de toda reunião de família. Todos precisavam ouvir aquelas mesmas piadas de sempre, aquelas mesmas histórias constrangedoras como sempre o faziam.
+
+
+Quando já havia se passado quase uma hora de papo furado, P2, já entediado, tomou coragem levantou-se, encheu seus pulmões e mais nervoso do que nunca disse:
+
+-*Eu pedi ela/e em casamento ... e ... ela/e aceitou*
+
+
+Ele parou por um tempo tomou fôlego e completou:
+
+
+-*Nós vamos nos casar*
+
+
+E subitamente, a sala foi tomada por um silêncio frio e a tensão na sala cresceu cada vez mais, até que o dono da casa, o sogro de P1 lhes disse:
+
+
+
+-*Filho/a você tem certeza disso? Voce sabe que pode conseguir coisas melhores, não sabe?*
+
+
+P1 diz:
+
+
+-*É claro que eu tenho pai, nós nos amamos*
+
+
+O sogro responde:
+
+-*Mas como diabos vocês vão pagar por isso? A gente não tem dinheiro pra isso agora*
+
+
+P2:
+
+
+-*A gente vai dar um jeito!*
+
+
+Após a categórica afirmação, o cunhado que sentara ao lado do anfitrião lhes diz:
+
+
+-*Vocês são muito irresponsáveis ainda. Acreditem, o casamento cobra muito de você*
+
+
+P2, contrariado/a,  logo lhe responde:
+
+
+-*A gente sabe o que nós vamos enfrentar , mas a gente acha que consegue se virar!*
+
+
+O dono da casa continua:
+
+
+-*Vocês não acham que namoram há muito pouco tempo?...*
+
+
+Sua esposa, mãe de P1, inconformada, entra na discussão e completa :
+
+
+-*Vocês são muito novos, mal saíram de casa!*
+
+
+P1, já cansada/o de tudo aquilo, diz irritada:
+
+
+-*A gente sabe se cuidar, sabemos o que estamos fazendo!*
+
+ 
+Logo após o fim da frase, umas de suas tias, ousadamente diz:
+
+
+-*Ai que fofo! Eles acham que já tem idade para casar!*
+
+
+E nesse ponto, todos começaram a rir e a debochar do jovem casal. E motivo de piada, o casal se sentou, triste, frente a desaprovação de seus pais e familiares.
+
 
 #Gameshow#
 
