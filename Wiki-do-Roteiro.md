@@ -1,12 +1,12 @@
 #O Documento do Roteiro#
 
-Aqui estão reunidos todos os atos pertencentes ao roteiro do nosso jogo. Todos esse atos e essas partes do roteiro são provenientes da nossa magnífica página no trello, cujo link está aqui : https://trello.com/b/9Zdn7gXx/roteiro e também oriundas da dedicação dos nossos queridos membros. Os atos estarão reunidos abaixo:
+**Aqui estão reunidos todos os atos pertencentes ao roteiro do nosso jogo. Todos esse atos e essas partes do roteiro são provenientes da nossa magnífica página no trello, cujo link está aqui : https://trello.com/b/9Zdn7gXx/roteiro e também oriundas da dedicação dos nossos queridos membros. Os atos estarão reunidos abaixo:**
 
-Porém antes tudo segue o roteiro base sobre o qual foram escritos esses textos
+**Porém antes tudo segue o roteiro base sobre o qual foram escritos esses textos**
 
 #Roteiro Base#
 
-O roteiro base é a parte mais "crua" do roteiro é de onde toda a história e de onde os atos emergiram, porém durante o desenvolvimento alguns pontos foram alterados, outros expandidos, alguns até adicionados. Porém o disponível abaixo é a sua versão original, sem tirar nem por (talvez com uma leve formatação):
+**O roteiro base é a parte mais "crua" do roteiro é de onde toda a história e de onde os atos emergiram, porém durante o desenvolvimento alguns pontos foram alterados, outros expandidos, alguns até adicionados. Porém o disponível abaixo é a sua versão original, sem tirar nem por (talvez com uma leve formatação):**
 
 
 
@@ -62,7 +62,7 @@ O ULTIMO chefe seria então o pai da noiva (com suporte da mãe), que era o “c
 
 #Roteiro Final#
 
-Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro final disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de P1 e P2 onde P1 seria o personagem "forte", mais lento e P2, o personagem ágil, "fraco". Finalmente, o roteiro final está disponível abaixo:
+**Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro final disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de P1 e P2 onde P1 seria o personagem "forte", mais lento e P2, o personagem ágil, "fraco". Finalmente, o roteiro final está disponível abaixo:**
 
 #Pedido de Casamento#
 
