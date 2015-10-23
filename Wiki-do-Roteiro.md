@@ -4,7 +4,7 @@
 
 **Porém antes tudo segue o roteiro base sobre o qual foram escritos esses textos**
 
-##Roteiro Base##
+#Roteiro Base#
 
 **O roteiro base é a parte mais "crua" do roteiro é de onde toda a história e de onde os atos emergiram, porém durante o desenvolvimento alguns pontos foram alterados, outros expandidos, alguns até adicionados. Porém o disponível abaixo é a sua versão original, sem tirar nem por (talvez com uma leve formatação):**
 
@@ -60,7 +60,7 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 O ULTIMO chefe seria então o pai da noiva (com suporte da mãe), que era o “cabeça’’ por trás de toda aquele inferno astral para os dois conseguirem se casar. No final rola um discurso dos dois que ninguém pode decidir o que eles podem fazer e que o amor sempre prevalecerá a qualquer interferência e não importa se as pessoas não gostem ou desaprovem. Eles irão se casar mesmo se não tiver uma festa de casamento. 
 
 
-##Roteiro Final##
+#Roteiro Final#
 
 **Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro final disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de P1 e P2 onde P1 seria o personagem "forte", mais lento e P2, o personagem ágil, "fraco". Finalmente, o roteiro final está disponível abaixo:**
 
