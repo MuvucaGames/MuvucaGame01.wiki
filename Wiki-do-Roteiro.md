@@ -4,14 +4,14 @@
 
 **Porém antes tudo segue o roteiro base sobre o qual foram escritos esses textos**
 
-#Roteiro Base#
+##Roteiro Base##
 
 **O roteiro base é a parte mais "crua" do roteiro é de onde toda a história e de onde os atos emergiram, porém durante o desenvolvimento alguns pontos foram alterados, outros expandidos, alguns até adicionados. Porém o disponível abaixo é a sua versão original, sem tirar nem por (talvez com uma leve formatação):**
 
 
 
 
-##FASE ZERO-PRÓLOGO-PEDIDO DE CASAMENTO E JANTAR## 
+###FASE ZERO-PRÓLOGO-PEDIDO DE CASAMENTO E JANTAR### 
 
 
 Um casal de namorados decide se casar. Depois de alguns anos juntos namorando desde o colegial e já morando juntos, acham que agora é o momento ideal para se casar. Para dar a notícia da decisão o casal faz uma reunião com os familiares. Os pais, irmãos, tios e primos dos dois estão presentes.
@@ -21,7 +21,7 @@ Os sogros não aprovam a ideia e dizem que não vão apoiar pelos dois serem mui
 Os noivos querem se casar do mesmo jeito, sem nenhuma aprovação ou ajuda, porque né, estamos no século 21, foda-se a aprovação dos pais/sociedade. Eles vão sim dar esse passo adiante pois o amor deles é maior do que tudo isso que acontece fora da relação deles e eles podem dar um jeito juntos.
 
 
-##PRIMEIRA FASE–GAME SHOW:-Juntando Grana##
+###PRIMEIRA FASE–GAME SHOW:-Juntando Grana###
 
 
 O primeiro passo dos dois é começar a organização para a festa de casamento. Sem nenhum rito religioso nem nada. Apenas no civil. Mas querem fazer uma festa que seja lembrada por todos os seus amigos, pois aquele momento é um dos momentos mais importantes da vida deles, a união e a concretização de seu amor. O casamento será apenas no civil mesmo mais com elementos diversificados como salão de festa, bolo, flores, decoração, música/banda e tudo que um casamento tem direito.
@@ -33,7 +33,7 @@ Depois de ganharem o prêmio, uma barra de ORÇAMENTO com os $$ ficará na “te
 Nessa fase os noivos ainda vestirão roupas normais e a mecânica será bem simples, sem os “poderes” dos itens. Apenas para iniciar o jogador ao jogo.
 
 
-##SEGUNDA FASE – SALÃO DE FESTAS: - Onde faremos nosso casamento?##
+###SEGUNDA FASE – SALÃO DE FESTAS: - Onde faremos nosso casamento?###
 
 Com o dinheiro em mãos, os noivos começam os preparativos para a festa do casamento e vão checar os possíveis salões de festas da cidade. Dos 4 salões da cidade, 3 já estão alugados para dali cinco meses e só resta um para a locação. (São os sogros agindo para impedir o casamento). Nessa fase podem haver uma espécie de “corrida” até o salão disponível e se os noivos não chegarem a tempo, é capaz que ele também seja alugado. 
 
@@ -41,7 +41,7 @@ Com o dinheiro em mãos, os noivos começam os preparativos para a festa do casa
 Chegando lá na porta eles dão de frente com a Tia avó gêmea da mãe do noivo e então eles caem na porrada. Ela tem o poder de “congelar o tempo” (atrasar os noivos) e os noivos tem que derrotar ela antes que ela entre pela porta do salão. O salão é alugado com sucesso e a tia diz que eles não conseguirão nada além daquilo e some.
 
 
-##TERCEIRA FASE – TERNOS E VESTIDOS: - Um toque de magia##
+###TERCEIRA FASE – TERNOS E VESTIDOS: - Um toque de magia###
 
 
 Agora é a vez dos noivos arranjarem seus trajes com poderes e começar o jogo de verdade! Os dois vão arranjar seus belos trajes do casório num alfaiate (Estilo Kingsman) Lá daremos a opção de customizar os personagens com suas roupas. Cartola para o noivo? Qual vestido para noiva? Eles estarão só experimentando as roupas mas logo depois de se decidirem, alguém invade a loja com a intensão de queima-la por inteiro. Não resta opção para os novos a não ser lutarem com aquele lunático piromaníaco e assim ficam com as roupas até o final do jogo (quando estarão bem debilitadas e rasgadas, mas lá teremos uma surpresa). Esse lunático fumante e piromaníaco será o pai do noivo. Depois de derrotar ele os dois ganham um item de fogo. (gravata e anel)
@@ -56,18 +56,18 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 
 
-##Final:##
+###Final:###
 O ULTIMO chefe seria então o pai da noiva (com suporte da mãe), que era o “cabeça’’ por trás de toda aquele inferno astral para os dois conseguirem se casar. No final rola um discurso dos dois que ninguém pode decidir o que eles podem fazer e que o amor sempre prevalecerá a qualquer interferência e não importa se as pessoas não gostem ou desaprovem. Eles irão se casar mesmo se não tiver uma festa de casamento. 
 
 
-#Roteiro Final#
+##Roteiro Final##
 
 **Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro final disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de P1 e P2 onde P1 seria o personagem "forte", mais lento e P2, o personagem ágil, "fraco". Finalmente, o roteiro final está disponível abaixo:**
 
-#Pedido de Casamento#
+##Pedido de Casamento##
 
 
-##Prólogo-P2##
+###Prólogo-P2###
 
 
 
@@ -77,7 +77,7 @@ O jantar na casa de seu sogro já estava para começar. Ele/a deveria ter saído
 
 
 
-##Prologo-P1##
+###Prologo-P1###
 
 
 
@@ -87,7 +87,7 @@ O jantar na casa de seu pai já estava para começar e ele/a ainda não havia sa
 
 
 
-##O Encontro##
+###O Encontro###
 
  
 Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do sogro de P1, se encontram se beijam rapidamente e logo, embarassado, P2 diz:
@@ -129,7 +129,7 @@ Se instaura aqui um silêncio mortal por alguns segundos até que, finalmente lh
 Assim, P2 se levanta, os dois abraçam e eles adentram as portas da casa.  
 
 
-##O Jantar##
+###O Jantar###
  
 
 Todos estavam lá, os sobrinhos, as noras, os cunhados, os sogros, os filhos, os tios, os primos, P2 sentia que aquele era o momento perfeito para anunciar à todos a união do casal, afinal agora estava feito, ela/e havia aceitado.
