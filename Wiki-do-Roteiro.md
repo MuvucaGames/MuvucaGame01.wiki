@@ -21,7 +21,7 @@ Os sogros não aprovam a ideia e dizem que não vão apoiar pelos dois serem mui
 Os noivos querem se casar do mesmo jeito, sem nenhuma aprovação ou ajuda, porque né, estamos no século 21, foda-se a aprovação dos pais/sociedade. Eles vão sim dar esse passo adiante pois o amor deles é maior do que tudo isso que acontece fora da relação deles e eles podem dar um jeito juntos.
 
 
-##PRIMEIRA FASE – GAME SHOW: - Juntando Grana##
+##PRIMEIRA FASE–GAME SHOW:-Juntando Grana##
 
 
 O primeiro passo dos dois é começar a organização para a festa de casamento. Sem nenhum rito religioso nem nada. Apenas no civil. Mas querem fazer uma festa que seja lembrada por todos os seus amigos, pois aquele momento é um dos momentos mais importantes da vida deles, a união e a concretização de seu amor. O casamento será apenas no civil mesmo mais com elementos diversificados como salão de festa, bolo, flores, decoração, música/banda e tudo que um casamento tem direito.
@@ -66,7 +66,7 @@ Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muv
 
 #Pedido de Casamento#
 
- ## Prólogo-P2##
+ ##Prólogo-P2##
 
 
 
