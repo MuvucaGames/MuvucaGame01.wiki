@@ -451,6 +451,7 @@ Dimensões (cm, largura x altura):
 Essencialmente o Plataforma móvel é uma plataforma. A altura e largura dessa plataforma pode variar.
 
 Velocidade: variável
+
 *A velocidade é algo que precisa ser lapidado de acordo com cada situação específica. Cabe ao level designer ajustar esse valor*
 
 ##Mecânicas##
