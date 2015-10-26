@@ -439,6 +439,20 @@ Ex:
 ![Escada Acionável](https://trello-attachments.s3.amazonaws.com/55d9ff4450f17a9d4dd1002e/500x248/32f2ef2e53113a84ab30f2de8e45441f/Escada.jpg)
 
 
+####Plataforma móvel automática####
+
+Plataforma que fica transitando entre duas coordenadas no espaço.
+
+Física: Elemento Semimóvel de deslocamento especifico, sólido e opaco
+
+Peso: 100kg. Se um personagem ficar embaixo do Plataforma móvel as mecânicas de peso se aplicam da mesma forma que se aplicam para caixas sendo carregadas, com a exceção de que os personagens não podem carregar o Plataforma móvel ao andar debaixo dele. O Plataforma móvel pode ativar botões.
+
+Dimensões (cm, largura x altura):
+Essencialmente o Plataforma móvel é uma plataforma. A altura e largura dessa plataforma pode variar.
+
+Velocidade: variável
+*A velocidade é algo que precisa ser lapidado de acordo com cada situação específica. Cabe ao level designer ajustar esse valor*
+
 ##Mecânicas##
 
 ####Carregar####
