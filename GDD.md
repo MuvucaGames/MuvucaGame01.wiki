@@ -404,7 +404,7 @@ Velocidade: A velocidade na qual esses objetos vão ser deslocados.
 A esteira é uma plataforma que pode ter um tamanho variável de extensão.
 
 
-##Bola Rolante##
+####Bola Rolante####
 Trata-se de uma bola que ao ser lançada na direção do personagem pode atrasar sua movimentação.
 A bola pode ser spawnada em uma posição específica quando algum personagem passar por um trigger, ou pode permanecer estática em um local até que algum outro mecanismo empurre essa bola.
 *Ex1: O personagem começa a subir uma rampa, nesse instante uma bola é spawnada no topo da rampa (fora do campo de visão do jogador).
@@ -421,7 +421,7 @@ Dimensões(cm, largura x altura): 40x40
 
 Peso: 50kg
 
-##Escada Acionável ##
+####Escada Acionável ####
 
 ![Elemento Acionavel]
 
