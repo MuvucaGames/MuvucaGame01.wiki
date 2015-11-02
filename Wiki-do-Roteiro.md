@@ -117,7 +117,7 @@ P1 responde, muito surpreendida:
 P2, rapidamente, se ajoelha e ainda mais nervoso/a lhe diz:
 
 
--Você quer casar comigo?
+*-Você quer casar comigo?*
 
 
 Se instaura aqui um silêncio mortal por alguns segundos até que, finalmente lhe diz:
@@ -214,7 +214,193 @@ E nesse ponto, todos começaram a rir e a debochar do jovem casal. E motivo de p
 
 #Gameshow#
 
-(aqui será adicionado o conteúdo do texto referente ao ato)
+###PRÓLOGO###
+
+Após verem a desaprovação de sua família com o casamento, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discutia e zombava dos jovens e do quão novos eles ainda eram para o matrimônio.Naquele momento sua vontade de se casar era maior do que nunca.
+
+
+Assim, o jantar se passou e após uma longa hora, todos os parentes haviam ido embora e o casal voltou preocupado porém confiante para casa de P1. Lá, eles sentaram-se no sofá em frente à TV e P1 disse preocupado:
+
+
+*-Como a gente vai conseguir pagar a festa agora?*
+
+
+P2:
+
+
+*-Eu não sei, mas a gente tem que pensar em algo e rápido.*
+
+
+P1 vai passando os canais na TV, entediado e triste, até que chega em um canal onde um game show de casais está acontecendo e o apresentador está dizendo:
+
+
+*-Quem vai querer 20 mil reais! É o casal da direita ou o casal da esquerda? Quem vai ganhar esta bolada?*
+
+
+P1 fica estupefato e vira P2 e diz:
+
+
+*-Eu tenho uma ideia!*
+
+
+P2:
+
+
+*-O que?*
+
+
+P1:
+
+
+*-A gente vai entrar nesse gameshow*
+
+
+P2, parece não gostar da ideia e relutante diz:
+
+
+*-Mas...*
+
+
+P1, a/o interrompe dizendo:
+
+
+*-Essa é a nossa única chance, onde mais a gente vai conseguir tanto dinheiro!*
+
+
+
+P2:
+
+
+*-Mas...*
+
+
+P1:
+
+
+*-Nossa  única chance...*
+
+
+P2:
+
+
+*-Tá bom... A gente vai entrar nesse gameshow*
+
+
+
+E, assim, os dois decidem entrar no programa  e tentar conseguir o dinheiro para o tão querido casamento.
+
+
+###NO GAMESHOW###
+
+
+O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. Junto com eles, está no programa um outro casal que vê-se na mesma situação que eles. No meio deles está um apresentador robusto usando um terno que mal cabe em seu corpo.
+
+
+Eles ouvem o diretor do programa começar a contagem e dizer :
+
+
+*-3*
+
+
+*-2*
+
+
+*-1*
+
+
+*-Ok! Estamos no ar!*
+
+
+O apresentador então começa a falar:
+
+
+*-Boa tarde minha senhora e meu senhor aí de casa! Começamos mais um Amantes Desesperados e hoje nós temos dois casais que estão em pé de guerra, os dois concorrendo a uma bolada que pode mudar as suas vidas. Quem será que vai ganhar 20 mil reais hoje aqui ao vivo no nosso programa?*
+
+*-E agora, vamos à primeira prova do dia...*
+
+
+*-Mas antes,vamos aos comercias. É rapidinho, a gente já volta*
+
+
+E o diretor grita:
+
+
+*-E corta!*
+
+
+P1, nervoso/a cochicha para P2 :
+
+
+*-Eu to nervoso/a, talvez a não devesse ter vindo.
+
+
+P2 diz:
+
+
+*-A ideia de vir aqui foi sua, agora a gente vai ficar!*
+ 
+
+Após afala de P2, eles ouvem o diretor gritar ao fundo:
+
+
+*-E nós voltamos em:*
+
+
+*-3*
+
+
+*-2*
+
+
+*-1*
+
+
+Quando o diretor diz isso, o apresentador volta a cena dizendo:
+
+*-E nós estamos no ar novamente e agora à primeira prova do dia!*
+
+
+(Fica aqui a deixa para a galera do game design pensar e desenvolver cada uma das provas/dos puzzles do programa, como por exemplo: corrida com obstáculos sobre uma piscina de lama, ou até um desafio para atravessar uma piscina pulando em balões ao melhor estilo Olimpiadas do Faustão, tentando sempre  incluir falas apresentador na transição de fases) 
+
+
+As provas vão se desenrolando e os noivos vão abrindo uma imensa vantagem ao completar cada um dos desafios propostos antes do casal rival que vai ficando cada vez mais e mais nervoso com a derrota.
+Ao fim das provas o apresentador volta à cena e diz:
+
+
+*-E parece que nós tivemos um massacre, pela primeira vez nesse programa. E com uma vitória esmagadora, o casal da esquerda é o vencedor de hoje do Amantes Desesperados e ganhou 20 mil reais em certificados de barras de ouro (que valem mais que dinheiro) .*
+
+
+E o ajudante de palco do programa entra no palco com um cheque e entrega para o casal vencedor enquanto eles comemoram sua vitória e papel picado cai do teto e o casal rival vai saindo do set triste e cabisbaixo. Após muito comemorar, P2 os vê e diz para P1:
+
+
+*-Eles estão tão tristes, você não acha que a gente deveria dividira grana com eles? Eles se humilharam e se esforçaram tanto quanto nós!*
+
+
+P1 responde também comovido:
+
+
+*-Sim, não é justo com eles!*
+
+
+P2 vai até a noiva rival toca em seu ombro e diz:
+
+
+*-Ei...Nós queríamos dividir a grana com vocês*
+
+
+Sua rival diz:
+
+
+*-Dividir?*
+
+
+P2:
+
+*-Sim, não achamos justo vocês se humilharem conosco e não levarem nada pra casa*
+
+
+E os dois casais saem juntos do set de filmagem, felizes carregando o cheque que haviam ganhado.
+
 
 #Salão#
 
