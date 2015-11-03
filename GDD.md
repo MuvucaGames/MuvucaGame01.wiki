@@ -454,6 +454,27 @@ Velocidade: variável
 
 *A velocidade é algo que precisa ser lapidado de acordo com cada situação específica. Cabe ao level designer ajustar esse valor*
 
+####Jogo de Cores####
+
+![Elemento Acionavel]
+
+O Jogo de Cores é um objeto com um display que exibe uma entre três cores aleatoriamente (laranja, verde ou lilás).
+Quando o jogador interagir com esse objeto um menu com três outras cores aparecerão (azul, amarelo e vermelho). Nesse menu o jogador precisa selecionar duas cores cuja mistura seja a cor no display do objeto.
+*Obs: é importante que o objeto sinalize visualmente quando for resolvido.*
+
+Combinações:
+Azul + Amarelo = Verde
+Amarelo + Vermelho = Laranja
+Vermelho + Azul = Lilás
+
+Física: Elemento imóvel, solido, opaco, sem colisão física com outros objetos e precisa ser posicionado uma camada atrás dos personagens. Deve ser posicionado sobre um piso sólido.
+
+Dimensões: 100x100 centímetros.
+
+Ativação: quando o jogador acertar a combinação de duas cores.
+
+Utilidade (s): o puzzle estará associado a um gatilho, podendo então ser utilizado para abrir portas, alçapões, ou interagir com qualquer outro elemento que precise de um gatilho.
+
 ##Mecânicas##
 
 ####Carregar####
