@@ -475,6 +475,16 @@ Ativação: quando o jogador acertar a combinação de duas cores.
 
 Utilidade (s): o puzzle estará associado a um gatilho, podendo então ser utilizado para abrir portas, alçapões, ou interagir com qualquer outro elemento que precise de um gatilho.
 
+####Trampolim####
+
+Física: Elemento Móvel, sólido, opaco, afetado pela gravidade e carregável (Incarregável pelo personagem leve). Quando os personagens pulam em cima, o objeto propulsiona eles mais alto.
+
+Dimensões: 70x50 centímetros.
+
+Peso: 50 Quilogramas, mesmo peso do personagem Ágil.
+
+Propulsão: *precisamos testar o elemento pra poder definir um valor. Mas como parâmetro inicial os personagens podem ser impulsionados o dobro do pulo deles*
+
 ##Mecânicas##
 
 ####Carregar####
