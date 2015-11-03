@@ -463,9 +463,9 @@ Quando o jogador interagir com esse objeto um menu com três outras cores aparec
 *Obs: é importante que o objeto sinalize visualmente quando for resolvido.*
 
 Combinações:
-Azul + Amarelo = Verde
-Amarelo + Vermelho = Laranja
-Vermelho + Azul = Lilás
+Azul + Amarelo = Verde,
+Amarelo + Vermelho = Laranja,
+Vermelho + Azul = Lilás.
 
 Física: Elemento imóvel, solido, opaco, sem colisão física com outros objetos e precisa ser posicionado uma camada atrás dos personagens. Deve ser posicionado sobre um piso sólido.
 
