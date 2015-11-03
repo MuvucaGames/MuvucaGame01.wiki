@@ -319,6 +319,9 @@ O apresentador então começa a falar:
 *-E agora, vamos à primeira prova do dia...*
 
 
+Nesse ponto, ele novamente para a câmera e diz:
+
+
 *-Mas antes,vamos aos comercias. É rapidinho, a gente já volta*
 
 
@@ -331,7 +334,7 @@ E o diretor grita:
 P1, nervoso/a cochicha para P2 :
 
 
-*-Eu to nervoso/a, talvez a não devesse ter vindo.
+*-Eu to nervoso/a, talvez  a gente não devesse ter vindo.
 
 
 P2 diz:
@@ -340,7 +343,7 @@ P2 diz:
 *-A ideia de vir aqui foi sua, agora a gente vai ficar!*
  
 
-Após afala de P2, eles ouvem o diretor gritar ao fundo:
+Após a fala de P2, eles ouvem o diretor gritar ao fundo:
 
 
 *-E nós voltamos em:*
@@ -357,7 +360,7 @@ Após afala de P2, eles ouvem o diretor gritar ao fundo:
 
 Quando o diretor diz isso, o apresentador volta a cena dizendo:
 
-*-E nós estamos no ar novamente e agora à primeira prova do dia!*
+*-E nós estamos no ar novamente e agora sim, vamos à primeira prova do dia!*
 
 
 (Fica aqui a deixa para a galera do game design pensar e desenvolver cada uma das provas/dos puzzles do programa, como por exemplo: corrida com obstáculos sobre uma piscina de lama, ou até um desafio para atravessar uma piscina pulando em balões ao melhor estilo Olimpiadas do Faustão, tentando sempre  incluir falas apresentador na transição de fases) 
