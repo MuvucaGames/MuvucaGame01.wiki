@@ -485,6 +485,40 @@ Peso: 50 Quilogramas, mesmo peso do personagem Ágil.
 
 Propulsão: *precisamos testar o elemento pra poder definir um valor. Mas como parâmetro inicial os personagens podem ser impulsionados o dobro do pulo deles*
 
+####Garra de Carregar####
+
+A Garra de Carregar como um todo é um elemento que permite ao jogador controlar uma uma garra que transporta objetos carregáveis para locais que os personagens não conseguiriam normalmente.
+Ela é composta por três objetos:
+
+O Controlador
+O Trilho
+A Garra
+
+Quando um personagem interagir com o Controlador, os controles passam a controlar a garra ao invés do personagem.
+
+
+O Controlador
+Física: Elemento imóvel, solido, opaco, sem colisão física com outros objetos e precisa ser posicionado uma camada atrás dos personagens. Deve ser posicionado sobre um piso sólido.
+
+Dimensões: 100x100 *Esse elemento não colide com nenhum objeto, então o tamanho dele não impacta nenhuma mecânica. Se o sprite do controlador tiver de ser maior, não há problema*
+
+
+O Trilho
+Física: Elemento imóvel, solido, opaco, sem colisão física com outros objetos e precisa ser posicionado uma camada atrás dos personagens. Deve ser posicionado sob um teto.
+
+Dimensões: largura indefinida X 25
+*a largura do trilho poder ser ajustada pelo level designer*
+
+
+A Garra
+Física: Elemento móvel, solido, opaco, que colide apenas com objetos carregáveis e posicionado a frente dos personagens.
+*A Garra não colide com o cenário, entretanto o objeto sendo carregado por ela mantém suas colisões. Por exemplo: se o jogador tentar usar a garra para puxar uma caixa em direção ao teto, a caixa vai colidir com o teto normalmente, impedindo a garra de continuar puxando para cima.*
+
+Dimensões: 70x70 centímetros
+
+Movimentação: A garra pode andar para esquerda e para direita ao longo da extensão de seu trilho. E pode subir e descer até um valor X que deve ser ajustado pelo level designer de acordo com a situação.
+
+
 ##Mecânicas##
 
 ####Carregar####
