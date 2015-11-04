@@ -518,6 +518,8 @@ Dimensões: 70x70 centímetros
 
 Movimentação: A garra pode andar para esquerda e para direita ao longo da extensão de seu trilho. E pode subir e descer até um valor X que deve ser ajustado pelo level designer de acordo com a situação.
 
+Ex:
+![Garra de Carregar](https://trello-attachments.s3.amazonaws.com/55d8b824d514640d1b6ecd0a/548x400/25a37802303a1a9ed1bf78dbda7db041/Garra.gif)
 
 ##Mecânicas##
 
