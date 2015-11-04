@@ -491,7 +491,9 @@ A Garra de Carregar como um todo é um elemento que permite ao jogador controlar
 Ela é composta por três objetos:
 
 -O Controlador
+
 -O Trilho
+
 -A Garra
 
 Quando um personagem interagir com o Controlador, os controles passam a controlar a garra ao invés do personagem.
