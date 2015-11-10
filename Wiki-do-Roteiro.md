@@ -219,7 +219,7 @@ E nesse ponto, todos começaram a rir e a debochar do jovem casal. E motivo de p
 Após verem a desaprovação de sua família com o casamento, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discutia e zombava dos jovens e do quão novos eles ainda eram para o matrimônio.Naquele momento sua vontade de se casar era maior do que nunca.
 
 
-Assim, o jantar se passou e após uma longa hora, todos os parentes haviam ido embora e o casal voltou preocupado porém confiante para casa de P1. Lá, eles sentaram-se no sofá em frente à TV e P1 disse preocupado:
+Assim, o jantar se passou e após uma longa hora, todos os parentes haviam ido embora e o casal voltou preocupado porém confiante para sua casa. Lá, eles sentaram-se no sofá em frente à TV e P1 disse preocupado:
 
 
 *-Como a gente vai conseguir pagar a festa agora?*
