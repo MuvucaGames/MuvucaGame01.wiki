@@ -16,7 +16,7 @@ Card: https://trello.com/c/pkgsZchW/6-highconcept
 
 *Breve resumo do que vai acontecer dento do jogo, a história, a ação do ponto de vista de dentro do jogo.*
 
-_*Vide "Roteiro Base" para detalhes._
+_*Vide "Roteiro Base" para detalhes.*_
 
 Card: 
 
@@ -55,7 +55,23 @@ O game play se resume a uma série de Puzzles, agrupados em fases que representa
 
 # CONTEXTO DO JOGO (Narrativa)#
 
-*Nesta sessão pode-se entrar a fundo a historia e universo do jogo se eles existirem. Explicar os fatos anteriores ao jogo, e o ponto de vista do que acontece que o jogador não vê por exemplo.*
+*Nesta sessão pode-se entrar a fundo na historia e  no universo do jogo se eles existirem. Explicar os fatos anteriores ao jogo, e o ponto de vista do que acontece que o jogador não vê por exemplo.*
+
+Nascidos em simples famílias de classe média, P1 e P2 se conheceram ainda no ensino médio, durante o período que passaram no colégio eles se aproximaram e acabaram por namorar.
+Desde então o relacionamento que possuem se mantem em constante crescimento e é através de altos e baixos que eles descobrem sentirem-se feitos um para o outro.
+Sendo assim logo que adentraram o ensino superior ambos decidiram que seria ótimo se pudessem contar com o apoio diário um do outro para passar por essa fase e isso é o que mais os motiva a viverem juntos.
+Através dessa convivência diária ambos conseguem perceber o quanto se amam e o como estão mais que prontos para seguir em frente com o que sentem e dar um passo adiante e definitivo no relacionamento, é então que o/a impulsivo(a) P2 decide pedir seu(a) companheiro(a) em casamento.
+
+####Ponto de vista de alguns dos personagens####
+P1 e P2: Casal apaixonado que decide dar um passo a frente em seu relacionamento.
+
+Pai P1: Um homem de negócios, sempre apressado e fumante, Pai P1 esta disposto a colocar "juízo" na cabeça do filho(a) e acabar de uma vez com a ideia louca de se casarem antes que o filho(a) esteja pronto para assumir seus negócios.
+
+Mãe P1: Sofisticada, debochada e requintada, Mãe P1 não se importa tanto com a ideia do filho(a) se casar, mas parece absurdo para ela que seu filho(a) não vá ter um casamento GLAMUROSO! Pornto esta disposta a impedi-lo até que ele tenha dinheiro suficiente para bancar um evento que atenda tal requisito.
+
+Pai P2: Ciumento e cuidadoso ao extremo, Pai P2 ainda não se sente pronto para abrir mão do precioso filho(a), acredita que seu filho(a) ainda tem muito a crescer e que este deve ater-se mais tempo a família.
+
+Mãe P2: Mãe P2 jamais gostou do namorado(a) do filho(a), nunca nem mesmo tentou aproximar-se do mesmo ou dar a ele(a) uma chance de bater suas expectativas. 
 
 ##Estilo de narrativa##
 
@@ -117,7 +133,7 @@ O peso do **Personagem Ágil** equivale a 50kg.
 
 Game Design: https://trello.com/c/RQwvSHsM/30-mecânica-detalhada-personagens-jogaveis-tarefa-para-multiplos-designers
 
-Roteiro: https://trello.com/c/ZPh5rJSU/6-principal
+Roteiro: https://trello.com/b/9Zdn7gXx/roteiro
 
 Definir como vai ser a tela do jogo onde se escolhe os personagens. O que vai ter de Interface do usuário (botoes, ícones, etc), e como vai funcionar.
 
@@ -554,79 +570,9 @@ Objetos Acionáveis podem receber comandos de mecanismos de Gatilho que podem al
 
 *Caso existam formas diferentes de controles em ocasiões especiais como veículos, ou mini games, eles devem ser especificados.*
 
-### Roteiro Base
+###Roteiro Base e Roteiro Final###
 
-####PRÓLOGO####
-> Após verem a desaprovação de sua família, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discutia acerca do quão jovens eles ainda eram para o casamento, sua vontade de casar agora é maior do que nunca.
-
-> Assim, o jantar acaba e o casal volta preocupado porém confiante pra casa. Lá, eles sentam no sofá em frente à TV e P1 fala preocupado:
-
-> -Como a gente vai conseguir pagar a festa agora?
-
-> P2:
-
-> -Eu não sei, mas a gente tem que pensar em algo e rápido.
-
-> P1 vai passando os canais na TV, até que chega em um canal onde um game show de casais está acontecendo e o apresentador está dizendo:
-
-> -Quem vai querer 20 mil reais! É o casal da direita ou o casal da esquerda? Quem vai ganhar esta bolada?
-
-> P1 fica estupefato e vira P2 e diz:
-
-> -Eu tenho uma ideia!
-
-> (Neste momento pode ocorrer ou uma transição onde foca-se a TV e o plano vai se aproximando até a tela da TV tomar toda a tela do jogo e o casal aparecer lá, ou uma transição comum onde o narrador fala: 
-> -E assim, o casal decidiu participar e aceitar aquela promissora oportunidade que a TV lhes ofereceu)
-
-####NO GAMESHOW####
-
-> O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. Junto com eles, está no programa um outro casal que vê-se na mesma situação que eles. No meio deles está um apresentador robusto usando um terno que mal cabe em seu corpo.
-
-> Eles ouvem o diretor do programa começar a contagem e dizer :
-
-> -Ok! Estamos no ar!
-
-> O apresentador então começa a falar:
-
-> -Boa tarde minha senhora e meu senhor aí de casa! Começamos mais um Amantes Desesperados e hoje nós temos dois casais que estão em pé de guerra. Mas sem mais delongas, vamos à primeira prova do dia!
-
-> (Fica aqui a deixa para a galera do game design pensar e desenvolver cada uma das provas/dos puzzles do programa, como por exemplo: corrida com obstáculos sobre uma piscina de lama, ou até um desafio para atravessar uma piscina pulando em balões ao melhor estilo Olimpiadas do Faustão, lembrando sempre de incluir o apresentador na transição de fases apresentando cada prova e uma comemoração do casal )
-
-> As provas vão se desenrolando e os noivos vão abrindo uma imensa vantagem ao completar cada um dos desafios propostos antes do casal rival que vai ficando cada vez mais e mais nervoso com a derrota.
-> Ao fim das provas o apresentador volta à cena e diz:
-
-> -E parece que nós tivemos um massacre. E com uma vitória esmagadora o casal (sobrenome/nome dos noivos) é o campeão de hoje e ganhou 20 mil reais.
-
-> E o dinheiro é entregue em uma maleta para eles enquanto eles comemoram sua vitória e notas caem do teto enquanto o casal rival vai saindo do set triste e cabisbaixo. P2 os vê e diz para P1:
-
-> -Eles estão tão tristes, você não acha que a gente deveria dividir com eles?
-
-> (Nesse momento há a escolha sugerida no roteiro base onde o jogador escolheria ajudar ou não o outro casal dividindo a recompensa com eles e tornando –os seus padrinhos)
-
-####CASO DECIDA PELA DIVISÃO:####
-> P1 responde também comovido:
-
-> -Sim, não é justo com eles!
-
-> P2 vai até a noiva rival toca em seu ombro e diz:
-
-> -Nós queríamos dividir a grana com vocês
-
-> Sua rival diz:
-
-> -Dividir?
-
-> P2:
-> -Sim, não achamos justo vocês se humilharem e não levarem nada
-
-> E os dois casais saem juntos do set de filmagem com uma maleta.
-
-####CASO NÃO DECIDA PELA DIVISÃO:####
-> P1 diz:
-> -Amor, nós ganhamos o prêmio por nosso mérito, eles perderam, você sabia que seria assim.
-> P2:
-> -É...você tem razão.
-> E os dois saem do set felizes carregando a maleta .
+Tanto o Roteiro Base quanto o roteiro final estão disponíveis na Wiki do Roteiro. Página aqui do GDD que contém todas os textos completos dos atos do jogo. O Link pra página está aqui: https://github.com/MuvucaGames/MuvucaGame01/wiki/Wiki-do-Roteiro
 
 
 #NÍVEIS (fluxo do jogo)#
