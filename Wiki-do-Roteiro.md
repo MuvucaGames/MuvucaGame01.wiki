@@ -143,12 +143,6 @@ Quando já havia se passado quase uma hora de papo furado, P2, já entediado, to
 -*Eu pedi ela/e em casamento ... e ... ela/e aceitou*
 
 
-Ele parou por um tempo tomou fôlego e completou:
-
-
--*Nós vamos nos casar*
-
-
 E subitamente, a sala foi tomada por um silêncio frio e a tensão na sala cresceu cada vez mais, até que o dono da casa, o sogro de P1 lhes disse:
 
 
