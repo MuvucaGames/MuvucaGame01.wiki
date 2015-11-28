@@ -5,8 +5,8 @@
 **Porém antes tudo segue o roteiro base sobre o qual foram escritos esses textos**
 
 #Roteiro Base#
-
-**O roteiro base é a parte mais "crua" do roteiro é de onde toda a história e de onde os atos emergiram, porém durante o desenvolvimento alguns pontos foram alterados, outros expandidos, alguns até adicionados. Porém o disponível abaixo é a sua versão original, sem tirar nem por (talvez com uma leve formatação):**
+[spoiler]
+**O roteiro base é a parte mais "crua" do roteiro é de onde toda a história e de onde os atos emergiram, porém durante o desenvolvimento alguns pontos foram alterados, outros expandidos, alguns até adicionados. Porém o disponível abaixo é a sua versão original, sem tirar nem por (talvez com uma leve formatação):**[/spoiler]
 
 
 
