@@ -475,8 +475,10 @@ Ativação: quando o jogador acertar a combinação de duas cores.
 
 Utilidade (s): o puzzle estará associado a um gatilho, podendo então ser utilizado para abrir portas, alçapões, ou interagir com qualquer outro elemento que precise de um gatilho.
 
-![Jogo de Cores](https://trello-attachments.s3.amazonaws.com/55d9ff1b076bcf0fc17b9d7b/1000x622/1c8263341994254edbd53e5aacc719db/JogoDeCores.jpg
-####Trampolim####)
+![Jogo de Cores](https://trello-attachments.s3.amazonaws.com/55d9ff1b076bcf0fc17b9d7b/1000x622/1c8263341994254edbd53e5aacc719db/JogoDeCores.jpg)
+
+
+####Trampolim####
 
 Física: Elemento Móvel, sólido, opaco, afetado pela gravidade e carregável (Incarregável pelo personagem leve). Quando os personagens pulam em cima, o objeto propulsiona eles mais alto.
 
