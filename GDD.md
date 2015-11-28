@@ -572,7 +572,7 @@ Objetos Acionáveis podem receber comandos de mecanismos de Gatilho que podem al
 
 #Roteiro Base e Roteiro Final#
 
-Tanto o Roteiro Base como o roteiro final estão disponíveis na Wiki do Roteiro. Página aqui do GDD que contém todas os textos completos dos atos do jogo. O Link pra página está aqui: https://github.com/MuvucaGames/MuvucaGame01/wiki/Wiki-do-Roteiro
+*Tanto o Roteiro Base como o roteiro final estão disponíveis na Wiki do Roteiro. Página aqui do GDD que contém todas os textos completos dos atos do jogo. O Link pra página está aqui:* https://github.com/MuvucaGames/MuvucaGame01/wiki/Wiki-do-Roteiro
 
 
 #NÍVEIS (fluxo do jogo)#
