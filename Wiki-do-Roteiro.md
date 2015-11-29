@@ -93,7 +93,7 @@ O jantar na casa de seu pai já estava para começar e ele/a ainda não havia sa
 Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do sogro de P1, e encontram-no esperando-os na porta de sua casa. A expressão de raiva em sua face é clara, o casal percebe que não deveria ter chegado atrasado novamente. Então, irritado, o sogro lhes diz:
 
 
-- *Atrasados de novo?*
+-*Atrasados de novo?*
 
 P1, constrangida, responde:
 
