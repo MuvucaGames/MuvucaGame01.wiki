@@ -90,19 +90,36 @@ O jantar na casa de seu pai já estava para começar e ele/a ainda não havia sa
 ###O Encontro###
 
  
-Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do sogro de P1, se encontram se beijam rapidamente e logo, embarassado, P2 diz:
+Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do sogro de P1, e encontram-no esperando-os na porta de sua casa. A expressão de raiva em sua face é clara, o casal percebe que não deveria ter chegado atrasado novamente. Então, irritado, o sogro lhes diz:
 
 
--*Bom...Parece que a gente realmente não é muito bom com horários!*
+- *Atrasados de novo?*
+
+P1, constrangida, responde:
 
 
-P1, logo responde:
+-*Desculpa, pai, a gente não se programou direito!*
 
 
--*Pois é*
+Ainda irritado o sogro afirma categoricamente:
 
 
-E assim, vai entrando na casa, mas, rapidamente P2 o/a para e diz, muito nervoso/a:
+-*Essa é a última vez que vocês chegam atrasados. Não vai haver outra!*
+
+
+P1, ainda mais constrangida lhe diz:
+
+
+-*Tá bom pai, a gente não vai fazer de novo!*
+
+
+E batendo os pés, irado com os dois, o sogro de P1 vai entrando em sua casa, enquanto o casal fica sozinho na porta com vergonha do acontecido.
+
+
+Assim que o sogro fecha a porta, os dois ficam ali, parados,  um olhando para o outro muito constrangidos com a situação por algum tempo. 
+
+
+E assim, vão entrando na casa, mas, rapidamente P2 para P1 e diz, muito nervoso/a:
 
 
 -*Ei...er...Você quer casar comigo?*
