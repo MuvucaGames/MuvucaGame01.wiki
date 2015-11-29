@@ -65,40 +65,40 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 #Roteiro Final#
 
-**Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro final disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de P1 e P2 onde P1 seria o personagem "forte", mais lento e P2, o personagem ágil, "fraco". Finalmente, o roteiro final está disponível abaixo:**
+**Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro final disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro final está disponível abaixo:**
 
 ##Pedido de Casamento##
 
 
-###Prólogo-P2###
+###Prólogo-Personagem ágil###
 
 
 
-P2 está atrasado/a. Mais atrasado/a do que o normal. 
+Ágil está atrasado/a. Mais atrasado/a do que o normal. 
 
 O jantar na casa de seu sogro já estava para começar. Ele/a deveria ter saído mais cedo, mas agora era muito tarde para pensar nisso, o jantar não era a única coisa que ele faria naquela noite. Ele/a precisava ir para lá o mais rápido possível agora. E com isso em mente, ele/a saiu correndo de casa.
 
 
 
-###Prologo-P1###
+###Prologo-Forte###
 
 
 
-P1 está atrasado/a. Muito mais atrasado/a do que o normal
+Forte está atrasado/a. Muito mais atrasado/a do que o normal
 
-O jantar na casa de seu pai já estava para começar e ele/a ainda não havia saído de casa. Para ele/a, esse não seria somente mais um jantar em família. E assim, P1 saiu correndo de casa.
+O jantar na casa de seu pai já estava para começar e ele/a ainda não havia saído de casa. Para ele/a, esse não seria somente mais um jantar em família. E assim, Forte saiu correndo de casa.
 
 
 
 ###O Encontro###
 
  
-Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do sogro de P1, e encontram-no esperando-os na porta de sua casa. A expressão de raiva em sua face é clara, o casal percebe que não deveria ter chegado atrasado novamente. Então, irritado, o sogro lhes diz:
+Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do sogro de Forte, e encontram-no esperando-os na porta de sua casa. A expressão de raiva em sua face é clara, o casal percebe que não deveria ter chegado atrasado novamente. Então, irritado, o sogro lhes diz:
 
 
 -*Atrasados de novo?*
 
-P1, constrangida/o, responde:
+Forte, constrangida/o, responde:
 
 
 -*Desculpa, pai, a gente não se programou direito!*
@@ -110,31 +110,31 @@ Ainda irritado o sogro afirma categoricamente:
 -*Essa é a última vez que vocês chegam atrasados. Não vai haver outra!*
 
 
-P1, ainda mais constrangida/o lhe diz:
+Forte, ainda mais constrangida/o lhe diz:
 
 
 -*Tá bom pai, a gente não vai fazer de novo!*
 
 
-E batendo os pés, irado com os dois, o sogro de P1 vai entrando em sua casa, enquanto o casal fica sozinho na porta com vergonha do acontecido.
+E batendo os pés, irado com os dois, o sogro de Forte vai entrando em sua casa, enquanto o casal fica sozinho na porta com vergonha do acontecido.
 
 
 Assim que o sogro fecha a porta, os dois ficam ali, parados,  um olhando para o outro muito constrangidos com a situação por algum tempo. 
 
 
-E assim, vão entrando na casa, mas, rapidamente P2 para P1 e diz, muito nervoso/a:
+E assim, vão entrando na casa, mas, rapidamente Ágil para Forte e diz, muito nervoso/a:
 
 
 -*Ei...er...Você quer casar comigo?*
 
 
-P1 responde, muito surpreendida:
+Forte responde, muito surpreendida:
 
 
 -*Que?!*
 
 
-P2, rapidamente, se ajoelha e ainda mais nervoso/a lhe diz:
+Ágil, rapidamente, se ajoelha e ainda mais nervoso/a lhe diz:
 
 
 *-Você quer casar comigo?*
@@ -146,31 +146,31 @@ Se instaura aqui um silêncio mortal por alguns segundos até que, finalmente lh
 -*É claro que eu quero!*  
 
 
-Assim, P2 se levanta, os dois abraçam e eles adentram as portas da casa.  
+Assim, Ágil se levanta, os dois abraçam e eles adentram as portas da casa.  
 
 
 ###O Jantar###
  
 
-Todos estavam lá, os sobrinhos, as noras, os cunhados, os sogros, os filhos, os tios, os primos, P2 sentia que aquele era o momento perfeito para anunciar à todos a união do casal, afinal agora estava feito, ela/e havia aceitado.
+Todos estavam lá, os sobrinhos, as noras, os cunhados, os sogros, os filhos, os tios, os primos, Ágil sentia que aquele era o momento perfeito para anunciar à todos a união do casal, afinal agora estava feito, ela/e havia aceitado.
 
 
 Mas, ainda não era hora. Antes, todos precisavam falar aqueles mesmos clichês de toda reunião de família. Todos precisavam ouvir aquelas mesmas piadas de sempre, aquelas mesmas histórias constrangedoras como sempre o faziam.
 
 
-Quando já havia se passado quase uma hora de papo furado, P2, já entediado, tomou coragem levantou-se, encheu seus pulmões e mais nervoso do que nunca disse:
+Quando já havia se passado quase uma hora de papo furado, Ágil, já entediado, tomou coragem levantou-se, encheu seus pulmões e mais nervoso do que nunca disse:
 
 -*Eu pedi ela/e em casamento ... e ... ela/e aceitou*
 
 
-E subitamente, a sala foi tomada por um silêncio frio e a tensão na sala cresceu cada vez mais, até que o dono da casa, o sogro de P1 lhes disse:
+E subitamente, a sala foi tomada por um silêncio frio e a tensão na sala cresceu cada vez mais, até que o dono da casa, o sogro de Forte lhes disse:
 
 
 
 -*Filho/a você tem certeza disso? Voce sabe que pode conseguir coisas melhores, não sabe?*
 
 
-P1 diz:
+Forte diz:
 
 
 -*É claro que eu tenho pai, nós nos amamos*
@@ -181,7 +181,7 @@ O sogro responde:
 -*Mas como diabos vocês vão pagar por isso? A gente não tem dinheiro pra isso agora*
 
 
-P2:
+Ágil:
 
 
 -*A gente vai dar um jeito!*
@@ -193,7 +193,7 @@ Após a categórica afirmação, o cunhado que sentara ao lado do anfitrião lhe
 -*Vocês são muito irresponsáveis ainda. Acreditem, o casamento cobra muito de você*
 
 
-P2, contrariado/a,  logo lhe responde:
+Ágil, contrariado/a,  logo lhe responde:
 
 
 -*A gente sabe o que nós vamos enfrentar , mas a gente acha que consegue se virar!*
@@ -205,13 +205,13 @@ O dono da casa continua:
 -*Vocês não acham que namoram há muito pouco tempo?...*
 
 
-Sua esposa, mãe de P1, inconformada, entra na discussão e completa :
+Sua esposa, mãe de Forte, inconformada, entra na discussão e completa :
 
 
 -*Vocês são muito novos, mal saíram de casa!*
 
 
-P1, já cansada/o de tudo aquilo, diz irritada:
+Forte, já cansada/o de tudo aquilo, diz irritada:
 
 
 -*A gente sabe se cuidar, sabemos o que estamos fazendo!*
@@ -233,68 +233,67 @@ E nesse ponto, todos começaram a rir e a debochar do jovem casal. E motivo de p
 Após verem a desaprovação de sua família com o casamento, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discutia e zombava dos jovens e do quão novos eles ainda eram para o matrimônio.Naquele momento sua vontade de se casar era maior do que nunca.
 
 
-Assim, o jantar se passou e após uma longa hora, todos os parentes haviam ido embora e o casal voltou preocupado porém confiante para sua casa. Lá, eles sentaram-se no sofá em frente à TV e P1 disse preocupado:
+Assim, o jantar se passou e após uma longa hora, todos os parentes haviam ido embora e o casal voltou preocupado porém confiante para sua casa. Lá, eles sentaram-se no sofá em frente à TV e Forte disse preocupado:
 
 
 *-Como a gente vai conseguir pagar a festa agora?*
 
 
-P2:
-
+Ágil:
 
 *-Eu não sei, mas a gente tem que pensar em algo e rápido.*
 
 
-P1 vai passando os canais na TV, entediado e triste, até que chega em um canal onde um game show de casais está acontecendo e o apresentador está dizendo:
+Forte vai passando os canais na TV, entediado e triste, até que chega em um canal onde um game show de casais está acontecendo e o apresentador está dizendo:
 
 
 *-Quem vai querer 20 mil reais! É o casal da direita ou o casal da esquerda? Quem vai ganhar esta bolada?*
 
 
-P1 fica estupefato e vira P2 e diz:
+Forte fica estupefato e vira Ágil e diz:
 
 
 *-Eu tenho uma ideia!*
 
 
-P2:
+Ágil:
 
 
 *-O que?*
 
 
-P1:
+Forte:
 
 
 *-A gente vai entrar nesse gameshow*
 
 
-P2, parece não gostar da ideia e relutante diz:
+Ágil, parece não gostar da ideia e relutante diz:
 
 
 *-Mas...*
 
 
-P1, a/o interrompe dizendo:
+Forte, a/o interrompe dizendo:
 
 
 *-Essa é a nossa única chance, onde mais a gente vai conseguir tanto dinheiro!*
 
 
 
-P2:
+Ágil:
 
 
 *-Mas...*
 
 
-P1:
+Forte:
 
 
 *-Nossa  única chance...*
 
 
-P2:
+Ágil:
 
 
 *-Tá bom... A gente vai entrar nesse gameshow*
@@ -345,19 +344,19 @@ E o diretor grita:
 *-E corta!*
 
 
-P1, nervoso/a cochicha para P2 :
+Forte, nervoso/a cochicha para Ágil:
 
 
-*-Eu to nervoso/a, talvez  a gente não devesse ter vindo.
+*-Eu to nervoso/a, talvez  a gente não devesse ter vindo.*
 
 
-P2 diz:
+Ágil diz:
 
 
 *-A ideia de vir aqui foi sua, agora a gente vai ficar!*
  
 
-Após a fala de P2, eles ouvem o diretor gritar ao fundo:
+Após a fala de Ágil, eles ouvem o diretor gritar ao fundo:
 
 
 *-E nós voltamos em:*
@@ -384,22 +383,22 @@ As provas vão se desenrolando e os noivos vão abrindo uma imensa vantagem ao c
 Ao fim das provas o apresentador volta à cena e diz:
 
 
-*-E parece que nós tivemos um massacre, pela primeira vez nesse programa. E com uma vitória esmagadora, o casal da esquerda é o vencedor de hoje do Amantes Desesperados e ganhou 20 mil reais em certificados de barras de ouro (que valem mais que dinheiro) .*
+*E com uma vitória esmagadora, o casal da esquerda é o vencedor de hoje do Amantes Desesperados e ganhou 20 mil reais em certificados de barras de ouro (que valem mais que dinheiro) .*
 
 
-E o ajudante de palco do programa entra no palco com um cheque e entrega para o casal vencedor enquanto eles comemoram sua vitória e papel picado cai do teto e o casal rival vai saindo do set triste e cabisbaixo. Após muito comemorar, P2 os vê e diz para P1:
+E o ajudante de palco do programa entra no palco com um cheque e entrega para o casal vencedor enquanto eles comemoram sua vitória e papel picado cai do teto e o casal rival vai saindo do set triste e cabisbaixo. Após muito comemorar, Ágil os vê e diz para Forte:
 
 
 *-Eles estão tão tristes, você não acha que a gente deveria dividira grana com eles? Eles se humilharam e se esforçaram tanto quanto nós!*
 
 
-P1 responde também comovido:
+Forte responde também comovido:
 
 
 *-Sim, não é justo com eles!*
 
 
-P2 vai até a noiva rival toca em seu ombro e diz:
+Ágil vai até a noiva rival toca em seu ombro e diz:
 
 
 *-Ei...Nós queríamos dividir a grana com vocês*
@@ -411,7 +410,7 @@ Sua rival diz:
 *-Dividir?*
 
 
-P2:
+Ágil:
 
 *-Sim, não achamos justo vocês se humilharem conosco e não levarem nada pra casa*
 
