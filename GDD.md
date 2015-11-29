@@ -58,21 +58,21 @@ O game play se resume a uma série de Puzzles, agrupados em fases que representa
 
 *Nesta sessão pode-se entrar a fundo na historia e  no universo do jogo se eles existirem. Explicar os fatos anteriores ao jogo, e o ponto de vista do que acontece que o jogador não vê por exemplo.*
 
-Nascidos em simples famílias de classe média, P1 e P2 se conheceram ainda no ensino médio, durante o período que passaram no colégio eles se aproximaram e acabaram por namorar.
+Nascidos em simples famílias de classe média, Forte e Ágil se conheceram ainda no ensino médio, durante o período que passaram no colégio eles se aproximaram e acabaram por namorar.
 Desde então o relacionamento que possuem se mantem em constante crescimento e é através de altos e baixos que eles descobrem sentirem-se feitos um para o outro.
 Sendo assim logo que adentraram o ensino superior ambos decidiram que seria ótimo se pudessem contar com o apoio diário um do outro para passar por essa fase e isso é o que mais os motiva a viverem juntos.
-Através dessa convivência diária ambos conseguem perceber o quanto se amam e o como estão mais que prontos para seguir em frente com o que sentem e dar um passo adiante e definitivo no relacionamento, é então que o/a impulsivo(a) P2 decide pedir seu(a) companheiro(a) em casamento.
+Através dessa convivência diária ambos conseguem perceber o quanto se amam e o como estão mais que prontos para seguir em frente com o que sentem e dar um passo adiante e definitivo no relacionamento, é então que o/a impulsivo(a) Ágil decide pedir seu(a) companheiro(a) em casamento.
 
 ####Ponto de vista de alguns dos personagens####
-P1 e P2: Casal apaixonado que decide dar um passo a frente em seu relacionamento.
+Forte e Ágil: Casal apaixonado que decide dar um passo a frente em seu relacionamento.
 
-Pai P1: Um homem de negócios, sempre apressado e fumante, Pai P1 esta disposto a colocar "juízo" na cabeça do filho(a) e acabar de uma vez com a ideia louca de se casarem antes que o filho(a) esteja pronto para assumir seus negócios.
+Pai Forte: Um homem de negócios, sempre apressado e fumante, Pai Forte esta disposto a colocar "juízo" na cabeça do filho(a) e acabar de uma vez com a ideia louca de se casarem antes que o filho(a) esteja pronto para assumir seus negócios.
 
-Mãe P1: Sofisticada, debochada e requintada, Mãe P1 não se importa tanto com a ideia do filho(a) se casar, mas parece absurdo para ela que seu filho(a) não vá ter um casamento GLAMUROSO! Pornto esta disposta a impedi-lo até que ele tenha dinheiro suficiente para bancar um evento que atenda tal requisito.
+Mãe Forte: Sofisticada, debochada e requintada, Mãe Forte não se importa tanto com a ideia do filho(a) se casar, mas parece absurdo para ela que seu filho(a) não vá ter um casamento GLAMOUROSO! Portanto esta disposta a impedi-lo até que ele tenha dinheiro suficiente para bancar um evento que atenda tal requisito.
 
-Pai P2: Ciumento e cuidadoso ao extremo, Pai P2 ainda não se sente pronto para abrir mão do precioso filho(a), acredita que seu filho(a) ainda tem muito a crescer e que este deve ater-se mais tempo a família.
+Pai Ágil: Ciumento e cuidadoso ao extremo, Pai Ágil ainda não se sente pronto para abrir mão do precioso filho(a), acredita que seu filho(a) ainda tem muito a crescer e que este deve ater-se mais tempo a família.
 
-Mãe P2: Mãe P2 jamais gostou do namorado(a) do filho(a), nunca nem mesmo tentou aproximar-se do mesmo ou dar a ele(a) uma chance de bater suas expectativas. 
+Mãe Ágil: Mãe Ágil jamais gostou do namorado(a) do filho(a), nunca nem mesmo tentou aproximar-se do mesmo ou dar a ele(a) uma chance de bater suas expectativas. 
 
 ##Estilo de narrativa##
 
@@ -108,6 +108,30 @@ Os emoticons seguirão uma linha unica dentro dos balões, assim não deixando q
 ##Personagens##
 
 *Apresentar todos os personagens que tenham importância do ponto de vista da história.*
+
+Descrição dos personagens principais do jogo:
+
+*Forte: Um (a) jovem com pouca experiência de vida, mas um grande sonho: casar-se com a pessoa amada.*
+
+*Ágil: Um (a) jovem com pouca experiência de vida, mas um grande sonho: casar-se com a pessoa amada.*
+
+*Sogro: Um carrancudo e ciumento homem que odeia a ideia de ver seu/sua filho(a) casando. Não tem a menor intensão de contribuir com o casal apaixonado. Pelo contrário: quer ver esse amor chegando ao fim.*
+
+*Sogra: Uma mulher que ama seu/sua filho(a), mas que acredita que ele/ela não está nem perto de ter a idade ideal para manter um casamento...que ela sabe ser uma fase muito difícil.*
+
+*Tia: Uma das fiéis aliadas na luta contra o casamento. A tia da família tenta de tudo para estragar este casamento.*
+
+*Apresentador: Um alegre, feliz e gordo apresentador de game show.*
+
+*Casal concorrente: Dois pombinhos apaixonados que desejam, tanto quanto os personagens principais, se casarem o mais rápido possível.*
+
+*Dono do salão: Um educado senhor cheio de compromissos.*
+
+*Alfaiate: Um velho homem que trabalhou duro durante anos e que só pensa no dinheiro. Apesar de fazer belas roupas, não gosta de ver que algo que é dele seja estragado (puxe uma única linha de um de seus paletós e pode ser o seu fim. Imagine então quando a alfaiataria inteira é destruída).*
+
+*Pai do noivo: Ao lado da tia e do sogro, o pai do noivo toma medidas drásticas para que o casamento dos jovens não vá adiante. E quando dizemos drásticas, não estamos brincando.*
+
+*Dona da floricultura: Uma senhora apaixonada pelas flores, desde as pequenas e delicadas, até as mais apavorantes que podem causar grandes problemas.*
 
 ##Estilo gráfico do jogo (Estética)##
 
