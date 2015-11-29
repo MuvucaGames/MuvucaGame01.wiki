@@ -58,7 +58,7 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 <details> 
   <summary> Final:</summary>
-  *O ULTIMO chefe seria então o pai da noiva (com suporte da mãe), que era o “cabeça’’ por trás de toda aquele inferno astral para os dois conseguirem se casar. No final rola um discurso dos dois que ninguém pode decidir o que eles podem fazer e que o amor sempre prevalecerá a qualquer interferência e não importa se as pessoas não gostem ou desaprovem. Eles irão se casar mesmo se não tiver uma festa de casamento. *
+  *O ULTIMO chefe seria então o pai da noiva (com suporte da mãe), que era o “cabeça’’ por trás de toda aquele inferno astral para os dois conseguirem se casar. No final rola um discurso dos dois que ninguém pode decidir o que eles podem fazer e que o amor sempre prevalecerá a qualquer interferência e não importa se as pessoas não gostem ou desaprovem. Eles irão se casar mesmo se não tiver uma festa de casamento.*
 
 </details>
 
