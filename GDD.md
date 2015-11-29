@@ -1,6 +1,10 @@
-#DOCUMENTO de GAME DESIGN#
+<details> 
+  <summary>DOCUMENTO de GAME DESIGN</summary>
+  #DOCUMENTO de GAME DESIGN#
 
 Aqui é o GDD reunido, e deve-se criar uma tarefa pra cada ponto, e postar o link aqui. Nem todas as tarefas são do setor 'Game Design', mas o resumo ficara nesse Board. Muitas das tarefas são interdependentes.
+</details>
+
 
 #VISÃO GERAL DO JOGO#
 
