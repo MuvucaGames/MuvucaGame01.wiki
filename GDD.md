@@ -1,8 +1,7 @@
 <details> 
   <summary>DOCUMENTO de GAME DESIGN</summary>
 Aqui é o GDD reunido, e deve-se criar uma tarefa pra cada ponto, e postar o link aqui. Nem todas as tarefas são do setor 'Game Design', mas o resumo ficara nesse Board. Muitas das tarefas são interdependentes.
-
-![Imagem da revista Bidu MSP, ilustrando diálogos não-textuais.](http://www.universohq.com/wp-content/uploads/2014/07/BiduCaminhosPreview03.jpg)
+<imagem>http://www.universohq.com/wp-content/uploads/2014/07/BiduCaminhosPreview03.jpg</imagem>
 </details>
 
 
