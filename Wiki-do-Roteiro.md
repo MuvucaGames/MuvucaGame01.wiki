@@ -95,7 +95,7 @@ Depois de correr e passar por diversos obstáculos para tentar comparecer ao jan
 
 -*Atrasados de novo?*
 
-P1, constrangida, responde:
+P1, constrangida/o, responde:
 
 
 -*Desculpa, pai, a gente não se programou direito!*
@@ -107,7 +107,7 @@ Ainda irritado o sogro afirma categoricamente:
 -*Essa é a última vez que vocês chegam atrasados. Não vai haver outra!*
 
 
-P1, ainda mais constrangida lhe diz:
+P1, ainda mais constrangida/o lhe diz:
 
 
 -*Tá bom pai, a gente não vai fazer de novo!*
