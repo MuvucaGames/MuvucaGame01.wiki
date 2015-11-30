@@ -190,7 +190,7 @@ O sogro responde:
 Após a categórica afirmação, o cunhado que sentara ao lado do anfitrião lhes diz:
 
 
--*Vocês são muito irresponsáveis ainda. Acreditem, o casamento cobra muito de você*
+-*Vocês são muito irresponsáveis ainda. Acreditem, o casamento cobra muito de vocês*
 
 
 Ágil, contrariado/a,  logo lhe responde:
