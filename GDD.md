@@ -111,13 +111,19 @@ Os emoticons seguirão uma linha unica dentro dos balões, assim não deixando q
 
 Descrição dos personagens principais do jogo:
 
-*Forte: Um (a) jovem com pouca experiência de vida, mas um grande sonho: casar-se com a pessoa amada.*
+*P1/Forte: Uma personagem forte não só fisicamente mas também em personalidade, P1/Forte é completamente apaixonada por seu parceiro(a), e esta certo(a) de que foram feitos um para o outro.*
+*Ele(a) esta ansioso(a) para enfrentar quaisquer desafios quando se trata de mostrar seu amor por P2.*
 
-*Ágil: Um (a) jovem com pouca experiência de vida, mas um grande sonho: casar-se com a pessoa amada.*
+*P2/Ágil: Esperto(a), rápido(a) e sagaz, como P1/Forte, esta pronto(a) para assumir a vida a dois e afirmar o quão grande é seu amor.*
+*Infelizmente dialogar não foi suficiente para fazer seus parentes perceberem isso.*
 
-*Sogro: Um carrancudo e ciumento homem que odeia a ideia de ver seu/sua filho(a) casando. Não tem a menor intensão de contribuir com o casal apaixonado. Pelo contrário: quer ver esse amor chegando ao fim.*
+*Pai Forte: Um homem de negócios, sempre apressado e fumante, Pai Forte esta disposto a colocar "juízo" na cabeça do filho(a) e acabar de uma vez com a ideia louca de se casarem antes que o filho(a) esteja pronto para assumir seus negócios.*
 
-*Sogra: Uma mulher que ama seu/sua filho(a), mas que acredita que ele/ela não está nem perto de ter a idade ideal para manter um casamento...que ela sabe ser uma fase muito difícil.*
+*Mãe Forte: Sofisticada, debochada e requintada, Mãe Forte não se importa tanto com a ideia do filho(a) se casar, mas parece absurdo para ela que seu filho(a) não vá ter um casamento GLAMOUROSO! Portanto está disposta a impedi-lo/a até que ele/a tenha dinheiro suficiente para bancar um evento que atenda tal requisito.*
+
+*Pai Ágil: Ciumento e cuidadoso ao extremo, Pai Ágil ainda não se sente pronto para abrir mão do precioso filho(a), acredita que seu filho(a) ainda tem muito a crescer e que este deve ater-se mais tempo a família.*
+
+*Mãe Ágil: Mãe Ágil jamais gostou do namorado(a) do filho(a), nunca nem mesmo tentou aproximar-se do mesmo(a) ou dar a ele(a) uma chance de bater suas expectativas.*
 
 *Tia: Uma das fiéis aliadas na luta contra o casamento. A tia da família tenta de tudo para estragar este casamento.*
 
