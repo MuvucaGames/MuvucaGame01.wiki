@@ -420,7 +420,120 @@ E os dois casais saem juntos do set de filmagem, felizes carregando o cheque que
 
 #Salão#
 
-(aqui será adicionado o conteúdo do texto referente ao ato)
+##PRÓLOGO( Logo após o fim do Ato do Gameshow)##
+
+Os noivos saem felizes com a maleta de dinheiro e Ágil diz:
+
+-Agora, vamos organizar essa festa!
+
+Forte diz:
+
+- *Mas, por onde começamos?*
+
+Ágil:
+
+-*Antes de tudo, precisamos conseguir um salão!*
+
+Forte:
+
+-*Vamos prá casa ver que opções temos.*
+
+
+##NA CASA##
+
+
+Chegando em casa, os dois voltam ao seu sofá sentam-se e pegam um jornal. Ao lê-lo, eles vão direto para a sessão CASAMENTO e veem a opção de quatro salões.
+
+
+Eles, então anotam os telefones dos salões e começam a ligar para as quatro opções.
+Porém nos três primeiros ouvem, estranhamente, ríspidos e estranhos:
+
+-*Estamos lotados!*
+
+Mas, ao ligarem para o quarto salão ouvem:
+
+-*Olhe, nós estamos bem concorridos, porém temos um horário, mas vocês vão ter que correr, pois temos vários interessados na vaga.*
+
+
+Forte vira-se para Ágil e diz:
+
+-Nós precisamos correr!
+
+Ágil responde:
+
+-Vamos logo!
+
+
+##NO CAMINHO PARA O SALÃO##
+
+
+Os noivos vão correndo até o salão, porém precisam passar por diversos obstáculos nas ruas da cidade para chegar ao salão à tempo.
+
+
+(*Fica a deixa para o Game Design já que é preciso bolar aí alguns puzzles  envolvendo principalmente o fator tempo e, também, a temática urbana já que eles estão correndo nas ruas para chegar ao salão*)
+ 
+
+Finalmente, após enfrentar conseguir passar por todos os obstáculos os noivos chegam finalmente à porta do salão e lá encontram a tia de Forte, uma cigana que veste longos e coloridos trajes no meio de ,  e lhes diz:
+
+-*Parem aí*! 
+
+Forte diz:
+
+
+-*Tia?*
+
+
+E ela responde :
+
+
+-*Vocês precisam me ouvir! Os deuses me falaram! Algo ruim vai acontecer se vocês continuarem com esse casamento! EU previ!*
+
+
+Forte fala:
+
+
+-*Tia, a gente não tem tempo pra essas coisas agora*
+ 
+Forte puxa Ágil pelo braço e os dois entram correndo no salão
+
+Ao abrirem a porta os dois se deparam com a tia de Forte olhando para eles com seus olhos inteiramente brancos, as roupas e o cabelo dançando com um súbito vento que atingira o estabelecimento,  enquanto seu corpo flutua no ar dizendo:
+
+-*Vocês não vão passar daqui*!
+
+
+(*Nesse momento a tia de Forte começa a criar desafios para eles, obviamente que são os desafios mais difíceis até então, e podem envolver como descrito no roteiro base o poder da tia em controlar o tempo*)   
+
+
+Os dois então conseguem vencer a tia má de Forte e finalmente falar com a atendente
+
+
+##NO SALÃO##
+
+
+Eles finalmente conseguem entrar no salão e são logo atendidos por uma atendente que lhes diz:
+
+-*Foram vocês que ligaram hoje mais cedo ?*
+
+Ágil lhe responde:
+
+-*Sim, sim fomos nós!*
+
+A atendente lhes diz:
+
+-*Ótimo, eu acho que a gente tem um horário excelente pra vocês! *
+
+Os dois comemoram e, ao fim, saem do salão felizes.
+
+
+##EPÍLOGO##
+
+
+Eles encontram a tia, agora fraca e triste, lhes fala:
+
+-*Vocês não vão conseguir nada além disso!*
+
+E subitamente ela some sem deixar nenhum vestígio e o casal sai dali ainda feliz. 
+
 
 
 #Floricultura#
