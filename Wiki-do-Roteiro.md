@@ -418,9 +418,9 @@ Sua rival diz:
 E os dois casais saem juntos do set de filmagem, felizes carregando o cheque que haviam ganhado.
 
 
-#Salão#
+##Salão##
 
-##PRÓLOGO( Logo após o fim do Ato do Gameshow)##
+###PRÓLOGO( Logo após o fim do Ato do Gameshow)###
 
 Os noivos saem felizes com a maleta de dinheiro e Ágil diz:
 
@@ -439,7 +439,7 @@ Forte:
 -*Vamos prá casa ver que opções temos.*
 
 
-##NA CASA##
+###NA CASA###
 
 
 Chegando em casa, os dois voltam ao seu sofá sentam-se e pegam um jornal. Ao lê-lo, eles vão direto para a sessão CASAMENTO e veem a opção de quatro salões.
@@ -464,10 +464,10 @@ Forte vira-se para Ágil e diz:
 -Vamos logo!
 
 
-##NO CAMINHO PARA O SALÃO##
+###NO CAMINHO PARA O SALÃO###
 
 
-Os noivos vão correndo até o salão, porém precisam passar por diversos obstáculos nas ruas da cidade para chegar ao salão à tempo.
+Os noivos vão correndo até o salão, porém acabam precisando passar por diversos obstáculos nas ruas da cidade para chegar ao salão à tempo.
 
 
 (*Fica a deixa para o Game Design já que é preciso bolar aí alguns puzzles  envolvendo principalmente o fator tempo e, também, a temática urbana já que eles estão correndo nas ruas para chegar ao salão*)
@@ -507,7 +507,7 @@ Ao abrirem a porta os dois se deparam com a tia de Forte olhando para eles com s
 Os dois então conseguem vencer a tia má de Forte e finalmente falar com a atendente
 
 
-##NO SALÃO##
+###NO SALÃO###
 
 
 Eles finalmente conseguem entrar no salão e são logo atendidos por uma atendente que lhes diz:
