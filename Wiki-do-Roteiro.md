@@ -428,7 +428,7 @@ Os noivos saem felizes com a maleta de dinheiro e Ágil diz:
 
 Forte diz:
 
-- *Mas, por onde começamos?*
+-*Mas, por onde começamos?*
 
 Ágil:
 
@@ -525,7 +525,7 @@ A atendente lhes diz:
 Os dois comemoram e, ao fim, saem do salão felizes.
 
 
-##EPÍLOGO##
+###EPÍLOGO###
 
 
 Eles encontram a tia, agora fraca e triste, lhes fala:
@@ -536,15 +536,115 @@ E subitamente ela some sem deixar nenhum vestígio e o casal sai dali ainda feli
 
 
 
-#Floricultura#
-
-(aqui será adicionado o conteúdo do texto referente ao ato)
+##Alfaiataria##
 
 
-#Alfaiataria#
+
+###CALÇADA NA FRENTE DA LOJA###
 
 
-(aqui será adicionado o conteúdo do texto referente ao ato)
+
+O casal anda pela calçada, os dois sorrindo a toa por terem chegado até ali.
+Ágil olha para Forte e diz:
+
+-*E agora?*
+
+Forte:
+
+-*Ainda precisamos das roupas e das flores, o que você quer ver primeiro?
+
+Ágil:
+
+-*Vamos logo para as roupas então!
+  
+ E os dois seguem a caminho do alfaiate para escolherem suas roupas para o dia tão especial.
+Quando finalmente depois de longa caminhada chegam ao alfaiante, o Forte: 
+
+-*É aqui!* - Diz o noivo quando chegam na frente de uma loja chamada Unravel. Alfaiataria antiga, mas bem cuidada. 
+
+
+
+###NA ALFAIATARIA###
+
+
+
+Eles entram na loja com o som dos guizos da porta, dentro o ar antigo é mantido com chão de madeira e o papel de parede de flores já perdendo a cor, o sol de fim de tarde realça a sombra dos manequins com lindos ternos e vestidos.
+
+-*Olá!*- diz o homem de barba branca e ombros largos que sai detrás do balcão 
+
+-*Bem vindos! Procuram algo de especial?* - pergunta em tom simpático.
+
+-*Sim!* - responde Ágil sorrindo e saltitando - *Estamos noivos e... viemos procurar as roupas para o casamento* - completa
+
+-*Ótimo!...Hum... Eu acho que eu tenho algo perfeito pra vocês...Venham por aqui!* -  diz o velho apontando o caminho e seguindo na frente
+
+
+O casal segue o homem, atravessam uma cortina e entram em uma sala com ainda mais roupas que a entrada 
+
+-*Escolham o que querem!* - diz o velho com alegria
+
+
+
+Após escolherem as roupas vão para a entrada esperar o alfaiate preparar tudo 
+
+-*Finalmente! o sonho se completando!* - diz Ágil olhando para o noivo, os dois sorrindo.
+
+
+
+###APÓS A TROCA DE ROUPAS###
+
+
+Um homem entra derrubando a porta, com lança chamas e coquetéis explosivos na mão
+
+ -*Não acharam que ia ser tão fácil?!*- diz ele com uma risada maligna.
+
+-*Pai!* - grita Ágil, saltando do sofá para a frente de sua amada, para protege-la.
+
+-*Vamos! Ainda dá tempo de desistir* - diz o pai do Ágil.
+
+
+-*Nunca!* - grita Ágil 
+
+
+(*Ocorre aqui série de desafios mais fáceis para conseguir derrotar o pai do Ágil*)
+
+
+-*Ufa! Essa foi fácil...* - diz Forte
+
+-*Papai nunca foi muito atlético*- diz Ágil
+
+O alfaiate sai de sua sala de costura com as roupas do casamento. 
+
+-*O que... o que aconteceu aqui?* - diz o velho, transtornado por ver sua loja destruída
+
+-*Calma! Nós podemos explicar!* - dizem os dois juntos
+
+-*Não. Essa loja era tudo que eu tinha, vocês não vão sair impunes *- diz o alfaiate correndo para o combate.
+   
+
+(* Série de puzzles mais complicados de se resolver para enfim derrotar o alfaiate*) 
+
+
+
+###FINAL###
+
+Ao fim, o casal se vê com o alfaiate caído aos seus pés derrotado, Ágil então o levanta e o coloca numa cadeira dizendo:
+
+-*Desculpa, a gente não queria quebrar a sua loja.*
+
+
+O alfaiate agora mais calmo diz:
+
+-*Eu é que tenho que me desculpar, eu culpei vocês sem razão. É porque essa loja é tudo o que eu tenho...*
+
+Forte, olha-o e diz:
+
+
+-*A gente te ajuda a arrumar tudo!*
+
+
+E os dois passam a lhe ajudar a arrumar a loja.
+
 
 
 #Floricultura#
