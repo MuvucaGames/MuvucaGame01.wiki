@@ -457,11 +457,11 @@ Mas, ao ligarem para o quarto salão ouvem:
 
 Forte vira-se para Ágil e diz:
 
--Nós precisamos correr!
+*-Nós precisamos correr!*
 
 Ágil responde:
 
--Vamos logo!
+*-Vamos logo!*
 
 
 ###NO CAMINHO PARA O SALÃO###
@@ -475,33 +475,33 @@ Os noivos vão correndo até o salão, porém acabam precisando passar por diver
 
 Finalmente, após enfrentar conseguir passar por todos os obstáculos os noivos chegam finalmente à porta do salão e lá encontram a tia de Forte, uma cigana que veste longos e coloridos trajes no meio de ,  e lhes diz:
 
--*Parem aí*! 
+- *Parem aí* ! 
 
 Forte diz:
 
 
--*Tia?*
+- *Tia?*
 
 
 E ela responde :
 
 
--*Vocês precisam me ouvir! Os deuses me falaram! Algo ruim vai acontecer se vocês continuarem com esse casamento! EU previ!*
+- *Vocês precisam me ouvir! Os deuses me falaram! Algo ruim vai acontecer se vocês continuarem com esse casamento! EU previ!*
 
 
 Forte fala:
 
 
--*Tia, a gente não tem tempo pra essas coisas agora*
+- *Tia, a gente não tem tempo pra essas coisas agora!*
  
 Forte puxa Ágil pelo braço e os dois entram correndo no salão
 
 Ao abrirem a porta os dois se deparam com a tia de Forte olhando para eles com seus olhos inteiramente brancos, as roupas e o cabelo dançando com um súbito vento que atingira o estabelecimento,  enquanto seu corpo flutua no ar dizendo:
 
--*Vocês não vão passar daqui*!
+- *Vocês não vão passar daqui* !
 
 
-(*Nesse momento a tia de Forte começa a criar desafios para eles, obviamente que são os desafios mais difíceis até então, e podem envolver como descrito no roteiro base o poder da tia em controlar o tempo*)   
+( *Nesse momento a tia de Forte começa a criar desafios para eles, obviamente que são os desafios mais difíceis até então, e podem envolver como descrito no roteiro base o poder da tia em controlar o tempo* )    
 
 
 Os dois então conseguem vencer a tia má de Forte e finalmente falar com a atendente
@@ -512,7 +512,7 @@ Os dois então conseguem vencer a tia má de Forte e finalmente falar com a aten
 
 Eles finalmente conseguem entrar no salão e são logo atendidos por uma atendente que lhes diz:
 
--*Foram vocês que ligaram hoje mais cedo ?*
+-*Foram vocês que ligaram hoje mais cedo?*
 
 Ágil lhe responde:
 
@@ -520,7 +520,7 @@ Eles finalmente conseguem entrar no salão e são logo atendidos por uma atenden
 
 A atendente lhes diz:
 
--*Ótimo, eu acho que a gente tem um horário excelente pra vocês! *
+-*Ótimo, eu acho que a gente tem um horário excelente pra vocês!*
 
 Os dois comemoram e, ao fim, saem do salão felizes.
 
@@ -551,16 +551,16 @@ O casal anda pela calçada, os dois sorrindo a toa por terem chegado até ali.
 
 Forte:
 
--*Ainda precisamos das roupas e das flores, o que você quer ver primeiro?
+-*Ainda precisamos das roupas e das flores, o que você quer ver primeiro?*
 
 Ágil:
 
--*Vamos logo para as roupas então!
+-*Vamos logo para as roupas então!*
   
  E os dois seguem a caminho do alfaiate para escolherem suas roupas para o dia tão especial.
 Quando finalmente depois de longa caminhada chegam ao alfaiante, o Forte: 
 
--*É aqui!* - Diz o noivo quando chegam na frente de uma loja chamada Unravel. Alfaiataria antiga, mas bem cuidada. 
+-*É aqui!* - Diz o Forte quando chegam na frente de uma loja chamada Unravel. Alfaiataria antiga, mas bem cuidada. 
 
 
 
