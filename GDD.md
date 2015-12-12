@@ -139,6 +139,9 @@ Descrição dos personagens principais do jogo:
 
 *Dona da floricultura: Uma senhora apaixonada pelas flores, desde as pequenas e delicadas, até as mais apavorantes que podem causar grandes problemas.*
 
+*Bombado: Ex-namorado de Forte, Bombado tem um ego enorme, e é o que pode-se chamar de personificação da futilidade.*
+*Ele sempre pareceu mais interessado na aparência de Forte, do que em qualquer outra coisa que ele(a) tinha a oferecer.*
+
 ##Estilo gráfico do jogo (Estética)##
 
 *Explique qual a atmosfera do jogo e como pretende passar esta impressão, estilo da arte (cartoon, anime, realista, etc.), qual estilo sonoro, o clima geral que os ambientes devem passar.*
