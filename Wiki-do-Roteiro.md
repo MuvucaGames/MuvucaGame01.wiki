@@ -647,12 +647,12 @@ E os dois passam a lhe ajudar a arrumar a loja.
 
 
 
-#Floricultura#
+##Floricultura##
 
 (aqui será adicionado o conteúdo do texto referente ao ato)
 
 
-#Casamento#
+##Casamento##
 
 
 (aqui será adicionado o conteúdo do texto referente ao ato)
