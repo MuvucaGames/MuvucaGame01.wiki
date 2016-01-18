@@ -793,7 +793,7 @@ Esse são alguns dos sketchs desenvolvidos pela galera da Artes, correspondentes
 1- Esquema mostrando algumas das falas pertencentes ao "ENCONTRO"
 
 
-![Sketch1](http://imgur.com/eVUeHmk).
+![Sketch1](http://i.imgur.com/eVUeHmk.jpg).
 
 
 
