@@ -791,9 +791,16 @@ Forte e Ágil ignoram ela, vão até a prateleira e pegam a única planta que n�
 Esse são alguns dos sketchs desenvolvidos pela galera da Artes, correspondentes aos textos do Ato Zero - Pedido de Casamento.
 
 1- Esquema mostrando algumas das falas pertencentes ao "ENCONTRO"
-![Sketch1](http://imgur.com/gallery/eVUeHmk/new)
 
-(Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do sogro de Forte, e encontram-no esperando-os na porta de sua casa. A expressão de raiva em sua face é clara, o casal percebe que não deveria ter chegado atrasado novamente. Então, irritado, o sogro lhes diz:*-Atrasados de novo* Forte, constrangida/o, responde:*-Desculpa, pai, a gente não se programou direito*.  Ainda irritado o sogro afirma categoricamente:*-Essa é a última vez que vocês chegam atrasados. Não vai haver outra!* Forte, ainda mais constrangida/o lhe diz:*-Tá bom pai, a gente não vai fazer de novo!* E batendo os pés, irado com os dois, o sogro de Forte vai entrando em sua casa, enquanto o casal fica sozinho na porta com vergonha do acontecido. Assim que o sogro fecha a porta, os dois ficam ali, parados, um olhando para o outro muito constrangidos com a situação por algum tempo. E assim finalmente, vão entrando na casa, não sem antes, rapidamente Ágil para Forte e diz, muito nervoso/a:*-Ei...er...Você quer casar comigo?* Forte responde, muito surpreendida:*-Que?!* Ágil, rapidamente, se ajoelha e ainda mais nervoso/a lhe diz:*-Você quer casar comigo?* Se instaura aqui um silêncio mortal por alguns segundos até que, finalmente lhe diz:*-É claro que eu quero!* Assim, Ágil se levanta, os dois abraçam e eles adentram as portas da casa.)
+
+![Sketch1](http://imgur.com/eVUeHmk).
+
+
+
+2- Esquema mostrando algumas das falas pertencentes ao "Jantar"
+
+
+![Sketch2](http://imgur.com/6dfDtgp).
 
 ##Gameshow##
 
