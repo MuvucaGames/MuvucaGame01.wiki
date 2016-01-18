@@ -226,7 +226,7 @@ Logo após o fim da frase, umas de suas tias, ousadamente diz:
 E nesse ponto, todos começaram a rir e a debochar do jovem casal. E motivo de piada, o casal se sentou, triste, frente a desaprovação de seus pais e familiares.
 
 
-#Gameshow#
+##Gameshow##
 
 ###PRÓLOGO###
 
