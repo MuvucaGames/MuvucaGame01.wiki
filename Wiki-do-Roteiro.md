@@ -807,7 +807,7 @@ Esse são alguns dos sketchs desenvolvidos pela galera da Artes, correspondentes
 3- Esquema mostrando o resto das falas pertencentes ao "Jantar"
 
 
-![Sketch3](http://imgur.com/lABbmT0).
+![Sketch3](http://i.imgur.com/lABbmT0.jpg).
 
 ##Gameshow##
 
