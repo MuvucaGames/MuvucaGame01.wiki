@@ -649,8 +649,121 @@ E os dois passam a lhe ajudar a arrumar a loja.
 
 ##Floricultura##
 
-(aqui será adicionado o conteúdo do texto referente ao ato)
+###PRÓLOGO###
 
+
+Os dois saem da alfaiataria felizes pelo o que conseguiram, eles sabem que estão cada vez mais perto do casamento. Logo, Forte e Ágil saem alegres e Forte diz para Ágil:
+
+
+-*Eu não acredito que a gente conseguiu!*
+
+
+Ágil:
+
+
+-*Nem eu, mas, ainda falta alguma coisa!*
+
+Forte:
+ 
+
+-*Sim, nós ainda precisamos das flores!*
+
+
+Ágil:
+
+-*É..., vamos pegá-las*
+
+-*Oh oh oh-oh-oh-oh-oh-oh oh oh ohhhhhhh!*
+
+
+
+Forte:
+Está bem, Tarzan.Vamos!
+
+Ambos saem para procurar as flores para o casamento.
+
+
+###FLORICULTURA###
+
+
+
+Os dois chegam ás portas da floricultura, e entram no espaço tomado por plantas e com muitas prateleiras lotadas por flores e itens não identificados.
+
+
+Uma senhora se esgueira por de trás de uma das prateleiras e dá as boas vindas aos visitantes. É a dona da floricultura, que os recebe com uma amabilidade surpreendente, até estranha a certo ponto, mas eles não questionaram, afinal aquela floricultura havia sido recomendada por seus pais há muito tempo. 
+
+Assim, a dona da floricultura lhes pergunta:
+
+-*Bem Vindos, meus queridos visitantes! É tão bom ver pessoas tão agradáveis entrando em meu jardim. Em que posso ajudá-los, jovem casal?*
+
+Neste momento, Forte vê com o canto dos olhos uma planta se mover nas prateleiras, e rapidamente vira-se, mas a planta está estática, ele aproxima-se de Ágil e cochicha:
+
+
+-*Eu acho que tem alguma coisa errada*
+
+
+Porém Ágil, vira-se para ele e  diz, reconfortante:
+
+
+-*Calma, você tá imaginando coisas, a gente vai conseguir as flores e sair daqui!*
+
+
+Interrompendo-os a dona logo lhes indaga:
+
+
+-*Então, o que vocês vão querer?
+
+
+Ágil responde:
+
+
+-*A gente vai se casar e queríamos algumas flores para o buquê!*
+
+
+A dona responde:
+
+
+-*Eu acho que eu tenho uma flor perfeita pra vocês, desabrochou a alguns dias, como o amor de vocês dois! Sigam-me!*
+
+
+A dona os leva até  uma flor diferente, estranha, uma mistura de vários tipos que formava a flor mais estranha que eles já haviam visto. Forte se aproxima da planta, toca nela e dá um grito:
+
+-*Ai!*
+
+Ágil, assustada/o, pergunta:
+
+-*O que foi?*  
+
+
+Forte:
+
+
+-*Ela me mordeu!*
+
+
+Assim que ele termina sua fala, a porta da loja se fecha com um estrondo e a dona vira-se para eles e diz:
+
+
+-*Os seus pais me contaram tudo sobre vocês, meus queridos ! É uma pena, mas daqui vocês não passam. Amiguinhas ataquem*
+
+
+
+Neste momento, todas as plantas que antes estavam estáticas, tomam vida e vão rápidas e ferozes, chicoteiam e avançam em direção ao casal.
+
+
+(Começam assim uma série de desafios  envolvendo as plantas e o casal tem de vence-los para conseguir sair dali)
+
+
+###FINAL###
+
+
+Os noivos vencem o último desafio e veem a dona caída ao chão perto deles, ela está mexendo nos vasos quebrados de suas amadas plantas, sua face suja de terra é triste e ela continua murmurando:
+
+
+-*Minhas plantas, minhas plantas*!
+
+
+Forte e Ágil ignoram ela, vão até a prateleira e pegam a única planta que não tomara vida e saem da loja. 
 
 ##Casamento##
 
