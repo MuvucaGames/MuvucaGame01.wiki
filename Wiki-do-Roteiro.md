@@ -1,9 +1,9 @@
 
 #O Documento do Roteiro#
 
-**Aqui estão reunidos todos os atos pertencentes ao roteiro do nosso jogo. Todos esse atos e essas partes do roteiro são provenientes da nossa magnífica página no trello, cujo link está aqui : https://trello.com/b/9Zdn7gXx/roteiro e também oriundas da dedicação dos nossos queridos membros. Os atos estarão reunidos abaixo:**
+**Aqui estão reunidos todos os atos pertencentes ao roteiro do nosso jogo. Todos esse atos e essas partes do roteiro são provenientes da nossa magnífica página no trello, cujo link está aqui : https://trello.com/b/9Zdn7gXx/roteiro e também oriundas da dedicação dos nossos queridos membros. Os atos estarão reunidos mais abaixo. Porém antes é importante ressaltar que devido às decisões tomados pelo Game Design (realizar um jogo em 2D, sem cutscenes e com textos apenas por imagens, etc.) decidimos escrever esses textos de forma que eles se assemelhem mais à livros (pois precisávamos mais de descrições do ambiente, sensações,etc.) do que de cinema. O resultado de tudo isso você lê abaixo**
 
-**Porém antes tudo segue o roteiro base sobre o qual foram escritos esses textos**
+**Porém antes de tudo segue o roteiro base em cima do qual foram escritos esses textos**
 
 
 #Roteiro Base#
