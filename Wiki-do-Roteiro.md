@@ -809,6 +809,29 @@ Esse são alguns dos sketchs desenvolvidos pela galera da Artes, correspondentes
 
 ![Sketch3](http://i.imgur.com/lABbmT0.jpg).
 
+
+###Versão Final Pixelada###
+
+
+1- Fala: "-Ei...er...Você quer casar comigo?"
+
+![Sketch4](http://i.imgur.com/oUCcgZe.png).
+
+
+2- Fala: "-Que?!"
+
+![Sketch5](http://i.imgur.com/IqHneMw.png)
+
+
+3- Fala: "-Você quer casar comigo?"
+
+![Sketch6](http://i.imgur.com/5JLDtbA.png)
+
+
+4- Fala: "-É claro que eu quero!"
+
+![Sketch7](http://i.imgur.com/ykJvVxY.png)
+
 ##Gameshow##
 
 
