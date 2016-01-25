@@ -19,7 +19,14 @@ Card: https://trello.com/c/pkgsZchW/6-highconcept
 
 _*Vide "Roteiro Base" para detalhes.*_
 
-Card: 
+A história tem como protagonista um casal, que pode ser homo ou heterossexual, cujos membros são chamados pela equipe de Ágil e Forte, de acordo com suas características.
+
+Ágil e Forte decidem se casar e anunciam a decisão aos familiares, que não ficam nada contentes e decidem transformar os preparativos da festa em um inferno. Sem apoio financeiro, os noivos participam de um game show que promete R$ 20 mil aos vencedores. Eles passam por várias provas e vencem o casal concorrente com uma boa vantagem, mas decidem dividir com eles o dinheiro do prêmio.
+
+Dinheiro na mão, Ágil e Forte tentam reservar um salão de festas. Todos estão reservados, menos a quarta opção, que só tem um horário livre. O casal corre para garantir seu lugar. Não sem antes enfrentar interrupções da tia de Forte, uma cigana com poderes místicos. Horário reservado, os dois vão a uma alfaiataria procurar roupas para a cerimônia. O pai de Ágil destrói a loja com explosivos e ataca os noivos. Ele foge quando é derrotado, mas o verdadeiro desafio é a ira do alfaiate ao ver sua loja destruída. Depois de uma série de puzzles, os noivos prometem ajudá-lo a reconstruir o estabelecimento.
+
+O último passo antes do casório é comprar as flores, tarefa aparentemente fácil. Mas a dona da floricultura age como aliada dos pais de Ágil e Forte. Os dois têm que enfrentar plantas que se movem agressivamente. (Depois disso, vem o casamento, que ainda não tem um roteiro fechado.)
+
 
 ##Resumo do Game Play##
 
