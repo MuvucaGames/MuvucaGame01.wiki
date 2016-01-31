@@ -36,9 +36,12 @@ O game play se resume a uma série de Puzzles, agrupados em fases que representa
 
 *Quais jogos tem relação com o jogo que esta sendo desenvolvido, seja no game play ou direção de arte.*
 
+Um jogo que tem uma ideia parecido de ter dois personagens e de que é necessário utilizá-los juntos para completar o desafio é o "[One and One Story](https://youtu.be/beZsrrA3Wys?list=UU6uTkkVOqNS31dZZJE4TCpA)", ressalto este jogo pois também tem relação a uma história de amor.
+
 ##Diferencial##
 
 *Qual maior atrativo de seu jogo? O que diferencia ele dos outros.*
+
 
 #TECNOLOGIAS#
 
