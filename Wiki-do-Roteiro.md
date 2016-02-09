@@ -250,7 +250,7 @@ Forte vai passando os canais na TV, entediado e triste, até que chega em um can
 *-Quem vai querer 20 mil reais! É o casal da direita ou o casal da esquerda? Quem vai ganhar esta bolada?*
 
 
-Forte fica estupefato e vira Ágil e diz:
+Forte fica estupefato, vira para Ágil e diz:
 
 
 *-Eu tenho uma ideia!*
