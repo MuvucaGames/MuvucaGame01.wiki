@@ -63,6 +63,40 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 </details>
 
 
+#Personagens Principais#
+
+**Ao longo da trama do nosso jogo: A tale of Two Hearts, nós possuímos diversos personagens que aparecem ao longo de todo o enredo, são eles:**
+
+
+*P1/Forte*: Uma personagem forte não só fisicamente mas também em personalidade, P1/Forte é completamente apaixonada por seu parceiro(a), e esta certo(a) de que foram feitos um para o outro. Ele(a) esta ansioso(a) para enfrentar quaisquer desafios quando se trata de mostrar seu amor por P2.
+
+*P2/Ágil*: Esperto(a), rápido(a) e sagaz, como P1/Forte, esta pronto(a) para assumir a vida a dois e afirmar o quão grande é seu amor. Infelizmente dialogar não foi suficiente para fazer seus parentes perceberem isso.
+
+*Pai Forte*: Um homem de negócios, sempre apressado e fumante, Pai Forte esta disposto a colocar "juízo" na cabeça do filho(a) e acabar de uma vez com a ideia louca de se casarem antes que o filho(a) esteja pronto para assumir seus negócios.
+
+*Mãe Forte*: Sofisticada, debochada e requintada, Mãe Forte não se importa tanto com a ideia do filho(a) se casar, mas parece absurdo para ela que seu filho(a) não vá ter um casamento GLAMOUROSO! Portanto está disposta a impedi-lo/a até que ele/a tenha dinheiro suficiente para bancar um evento que atenda tal requisito.
+
+*Pai Ágil*: Ciumento e cuidadoso ao extremo, Pai Ágil ainda não se sente pronto para abrir mão do precioso filho(a), acredita que seu filho(a) ainda tem muito a crescer e que este deve ater-se mais tempo a família.
+
+*Mãe Ágil*: Mãe Ágil jamais gostou do namorado(a) do filho(a), nunca nem mesmo tentou aproximar-se do mesmo(a) ou dar a ele(a) uma chance de bater suas expectativas.
+
+*Tia*: Uma das fiéis aliadas na luta contra o casamento. A tia da família tenta de tudo para estragar este casamento.
+
+*Apresentador*: Um alegre, feliz e gordo apresentador de game show.
+
+*Casal concorrente*: Dois pombinhos apaixonados que desejam, tanto quanto os personagens principais, se casarem o mais rápido possível.
+
+*Dono do salão*: Um educado senhor cheio de compromissos.
+
+*Alfaiate*: Um velho homem que trabalhou duro durante anos e que só pensa no dinheiro. Apesar de fazer belas roupas, não gosta de ver que algo que é dele seja estragado (puxe uma única linha de um de seus paletós e pode ser o seu fim. Imagine então quando a alfaiataria inteira é destruída).
+
+*Pai do noivo*: Ao lado da tia e do sogro, o pai do noivo toma medidas drásticas para que o casamento dos jovens não vá adiante. E quando dizemos drásticas, não estamos brincando.
+
+*Dona da floricultura*: Uma senhora apaixonada pelas flores, desde as pequenas e delicadas, até as mais apavorantes que podem causar grandes problemas.
+
+*Bombado*: Ex-namorado de Forte, Bombado tem um ego enorme, e é o que pode-se chamar de personificação da futilidade. Ele sempre pareceu mais interessado na aparência de Forte, do que em qualquer outra coisa que ele(a) tinha a oferecer.
+
+
 #Roteiro Final#
 
 **Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro final disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro final está disponível abaixo:**
