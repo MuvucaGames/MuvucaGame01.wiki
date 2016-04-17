@@ -71,7 +71,7 @@ Um jogo que tem uma ideia parecido de ter dois personagens e de que é necessár
 Nascidos em simples famílias de classe média, Forte e Ágil se conheceram ainda no ensino médio, durante o período que passaram no colégio eles se aproximaram e acabaram por namorar.
 Desde então o relacionamento que possuem se mantem em constante crescimento e é através de altos e baixos que eles descobrem sentirem-se feitos um para o outro.
 Sendo assim logo que adentraram o ensino superior ambos decidiram que seria ótimo se pudessem contar com o apoio diário um do outro para passar por essa fase e isso é o que mais os motiva a viverem juntos.
-Através dessa convivência diária ambos conseguem perceber o quanto se amam e o como estão mais que prontos para seguir em frente com o que sentem e dar um passo adiante e definitivo no relacionamento, é então que o/a impulsivo(a) Ágil decide pedir seu(a) companheiro(a) em casamento.
+Através dessa convivência diária ambos conseguem perceber o quanto se amam e como estão mais do que prontos para seguir em frente com o que sentem e dar um passo adiante e definitivo no relacionamento, é então que o/a impulsivo(a) Ágil decide pedir seu(a) companheiro(a) em casamento.
 
 ####Ponto de vista de alguns dos personagens####
 Forte e Ágil: Casal apaixonado que decide dar um passo a frente em seu relacionamento.
