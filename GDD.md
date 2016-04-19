@@ -175,6 +175,7 @@ O peso do **Personagem Forte** equivale a 100kg.
 **Personagem Ágil**: É o personagem ágil, seus pulos são mais altos, corre mais rápido e por ser mais baixo consegue passar por locais onde  Personagem Forte não consegue.
 O peso do **Personagem Ágil** equivale a 50kg.
 
+Descrição detalhada das mecânicas de cada personagem:
 Game Design: https://trello.com/c/RQwvSHsM/30-mecânica-detalhada-personagens-jogaveis-tarefa-para-multiplos-designers
 
 Roteiro: https://trello.com/b/9Zdn7gXx/roteiro
