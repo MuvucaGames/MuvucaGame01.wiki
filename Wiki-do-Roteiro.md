@@ -347,7 +347,10 @@ E, assim, os dois decidem entrar no programa  e tentar conseguir o dinheiro para
 ###NO GAMESHOW###
 
 
-O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. Junto com eles, está no programa um outro casal que vê-se na mesma situação que eles. No meio deles está um apresentador robusto usando um terno que mal cabe em seu corpo.
+O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. O gameshow era um programa já clássico dos domingos paulistas e que tinha como único objetivo entreter a audiência enquanto colocava dois casais para lutar pela chance de ter seu pagamento pago pela produção do programa.
+
+
+Junto com os protagonistas, está no programa um outro casal que vê-se na mesma situação que eles. Entre os dois, está um apresentador robusto usando um terno que mal cabe em seu corpo e um forte relógio marcante na mão.
 
 
 Eles ouvem o diretor do programa começar a contagem e dizer :
@@ -417,11 +420,72 @@ Quando o diretor diz isso, o apresentador volta a cena dizendo:
 *-E nós estamos no ar novamente e agora sim, vamos à primeira prova do dia!*
 
 
-(Fica aqui a deixa para a galera do game design pensar e desenvolver cada uma das provas/dos puzzles do programa, como por exemplo: corrida com obstáculos sobre uma piscina de lama, ou até um desafio para atravessar uma piscina pulando em balões ao melhor estilo Olimpiadas do Faustão, tentando sempre  incluir falas apresentador na transição de fases) 
+###PROVA 1###
+
+*- Ai Ai! É hora!  Vamos lá !* diz o apresentador animado antes de apresentar a prova.
 
 
-As provas vão se desenrolando e os noivos vão abrindo uma imensa vantagem ao completar cada um dos desafios propostos antes do casal rival que vai ficando cada vez mais e mais nervoso com a derrota.
-Ao fim das provas o apresentador volta à cena e diz:
+*-(adicionar aqui a descrição que o personagem dá quanto à primeira prova)!*
+
+
+**(a prova se desenrola e aparentemente tudo ocorre bem para os protagonistas, porém, quando os dois chegam ao final da fase, Forte e Ágil descobrem que o casal rival havia chegado antes deles no local final da prova)**
+
+O apresentador volta à cena, olha para câmera e diz:
+
+*-Vem pra cá! Vem cá! Câmera 3! Foca em mim!*
+
+
+O gordo host volta-se para a audiência e fala:
+
+
+*-E aí o que vocês acharam? Foi justo ou não?*
+
+
+A audiência vibra e contagiado o apresentador recomeça a fala:
+
+
+*-Antes de continuarmos vamos fazer um breakzinho. É rapidin*
+
+
+Percebendo a entrada dos comerciais e vendo-se derrotados logo na primeira etapa do programa, os protagonistas se preocupam e Ágil vira-se para Forte dizendo:
+
+
+*-Caramba! Que porcaria! O que a gente vai fazer agora?*
+
+
+Forte, então, lhe responde:
+
+
+*-Calma! A gente ainda tem mais um monte provas pra gente se recuperar. Não precisamos nos preocupar com isso agora!*
+
+
+Ainda preocupado/a, Ágil fala:
+
+
+*-Mas e se a gente perder?*
+
+
+Forte, novamente tentando acalmá-lo(a) diz:
+
+
+*-Amor, só fica calma(o)*
+
+
+Enquanto isso, o casal rival comemora em sua posição, os dois (Ligeiro e Sagaz), se abraçam felizes.
+
+
+*-Parece que vai ser fácil, hein?* diz Ligeiro animadíssimo.
+
+
+*-Espera amor, ainda tem mais outras provas*- retruca Sagaz, um pouco nervosa com a reação do futuro marido.
+   
+
+
+
+###PROVA 2###  
+
+(ainda em curso)
+
 
 
 *E com uma vitória esmagadora, o casal da esquerda é o vencedor de hoje do Amantes Desesperados e ganhou 20 mil reais em certificados de barras de ouro (que valem mais que dinheiro) .*
