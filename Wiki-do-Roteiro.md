@@ -84,7 +84,9 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 **Apresentador**: Um alegre, feliz e gordo apresentador de game show.
 
-**Casal concorrente**: Dois pombinhos apaixonados que desejam, tanto quanto os personagens principais, se casarem o mais rápido possível.
+**Casal concorrente**: Dois pombinhos apaixonados que desejam, tanto quanto os personagens principais, se casarem o mais rápido possível. Ligeiro e Sagaz estão noivos e enfrentaram a desconfiança do pai de Ligeiro, que é delegado não confia na família de Sagaz. O casal se ama e só pensam em juntar os trapos e viverem juntos para sempre, mas precisam muito ganhar o dinheiro do Gameshow. Sagaz é vocalista de uma banda de reggae nada famosa e está desempregado, vive feliz e sempre vê o lado positivo das coisas.  Ligeiro é estudante de medicina, tem pavio curto e acredita em boas ações, além de não querer depender de seu pai preconceituoso. 
+            **Ligeiro**: Personagem habilidoso, inteligente, impaciente e conservador
+            **Sagaz**: Personagem forte, esperto, atencioso e rápido
 
 **Dono do salão**: Um educado senhor cheio de compromissos.
 
@@ -101,9 +103,10 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 **Cunhado**: Advogado de renome em sua pequena cidade, o Cunhado vê-se como a figura da razão e da responsabilidade dentro da caótica família de sua esposa. Ele costuma vestir-se socialmente e adora fazer observações e se intrometer nas decisões dos familiares. 
 
 
-#Roteiro Final#
 
-**Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro final disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro final está disponível abaixo:**
+#Roteiro em prosa clássica#
+
+**Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro dos atos em prosa clássica disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro em prosa está disponível abaixo:**
 
 ##Pedido de Casamento##
 
