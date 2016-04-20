@@ -82,7 +82,7 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 **Tia**: Uma das fiéis aliadas na luta contra o casamento. A tia da família tenta de tudo para estragar este casamento.
 
-**Apresentador**: Um alegre, feliz e gordo apresentador de game show.
+**Apresentador**: Um alegre, feliz e gordo apresentador de game show. O apresentador é muito ativo, ele não consegue falar sem se mover, usa roupas marcantes e adora a tensão dos gameshows que comanda, sempre tentando enfocar a humilhação dos casais durante as provas.
 
 **Casal concorrente**: Dois pombinhos apaixonados que desejam, tanto quanto os personagens principais, se casarem o mais rápido possível. Ligeiro e Sagaz estão noivos e enfrentaram a desconfiança do pai de Ligeiro, que é delegado não confia na família de Sagaz. O casal se ama e só pensam em juntar os trapos e viverem juntos para sempre, mas precisam muito ganhar o dinheiro do Gameshow. Sagaz é vocalista de uma banda de reggae nada famosa e está desempregado, vive feliz e sempre vê o lado positivo das coisas.  Ligeiro é estudante de medicina, tem pavio curto e acredita em boas ações, além de não querer depender de seu pai preconceituoso. 
             **Ligeiro**: Personagem habilidoso, inteligente, impaciente e conservador
