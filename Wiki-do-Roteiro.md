@@ -815,6 +815,8 @@ Forte e Ágil ignoram ela, vão até a prateleira e pegam a única planta que n�
 
 **O resultado corretamente formatado está disponível no celtx.com, porém adaptamos o formato para caber aqui.** 
 
+**PS: Os roteiristas tiveram liberdade para fazer as alterações que achavam necessárias no roteiro**
+
 
 ##O Pedido de Casamento##
 
