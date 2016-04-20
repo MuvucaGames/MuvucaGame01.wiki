@@ -68,9 +68,9 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 **Ao longo da trama do nosso jogo: A tale of Two Hearts, nós possuímos diversos personagens que aparecem ao longo de todo o enredo, são eles:**
 
 
-**P1/Forte**: Uma personagem forte não só fisicamente mas também em personalidade, P1/Forte é completamente apaixonada por seu parceiro(a), e esta certo(a) de que foram feitos um para o outro. Ele(a) esta ansioso(a) para enfrentar quaisquer desafios quando se trata de mostrar seu amor por P2.
+**P1/Forte**: Uma personagem forte não só fisicamente mas também em personalidade, P1/Forte é completamente apaixonada por seu parceiro(a), e esta certo(a) de que foram feitos um para o outro. É muito mais confiante que seu cônjuge e sempre tenta acalmar as situações. Ele(a) esta ansioso(a) para enfrentar quaisquer desafios quando se trata de mostrar seu amor por P2.
 
-**P2/Ágil**: Esperto(a), rápido(a) e sagaz, como P1/Forte, esta pronto(a) para assumir a vida a dois e afirmar o quão grande é seu amor. Infelizmente dialogar não foi suficiente para fazer seus parentes perceberem isso.
+**P2/Ágil**: Esperto(a), rápido(a) e sagaz, como P1/Forte, esta pronto(a) para assumir a vida a dois e afirmar o quão grande é seu amor. Infelizmente dialogar não foi suficiente para fazer seus parentes perceberem isso. Mais desconfiado que Forte, costuma se desesperar mais facilmente e tem até que ser controlado às vezes por Forte. 
 
 **Pai Forte**: Um homem de negócios, sempre apressado e fumante, Pai Forte esta disposto a colocar "juízo" na cabeça do filho(a) e acabar de uma vez com a ideia louca de se casarem antes que o filho(a) esteja pronto para assumir seus negócios.
 
