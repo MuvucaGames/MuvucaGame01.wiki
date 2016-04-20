@@ -96,6 +96,10 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 **Bombado**: Ex-namorado de Forte, Bombado tem um ego enorme, e é o que pode-se chamar de personificação da futilidade. Ele sempre pareceu mais interessado na aparência de Forte, do que em qualquer outra coisa que ele(a) tinha a oferecer.
 
+**Tio Olavo**: Um clássico "Tio do pavê", Tio Olavo tem 36 anos e uma empresa de relativo sucesso, mas nas festas de família se veste e se comporta como um jovem de 16 anos indo para o sítio de seu avô.
+
+**Cunhado**: Advogado de renome em sua pequena cidade, o Cunhado vê-se como a figura da razão e da responsabilidade dentro da caótica família de sua esposa. Ele costuma vestir-se socialmente e adora fazer observações e se intrometer nas decisões dos familiares. 
+
 
 #Roteiro Final#
 
