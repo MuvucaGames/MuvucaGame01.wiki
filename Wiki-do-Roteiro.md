@@ -484,29 +484,111 @@ Enquanto isso, o casal rival comemora em sua posição, os dois (Ligeiro e Sagaz
 
 ###PROVA 2###  
 
-(ainda em curso)
+
+A segunda prova se desenrola, de forma que, rapidamente os protagonistas conseguem terminar a prova e a vencem de forma esmagadora.
+
+Com a vitória, o casal principal comemora e feliz dialoga:
+
+
+*-Isso, sabia que a gente conseguia!* diz o personagem Forte alegre com a vitória.
+
+
+*-Boa! É... talvez a gente tenha uma chance mesmo!* afirma o personagem Ágil.
+
+
+Do outro lado do estúdio, o casal rival, triste, conversa:
+
+
+*-Que m****, era pra gente ter ganho essa prova* diz enraivecido Ligeiro.
+
+
+*-Amor, eu já disse, se a gente perder não tem problema, a gente pode ganhar* tenta acalmar Sagaz.
+
+
+Sem ter nada a ver com a felicidade dos casais, o apresentador recomeça seu programa
+
+*-Ai, ai meu coração não aguenta! É muita tensão nesses programas, mas...Acompanha comigo essa nova prova!* diz ele animado se movendo.
+
+
+*-(o apresentador explica a prova 3)*  
+
+
+###PROVA 3 E PROVA 4###
+
+
+As provas 3 e 4 seguem e claramente, o casal protagonista aparenta ser muito superior ao rival vencendo as duas provas com uma diferença exorbitante. Ao fim de cada uma das provas, os protagonistas comemoram e celebram sua vitória, porém Ágil sempre parece tentar controlar o entusiasmo de forte, como se prevendo que algo daria errado.
+
+
+Em contrapartida, Ligeiro e Sagaz, tristes, a cada derrota se entristecem e Ligeiro cada vez mais se desespera e Sagaz tenta acalmá-lo, porém sabe que a situação deles está ainda mais difícil.
 
 
 
-*E com uma vitória esmagadora, o casal da esquerda é o vencedor de hoje do Amantes Desesperados e ganhou 20 mil reais em certificados de barras de ouro (que valem mais que dinheiro) .*
+###PROVA 5 OU PROVA FINAL###
 
 
-E o ajudante de palco do programa entra no palco com um cheque e entrega para o casal vencedor enquanto eles comemoram sua vitória e papel picado cai do teto e o casal rival vai saindo do set triste e cabisbaixo. Após muito comemorar, Ágil os vê e diz para Forte:
+Ao fim da prova 4(penúltima), o apresentador olha diretamente para a câmera e fala:
 
 
-*-Eles estão tão tristes, você não acha que a gente deveria dividira grana com eles? Eles se humilharam e se esforçaram tanto quanto nós!*
+*-E parece que nós já temos um resultado preliminar meu povo... MAS... A próxima fase é nova, ela vale o TRIPLO, isso mesmo, o TRIPLO das outras...-olha para os casais- E vocês aí, não fiquem bravos comigo...Não fui eu, foi o diretor... Sem mais delongas-emposta a voz- VAMOS À PROVA FINAL!!* 
 
 
-Forte responde também comovido:
+A prova começa de forma acelerada, o casal rival tenta alucinadamente correr mais rápido para o resultado, aprova é divida em 2 partes e de forma rapidíssima, o casal rival alcança o fim da primeira parte antes dos protagonistas.
 
 
-*-Sim, não é justo com eles!*
+*-Aí sim! Eu falei pra você que a gente ia conseguir! Nós ainda vamos ganhar isso* diz Sagaz alegre como nunca antes estava.
 
 
-Ágil vai até a noiva rival toca em seu ombro e diz:
+*-Isso aí, finalmente! Eu sabia que a gente era melhor do que eles* responde Ligeiro, feliz como nunca antes.
 
 
-*-Ei...Nós queríamos dividir a grana com vocês*
+Ao lado deles, Ágil e Forte chegam atrasados ao mesmo ponto.
+
+
+*-Que porcaria! Se a gente perder isso, a gente vai perder tudo! Meu deus, caramba e agora?* diz Ágil preocupado, beirando o desespero.
+
+
+
+*-Amor, calma! Escuta... se a gente não ganhar essa prova, a gente sai daqui sem nada! A gente precisa disso e a gente vai trabalhar JUNTO pra conseguir vencer... Você tá comigo nessa?* pergunta Forte, tentando motivar seu par.
+
+Um silêncio toma a ocasião até que Ágil diz:
+
+
+*-Nós vamos ganhar essa prova!*
+
+
+O apresentador, logo, anuncia o começo da segunda parte da prova e os participantes põem-se em suas marcas. Ele então começa:
+
+
+*-Eita...Eita...Eita...Vamos ter uma reviravolta? Será? Meu coração não aguenta meu povo! Será que é justo ou não?...Bom, vamos descobrir agora! Casais preparem-se! Vão!*
+
+
+O casal protagonista sai muito mais rápido, deixando seus concorrentes para trás e vai passando pelos obstáculos de forma que o casal rival não consegue acompanhá-los.
+
+
+Assim, os protagonistas vencem a etapa e chegam ao seu fim. O apresentador muito animado diz:
+
+*-E nós temos um resultado...Com uma vitória ESMAGADORA, Ágil e Forte vencem a prova e levam para casa 20 MIL REAIS em certificados de barras de ouro que valem mais que dinheiro. Acompanha comigo, a felicidade desse casal!* -aponta para o casal vencedor e vai até eles. 
+
+
+E o ajudante de palco do programa entra no palco do programa carregando um cheque nas mãos e entrega para o casal vencedor o papel.Os dois alegres o recebem celebrando a vitória tão árdua que tiveram.
+
+
+Enquanto eles comemoram sua vitória e papel picado cai do teto, o casal rival vai saindo do set triste e cabisbaixo. Após muito comemorar, Ágil os vê e diz para Forte:
+
+
+*-Amor, olha pra eles... Eles estão tão tristes, você não acha que a gente deveria dividir a grana com eles? Eles se humilharam e se esforçaram tanto quanto nós!*
+
+
+Forte espera por um tempo e responde também comovido:
+
+
+*-Sim... Não é justo com eles!*
+
+
+Ágil vai até Sagaz e toca em seu ombro dizendo:
+
+
+*-Ei...Nós vimos o quanto batalharam por isso... Err...nós queríamos dividir a grana com vocês*
 
 
 Sua rival diz:
@@ -517,7 +599,7 @@ Sua rival diz:
 
 Ágil:
 
-*-Sim, não achamos justo vocês se humilharem conosco e não levarem nada pra casa*
+*-Sim, nós não achamos justo vocês se humilharem tanto quanto a gente e não levarem nada pra casa*
 
 
 E os dois casais saem juntos do set de filmagem, felizes carregando o cheque que haviam ganhado.
