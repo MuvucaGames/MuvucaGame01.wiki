@@ -80,7 +80,7 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 **Mãe Ágil**: Mãe Ágil jamais gostou do namorado(a) do filho(a), nunca nem mesmo tentou aproximar-se do mesmo(a) ou dar a ele(a) uma chance de bater suas expectativas.
 
-**Tia**: Uma das fiéis aliadas na luta contra o casamento. A tia da família tenta de tudo para estragar este casamento.
+**Tia, a Mistica**: Já idosa, Tia Mistica sempre gostou do lado espiritual da vida, porém após se aposentar, decidiu se dedicar ainda mais a essa área. Hoje ela se veste exoticamente e é conhecida na mitologia de sua cidade como Sahra de Iemanjá alegando conseguir ver o futuro em pó de café.
 
 **Apresentador**: Um alegre, feliz e gordo apresentador de game show. O apresentador é muito ativo, ele não consegue falar sem se mover, usa roupas marcantes e adora a tensão dos gameshows que comanda, sempre tentando enfocar a humilhação dos casais durante as provas.
 
