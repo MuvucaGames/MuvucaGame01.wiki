@@ -271,89 +271,137 @@ E nesse ponto, todos começaram a rir e a debochar do jovem casal. E motivo de p
 
 ###PRÓLOGO###
 
-Após verem a desaprovação de sua família com o casamento, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discutia e zombava dos jovens e do quão novos eles ainda eram para o matrimônio.Naquele momento sua vontade de se casar era maior do que nunca.
+Após verem a desaprovação de sua família com o casamento, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discute e zomba dos jovens e do quão novos eles ainda são para o matrimônio.Naquele momento a vontade que eles tem de se casar é maior do que nunca.
 
 
-Assim, o jantar se passou e após uma longa hora, todos os parentes haviam ido embora e o casal voltou preocupado porém confiante para sua casa. Lá, eles sentaram-se no sofá em frente à TV e Forte disse preocupado:
+Assim, o jantar se passa e após uma longa hora de constrangedoras histórias e discussões inúteis, todos os parentes haviam ido embora e o casal volta preocupado, porém confiantes de sua decisão e tristes para desaprovação, para casa, onde tentarão descansar e descobrir como conseguir aquela quantidade de dinheiro. Em sua casa, eles sentam-se no sofá em frente à TV e Ágil diz preocupado(a):
 
 
-*-Como a gente vai conseguir pagar a festa agora?*
+*-E agora...Como que a gente vai conseguir pagar essa festa?*
 
 
-Ágil:
+Forte:
 
-*-Eu não sei, mas a gente tem que pensar em algo e rápido.*
-
-
-Forte vai passando os canais na TV, entediado e triste, até que chega em um canal onde um game show de casais está acontecendo e o apresentador está dizendo:
+*-Eu não sei, mas a gente vai ter que pensar em algo e rápido.*
 
 
-*-Quem vai querer 20 mil reais! É o casal da direita ou o casal da esquerda? Quem vai ganhar esta bolada?*
+Ágil, triste com a reação dos familiares:
 
 
-Forte fica estupefato, vira para Ágil e diz:
+*-Talvez eles estejam certos, afinal a gente mal terminou a faculdade*
+
+
+Irritado(a) com a súbita indecisão de seu(sua) parceiro(a), Forte retruca:
+
+
+*-Mas, como assim? Agora você não quer mais casar?*
+
+
+Ágil, surpreso(a) responde:
+
+
+*-Você sabe que não foi isso o que eu disse! Eu só acho que talvez seja muito cedo...*
+
+
+Forte o(a) interrompe bruscamente:
+
+
+*-Amor, a gente já tá junto há quase 6 anos...*
+
+
+Ágil também o interrompe dizendo:
+
+
+*-Mas...E se a gente não estiver pronto?*
+
+
+Forte, rispido a(o) pergunta:
+
+
+*-A gente se ama, não se ama?*
+
+
+Ágil, sem outras opções, responde:
+
+
+*-Sim, mas...
+
+
+Forte a interrompe, categoricamente dizendo:
+
+
+*-Então, isso já é mais do que o necessário pra gente se casar*  
+
+ 
+Forte, então, começa a mudar os canais na TV, encerrando a discussão com o silêncio de Ágil, buscando aquilo que fosse o mais entretenimento possível, até que chega em um canal onde um gameshow de casais está acontecendo comandado por um gordo e hiperativo apresentador que está dizendo:
+
+
+*-Ai ai, é hora!! Quem vai ganhar 20 mil reais? É o casal da direita ou o casal da esquerda? Meu coração não aguenta, minha gente! Quem é que vai ganhar esta bolada?*
+
+
+Forte fica estupefato, a expressão em sua face muda, ele(a) vira-se para Ágil e diz:
 
 
 *-Eu tenho uma ideia!*
 
 
-Ágil:
+Ágil, ainda irritada(o) com a discussão, pergunta:
 
 
-*-O que?*
+*-O que que foi?*
 
 
-Forte:
+Forte, subitamente muito animado com a ideia:
 
 
-*-A gente vai entrar nesse gameshow*
+*-A gente vai entrar nesse gameshow!*
 
 
-Ágil, parece não gostar da ideia e relutante diz:
+Ágil, parece não gostar da ideia e relutante, diz:
 
 
-*-Mas...*
+*-Amor você conhece esses gameshows...*
 
 
 Forte, a/o interrompe dizendo:
 
 
-*-Essa é a nossa única chance, onde mais a gente vai conseguir tanto dinheiro!*
+*-Essa é a nossa única chance, onde mais a gente vai conseguir tanto dinheiro?*
 
 
 
-Ágil:
+Ágil, tenta dizer novamente:
 
 
-*-Mas...*
+*-Mas amor...*
 
 
-Forte:
+Forte, começa melosamente, tentando convencer sua(seu) parceiro(a):
 
 
 *-Nossa  única chance...*
 
 
-Ágil:
+Ágil, já tendo se estressado(a) com a discussão anterior, diz:
 
 
-*-Tá bom... A gente vai entrar nesse gameshow*
+*-Tá bom, amor. Já que você insiste tanto... A gente vai entrar nesse gameshow!*
 
 
 
-E, assim, os dois decidem entrar no programa  e tentar conseguir o dinheiro para o tão querido casamento.
+E, assim, os dois decidem entrar no programa e tentar conseguir o dinheiro para o tão esperado casamento.
 
 
 ###NO GAMESHOW###
 
 
-O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. O gameshow era um programa já clássico dos domingos paulistas e que tinha como único objetivo entreter a audiência enquanto colocava dois casais para lutar pela chance de ter seu pagamento pago pela produção do programa.
+O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. Aquele Gameshow era um programa já clássico dos domingos paulistas e que tinha como único objetivo entreter a audiência enquanto colocava dois casais para lutar pela chance de ter seu pagamento pago pela produção do programa.
 
 
 Junto com os protagonistas, está no programa um outro casal que vê-se na mesma situação que eles. Entre os dois, está um apresentador robusto usando um terno que mal cabe em seu corpo e um forte relógio marcante na mão.
 
 
-Eles ouvem o diretor do programa começar a contagem e dizer :
+Eles ouvem o diretor do programa começar a contagem para o começo da transmissão e dizer :
 
 
 *-3*
