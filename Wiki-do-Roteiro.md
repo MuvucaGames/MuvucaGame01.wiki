@@ -653,9 +653,12 @@ Sua rival diz:
 E os dois casais saem juntos do set de filmagem, felizes carregando o cheque que haviam ganhado.
 
 
+
 ##Salão##
 
+
 ###PRÓLOGO( Logo após o fim do Ato do Gameshow)###
+
 
 Os noivos saem felizes com a maleta de dinheiro e Ágil diz:
 
