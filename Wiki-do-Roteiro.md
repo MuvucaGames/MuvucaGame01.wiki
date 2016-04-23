@@ -117,8 +117,7 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 Ágil está atrasado/a. Mais atrasado/a do que o normal. 
 
-O jantar na casa de seu sogro já estava para começar. Ele/a deveria ter saído mais cedo, mas agora era muito tarde para pensar nisso, o jantar não era a única coisa que ele faria naquela noite. Ele/a precisava ir para lá o mais rápido possível agora. E com isso em mente, ele/a saiu correndo de casa.
-
+O jantar na casa de seu sogro já estava para começar. Ele/a deveria ter saído mais cedo, mas agora era muito tarde para pensar nisso, o jantar não era a única coisa que ele(a) faria naquela noite. Ele/a precisava ir para lá o mais rápido possível agora. E com isso em mente, ele/a despede-se rapidamente de sua patroa, bate o ponto e sai correndo trabalho.
 
 
 ###Prologo-Forte###
@@ -127,17 +126,50 @@ O jantar na casa de seu sogro já estava para começar. Ele/a deveria ter saído
 
 Forte está atrasado/a. Muito mais atrasado/a do que o normal
 
-O jantar na casa de seu pai já estava para começar e ele/a ainda não havia saído de casa. Para ele/a, esse não seria somente mais um jantar em família. E assim, Forte saiu correndo de casa.
+O jantar na casa de seu pai já estava para começar e ele/a ainda não havia saído de casa. Para ele/a, esse não seria somente mais um jantar em família. E assim, Forte sai correndo de casa.
 
+
+Ele(a) sabe que o trabalho de sua(seu) parceiro(a) era no caminho para a casa de seu pai, tanto que planejava passar por lá e ir junto com ele(a) até o jantar. Mas, agora com esse atraso, talvez, ele(a) já nem mais estivesse lá.
+
+
+Sem desistir da situação, ele(a) sai correndo e depois de passar por algumas dificuldades e obstáculos nas ruas esburacadas da cidade, chega a porta do trabalho de sua(seu) cônjuge, porém não a encontra.
+
+
+Decepcionado, Forte olha para os lados procurando ela em meio a multidão que estava nas calçadas naquele momento, sem inicialmente vê-la no aglomerado.
+
+
+Porém, ao olhar atentamente para a multidão, ele vê em meio às diferentes e variadas pessoas, o cabelo de sua(seu) parceiro(a) e corre em sua direção. 
+
+
+Ao alcançá-la, Forte toca em seu ombro e ao reconhecê-la(o) Ágil o abraça. Ainda com pressa, Forte diz para seu casal:
+
+
+*-A gente vai ter que sair daqui rápido, vamos nos atrasar!*
+
+
+Ágil olha-o(a) nos olhos e diz:
+
+
+*-De qualquer forma nós vamos chegar atrasados mesmo!*
+
+
+Forte, apressado a responde:
+
+
+*-Agora isso não importa, Vamos!*
+
+
+E os dois saem correndo para tentar chegar a casa do pai de Forte.
 
 
 ###O Encontro###
 
  
-Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do sogro de Forte, e encontram-no esperando-os na porta de sua casa. A expressão de raiva em sua face é clara, o casal percebe que não deveria ter chegado atrasado novamente. Então, irritado, o sogro lhes diz:
+Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do pai de Forte, e encontram-no esperando-os na porta de sua casa. A expressão de raiva em sua face é clara, o casal percebe que não deveria ter chegado atrasado em mais uma daquelas reuniões de família. Olhando para eles, irritado, o sogro diz:
 
 
 -*Atrasados de novo?*
+
 
 Forte, constrangida/o, responde:
 
@@ -163,31 +195,64 @@ E batendo os pés, irado com os dois, o sogro de Forte vai entrando em sua casa,
 Assim que o sogro fecha a porta, os dois ficam ali, parados,  um olhando para o outro muito constrangidos com a situação por algum tempo. 
 
 
-E assim, vão entrando na casa, mas, rapidamente Ágil para Forte e diz, muito nervoso/a:
+Envergonhado, Forte olha diretamente para Ágil e diz:
 
 
--*Ei...er...Você quer casar comigo?*
+*-Droga!Eu odeio chegar atrasado!*
 
 
-Forte responde, muito surpreendida:
+Ágil, um pouco envergonhado porém mais despreocupado que Forte, responde:
 
 
--*Que?!*
+*-A culpa foi meio que minha...*
 
 
-Ágil, rapidamente, se ajoelha e ainda mais nervoso/a lhe diz:
+Forte, reconhecendo sua culpa também, fala:
 
 
-*-Você quer casar comigo?*
+*-Talvez a culpa tenha sido meio que minha na verdade, eu deveria ter terminado as coisas antes*
+ 
+
+Ágil, tentando acalmar seu(sua) amado lhe diz:
 
 
-Se instaura aqui um silêncio mortal por alguns segundos até que, finalmente lhe diz:
+*-Não se culpe amor, eu que deveria ter saído antes do trabalho!*
 
 
--*É claro que eu quero!*  
+Forte:
 
 
-Assim, Ágil se levanta, os dois abraçam e eles adentram as portas da casa.  
+*-Mas...*
+
+
+Ágil, interrompendo:
+
+
+*-E como eu sei que um pedido de desculpas não vai bastar...*-ajoelha-se-*Você quer casar comigo?*
+
+
+Forte, absurdamente surpreso(a), fala, estupefata:
+
+
+*-Que?!*
+
+
+Ágil, convencido(a), volta a dizer:
+
+
+*-Você aceita casar comigo?*
+
+
+Forte, absurdamente alegre, diz:
+
+
+*-É claro que eu quero!*
+
+
+Ágil levanta-se do chão e abraça Forte fortemente. Um abraço como aquele eles nunca haviam dado, um sentimento novo toma eles e absortos pela felicidade, eles irrompem pela porta e adentram o jantar.
+
+
+
 
 
 ###O Jantar###
@@ -199,82 +264,94 @@ Todos estavam lá, os sobrinhos, as noras, os cunhados, os sogros, os filhos, os
 Mas, ainda não era hora. Antes, todos precisavam falar aqueles mesmos clichês de toda reunião de família. Todos precisavam ouvir aquelas mesmas piadas de sempre, aquelas mesmas histórias constrangedoras como sempre o faziam.
 
 
-Quando já havia se passado quase uma hora de papo furado, Ágil, já entediado, tomou coragem levantou-se, encheu seus pulmões e mais nervoso do que nunca disse:
-
--*Eu pedi ela/e em casamento ... e ... ela/e aceitou*
+Quando já havia se passado quase uma hora de papo furado, Ágil, já entediado, toma coragem e cutuca Forte que está sentado(a) ao seu lado, sinalizando a ele(a) que era hora. Surpreso(a) Forte sussurra para Ágil, desconfiando da súbita coragem que ele(a) havia adquirido:
 
 
-E subitamente, a sala foi tomada por um silêncio frio e a tensão na sala cresceu cada vez mais, até que o dono da casa, o sogro de Forte lhes disse:
+*-Você vai mesmo querer falar agora?*
+
+
+Ágil, pela primeira vez confiante de verdade, sussurra de volta:
+
+
+*-Sim, mas talvez eu espere para que todos terminem de jantar*
+
+
+Forte, convencido(a) por seu amor, diz:
+
+
+*-Certo! Nós vamos fazer isso!*
 
 
 
--*Filho/a você tem certeza disso? Voce sabe que pode conseguir coisas melhores, não sabe?*
+Ao fim do jantar, Ágil vê que ali estava posta sua oportunidade, era agora ou nunca. Ele(a) levanta-se, enche seus pulmões e mais nervoso do que nunca diz em alto e bom som:
 
 
-Forte diz:
+-*Eu pensei muito antes de tomar essa decisão... Eu pedi Forte em casamento... E ela aceitou.*
 
 
--*É claro que eu tenho pai, nós nos amamos*
+Ágil, faz uma pausa, já esperando a discordância dos familiares, e diz:
 
 
-O sogro responde:
-
--*Mas como diabos vocês vão pagar por isso? A gente não tem dinheiro pra isso agora*
+*-Nós vamos nos casar!*
 
 
-Ágil:
+E subitamente, a sala é tomada por um silêncio frio e a tensão na sala cresce cada vez mais, até que o dono da casa, o sogro de Ágil põem as mãos pesadamente em cima da mesa, ergue-se da cadeira e diz:
 
 
--*A gente vai dar um jeito!*
+
+-* Eu tenho que admitir garoto que você é corajoso, mas você tem certeza que pensou nisso? Como diabos vocês vão pagar por um casamento?*
+
+
+Forte, em defesa de seu(sua) amante, diz:
+
+
+-*Nós vamos dar um jeito.*
 
 
 Após a categórica afirmação, o cunhado que sentara ao lado do anfitrião lhes diz:
 
 
--*Vocês são muito irresponsáveis ainda. Acreditem, o casamento cobra muito de vocês*
+-*Dar um jeito?! Vocês ainda são muito jovens pra isso, mal conseguem se sustentar sozinhos.*
 
 
-Ágil, contrariado/a,  logo lhe responde:
+Ágil, contrariado/a, logo lhe responde:
 
 
--*A gente sabe o que nós vamos enfrentar , mas a gente acha que consegue se virar!*
-
-
-O dono da casa continua:
-
-
--*Vocês não acham que namoram há muito pouco tempo?...*
+-*Sabemos o que vamos enfrentar!*
 
 
 Sua esposa, mãe de Forte, inconformada, entra na discussão e completa :
 
 
--*Vocês são muito novos, mal saíram de casa!*
+-*Sabem?! Vocês acabaram de sair de casa, ainda são tão jovens, casamento é algo que cobra muito de uma pessoa.*
 
 
 Forte, já cansada/o de tudo aquilo, diz irritada:
 
 
--*A gente sabe se cuidar, sabemos o que estamos fazendo!*
+-*Sabemos nos cuidar, assumimos a responsabilidade sobre o que estamos fazendo.*
 
  
 Logo após o fim da frase, umas de suas tias, ousadamente diz:
 
 
--*Ai que fofo! Eles acham que já tem idade para casar!*
+-*Responsabilidade?! Crianças não tem responsabilidade ,na minha época o casamento entre crianças não era permitido e olha que eu casei cedo!*
 
 
-E nesse ponto, todos começaram a rir e a debochar do jovem casal. E motivo de piada, o casal se sentou, triste, frente a desaprovação de seus pais e familiares.
+E nesse ponto, todos começam a rir e a debochar do jovem casal. E motivo de piada, o casal se sentou, triste, frente a desaprovação de seus pais e familiares. Mas a decepção não era uniforme, Ágil já esperava por aquilo, mas não esperava que o baque fosse ser tão grande, aquele entusiasmo que, antes possuía, agora ia embora de seu corpo. A confiança súbita de que havia precisado para realizar o pedido fora embora com a desaprovação e isso refletia-se em sua cabisbaixa expressão.
 
 
 ##Gameshow##
 
 ###PRÓLOGO###
 
-Após verem a desaprovação de sua família com o casamento, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discute e zomba dos jovens e do quão novos eles ainda são para o matrimônio.Naquele momento a vontade que eles tem de se casar é maior do que nunca.
+Após verem a desaprovação de sua família com o casamento, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discute e zomba dos jovens e do quão novos eles ainda são para o matrimônio. Para Forte aquela era hora: ele(a) precisava provar para seus parentes que ele(a) conseguia resolver isso sozinho. Sua afirmação como adulta(o) dependia agora desse matrimônio.
 
 
-Assim, o jantar se passa e após uma longa hora de constrangedoras histórias e discussões inúteis, todos os parentes haviam ido embora e o casal volta preocupado, porém confiantes de sua decisão e tristes para desaprovação, para casa, onde tentarão descansar e descobrir como conseguir aquela quantidade de dinheiro. Em sua casa, eles sentam-se no sofá em frente à TV e Ágil diz preocupado(a):
+Assim, o jantar se passa e após uma longa hora de constrangedoras histórias e discussões inúteis, todos os parentes haviam ido embora e o casal volta preocupado, porém confiantes de sua decisão e tristes para desaprovação, para casa, onde tentarão descansar e descobrir como conseguir aquela quantidade de dinheiro. 
+
+
+Em sua casa, eles sentam-se no sofá em frente à TV e Ágil diz preocupado(a):
 
 
 *-E agora...Como que a gente vai conseguir pagar essa festa?*
