@@ -117,7 +117,7 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 Ágil está atrasado/a. Mais atrasado/a do que o normal. 
 
-O jantar na casa de seu sogro já estava para começar. Ele/a deveria ter saído mais cedo, mas agora era muito tarde para pensar nisso, o jantar não era a única coisa que ele(a) faria naquela noite. Ele/a precisava ir para lá o mais rápido possível agora. E com isso em mente, ele/a despede-se rapidamente de sua patroa, bate o ponto e sai correndo trabalho.
+O jantar na casa de seu sogro já estava para começar. Ele/a deveria ter saído mais cedo, mas agora era muito tarde para pensar nisso, o jantar não era a única coisa que ele(a) faria naquela noite. Ele/a precisava ir para lá o mais rápido possível agora. E com isso em mente, ele/a despede-se rapidamente de sua patroa, bate o ponto e sai correndo do trabalho.
 
 
 ###Prologo-Forte###
