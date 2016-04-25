@@ -377,7 +377,7 @@ Posicionamento: A Escada Fixa precisa estar apoiada em algum objeto sólido (no 
 
 card: https://trello.com/c/vTI0hLG9
 
-####Escada Carregável####
+####Escada Carregavel####
 **Este elemento tem as mesmas atribuições da Escada fixa e em adicional:**
 
 **Física:** Carregável (O personagem leve não pode carregar). Inicialmente, deve ser encostado em um objeto sólido.
