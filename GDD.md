@@ -377,6 +377,17 @@ Posicionamento: A Escada Fixa precisa estar apoiada em algum objeto sólido (no 
 
 card: https://trello.com/c/vTI0hLG9
 
+####Escada Carregável####
+**Este elemento tem as mesmas atribuições da Escada fixa e em adicional:**
+
+**Física:** Carregável (O personagem leve não pode carregar). Inicialmente, deve ser encostado em um objeto sólido.
+
+**Ativação:** Quando este elemento estiver sendo carregado ele ganha a física de colisão e sofre efeitos da gravidade (este efeito perdura até o momento que o objeto toque no chão).
+
+**Utilidade (s):** Ao ser jogado na água se torna uma nova plataforma servindo como base do pulo. Se for possível usar em diferentes ângulos o mesmo também servirá como ponte, definição ainda precisa ser discutida.
+
+Card: https://trello.com/c/IBqh8rMI
+
 ####Espinhos####
 
 Física: Elemento Imóvel, solido e opaco afetado pelo contato com os personagens.
