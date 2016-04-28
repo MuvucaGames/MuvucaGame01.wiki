@@ -504,9 +504,10 @@ A escada fica em um layer posterior aos personagens, então eles não colidem.
 Dimensões (cm, largura x altura)
 
 Retraída: 100 x 100
-Acionada 50 x X
 
-A escada acionada pode ter tamanhos variáveis, fica a critério do level design estabelecer o tamanho de cada escada de acordo com o desejado.
+Acionada 100 x X
+
+A escada acionada pode ter tamanhos variáveis, fica a critério do level design estabelecer o tamanho de cada escada de acordo com o desejado. Se a altura da escada for maior que a distância dela até o chão, ela para no chão.
 
 Ex:
 ![Escada Acionável](https://trello-attachments.s3.amazonaws.com/55d9ff4450f17a9d4dd1002e/500x248/32f2ef2e53113a84ab30f2de8e45441f/Escada.jpg)
