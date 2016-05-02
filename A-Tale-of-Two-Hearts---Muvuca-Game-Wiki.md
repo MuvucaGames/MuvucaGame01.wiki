@@ -37,4 +37,4 @@ ________________________________________________________________________________
 
 >[Game Design Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD). Para conhecer mais do Game Design do jogo
 
->[Game Implementation Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GID). Para conhecer mais da Programçaõ do jogo
+>[Game Implementation Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GID). Para conhecer mais da Programação do jogo
