@@ -1,5 +1,7 @@
 ##Seja muito bem-vindo,##
 
+
+
 ###Esta é a Página Inicial da Wiki do jogo A Tale of Two Hearts desenvolvido pela Muvuca Games###
 
 **Mas, espera aí... Você não sabe o que é a Muvuca Games?**
@@ -9,12 +11,22 @@
 
 *Com base nas votações e decisões do público, a Muvuca Games está desenvolvendo o jogo __A Tale of Two Hearts__ seguindo a temática __Casamento__, decidida pela audiência.* 
 
+__________________________________________________________________________________________________________________________
 
-**A Tale of Two hearts conta a história de um casal de jovens que enfrenta a tudo e a todos para realizarem seu maior desejo: se casarem.**
+
+###Mas...sobre que é A Tale of Two hearts?###
 
 
-*(Adicionar um breve conceito sobre o estilo do jogo, genero,etc.)*
+**A Tale of Two hearts é um jogo de plataforma "2.5 D" de puzzles que conta a história de um casal de jovens que enfrenta a tudo e a todos para realizarem seu maior desejo: se casarem.**
 
+
+*Como já foi dito, o jogo organiza-se por meio de puzzles, quebra-cabeças e obstáculos que o jogador deve vencer para alcançar seu objetivo. Desta forma, estamos usando o Unity, o GitHub e o Trello para nos ajudar a concluir e publicar o jogo para PCs*
+
+
+__________________________________________________________________________________________________________________________
+
+
+###Ok...E para que serve essa wiki?###
 
 
 
