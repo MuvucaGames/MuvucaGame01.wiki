@@ -17,7 +17,7 @@ ________________________________________________________________________________
 ###Mas...sobre que é A Tale of Two hearts?###
 
 
-**A Tale of Two hearts é um jogo de plataforma "2.5 D" de puzzles que conta a história de um casal de jovens que enfrenta a tudo e a todos para realizarem seu maior desejo: se casarem.**
+**A Tale of Two hearts é um jogo de plataforma 2 D de puzzles que conta a história de um casal de jovens que enfrenta a tudo e a todos para realizarem seu maior desejo: se casarem.**
 
 
 *Como já foi dito, o jogo organiza-se por meio de puzzles, quebra-cabeças e obstáculos que o jogador deve vencer para alcançar seu objetivo. Desta forma, estamos usando o Unity, o GitHub e o Trello para nos ajudar a concluir e publicar o jogo para PCs*
