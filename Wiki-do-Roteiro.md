@@ -5,6 +5,7 @@
 
 **Porém antes de tudo segue o roteiro base em cima do qual foram escritos esses textos**
 
+__________________________________________________________________________________________________________________________
 
 #Roteiro Base#
 
@@ -62,6 +63,7 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 
 </details>
 
+__________________________________________________________________________________________________________________________
 
 #Personagens Principais#
 
@@ -103,10 +105,13 @@ Lá eles terão de enfrentar as plantas e o dono da floricultura para enfim cons
 **Cunhado**: Advogado de renome em sua pequena cidade, o Cunhado vê-se como a figura da razão e da responsabilidade dentro da caótica família de sua esposa. Ele costuma vestir-se socialmente e adora fazer observações e se intrometer nas decisões dos familiares. 
 
 
+__________________________________________________________________________________________________________________________
+
 
 #Roteiro em prosa clássica#
 
 **Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro dos atos em prosa clássica disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro em prosa está disponível abaixo:**
+
 
 ##Pedido de Casamento##
 
@@ -339,6 +344,9 @@ Logo após o fim da frase, umas de suas tias, ousadamente diz:
 
 
 E nesse ponto, todos começam a rir e a debochar do jovem casal. E motivo de piada, o casal se sentou, triste, frente a desaprovação de seus pais e familiares. Mas a decepção não era uniforme, Ágil já esperava por aquilo, mas não esperava que o baque fosse ser tão grande, aquele entusiasmo que, antes possuía, agora ia embora de seu corpo. A confiança súbita de que havia precisado para realizar o pedido fora embora com a desaprovação e isso refletia-se em sua cabisbaixa expressão.
+
+
+--------------------------------------------------------------------------------------------------------------------------
 
 
 ##Gameshow##
@@ -730,6 +738,7 @@ Sua rival diz:
 E os dois casais saem juntos do set de filmagem, felizes carregando o cheque que haviam ganhado.
 
 
+--------------------------------------------------------------------------------------------------------------------------
 
 ##Salão##
 
@@ -850,6 +859,7 @@ Eles encontram a tia, agora fraca e triste, lhes fala:
 E subitamente ela some sem deixar nenhum vestígio e o casal sai dali ainda feliz. 
 
 
+--------------------------------------------------------------------------------------------------------------------------
 
 ##Alfaiataria##
 
@@ -961,6 +971,7 @@ Forte, olha-o e diz:
 E os dois passam a lhe ajudar a arrumar a loja.
 
 
+--------------------------------------------------------------------------------------------------------------------------
 
 ##Floricultura##
 
@@ -1080,10 +1091,14 @@ Os noivos vencem o último desafio e veem a dona caída ao chão perto deles, el
 
 Forte e Ágil ignoram ela, vão até a prateleira e pegam a única planta que não tomara vida e saem da loja. 
 
+--------------------------------------------------------------------------------------------------------------------------
 ##Casamento##
 
 
 (aqui será adicionado o conteúdo do texto referente ao ato)
+
+--------------------------------------------------------------------------------------------------------------------------
+
 
 
 #O Roteiro Técnico#
@@ -1235,7 +1250,7 @@ A tia avó de Forte se levanta e se apoia sobre a mesa. Usando tom de ironia.
 Risos. Forte e Ágil desistem de qualquer resposta e se sentam diante da desaprovação de seus familiares.
 
 
-
+--------------------------------------------------------------------------------------------------------------------------
 
 
 #O Roteiro em Imagens#
