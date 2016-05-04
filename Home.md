@@ -11,11 +11,11 @@
 *Imagine um monte de gente unida para a construção de games? Sim! Essa é a ideia que partiu da peculiar mente de __Diogo Braga__ (IndieDi! e MRG): __A Muvuca Games__, uma comunidade de colaboradores que se juntaram por um objetivo: __Desenvolver jogos!__*... [Continue Lendo](https://github.com/MuvucaGames/MuvucaGame01/wiki/Sobre-a-Muvuca-Games)
 
 
-
+*Hoje, a Muvuca Games está desenvolvendo o seu primeiro jogo: __A Tale of Two Hearts__*
 __________________________________________________________________________________________________________________________
 
 
-###Mas...sobre que é A Tale of Two hearts?###
+###Mas...O que é A Tale of Two hearts?###
 
 
 **A Tale of Two hearts é um jogo de plataforma 2 D de puzzles que conta a história de um casal de jovens que enfrenta a tudo e a todos para realizarem seu maior desejo: se casarem.**
@@ -27,7 +27,14 @@ ________________________________________________________________________________
 __________________________________________________________________________________________________________________________
 
 
-###[Ok...E para que serve essa wiki?](https://github.com/MuvucaGames/MuvucaGame01/wiki/Sobre-a-wiki)###
+###Ok...E o que eu vou achar nessa wiki?###
+
+
+Aqui você vai encontrar toda a documentação do nosso game, dividida em três áreas:
+
+ - O __Game Design Document__(onde você encontrará acesso aos conteúdos as mecânicas, personagens e conceitos gerais do jogo que afetam o Game Design)
+ - O __Game Implementation Document__(onde você tem acesso a documentação das implementações de Prefabs e Scripts da área de Programação)
+ - A __Wiki do Roteiro__ (onde você pode encontrar a documentação do Roteiro do jogo)
 
 __________________________________________________________________________________________________________________________
 
