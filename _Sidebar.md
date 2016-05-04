@@ -1,99 +1,110 @@
-- [VISÃO GERAL DO JOGO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#vis%C3%83o-geral-do-jogo)
+[Home](https://github.com/MuvucaGames/MuvucaGame01/wiki)
 
-- [High Concept](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#high-concept-s%C3%ADntese)
+* [Muvuca Games](https://github.com/MuvucaGames/MuvucaGame01/wiki/Sobre-a-Muvuca-Games)
 
-- [Resumo da narrativa](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#resumo-da-narrativa)
+* [Sobre a wiki](https://github.com/MuvucaGames/MuvucaGame01/wiki/Sobre-a-wiki)
 
-- [Resumo do Game Play](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#resumo-do-game-play)
+* [Roteiro](https://github.com/MuvucaGames/MuvucaGame01/wiki/Wiki-do-Roteiro)
 
-- [Concorrentes/Referências](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#concorrentesrefer%C3%AAncias)
+* [GID](https://github.com/MuvucaGames/MuvucaGame01/wiki/GID)
 
-- [Diferencial](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#diferencial)
+* [GDD](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD)
+ - [VISÃO GERAL DO JOGO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#vis%C3%83o-geral-do-jogo)
 
-- [TECNOLOGIAS](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#tecnologias)
+ - [High Concept](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#high-concept-s%C3%ADntese)
 
-- [Plataforma](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#plataforma)
+ - [Resumo da narrativa](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#resumo-da-narrativa)
 
-- [Engine](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#engine)
+ - [Resumo do Game Play](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#resumo-do-game-play)
 
-- [Periféricos](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#perif%C3%A9ricos)
+ - [Concorrentes/Referências](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#concorrentesrefer%C3%AAncias)
 
-- [CONTEXTO DO JOGO (Narrativa)](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#contexto-do-jogo-narrativa)
+ - [Diferencial](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#diferencial)
 
-- [Estilo de narrativa](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#estilo-de-narrativa)
+ - [TECNOLOGIAS](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#tecnologias)
 
-- [Forma de dialogo/narração](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#forma-de-dialogonarra%C3%A7%C3%A3o)
+ - [Plataforma](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#plataforma)
 
-- [Como será feito](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#como-ser%C3%A1-feito)
+ - [Engine](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#engine)
 
-- [Limitação de movimento do personagem](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#limita%C3%A7%C3%A3o-de-movimento-do-personagem)
+ - [Periféricos](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#perif%C3%A9ricos)
 
-- [Balão de dialogo/narração](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#bal%C3%A3o-de-dialogonarra%C3%A7%C3%A3o)
+ - [CONTEXTO DO JOGO (Narrativa)](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#contexto-do-jogo-narrativa)
 
-- [Formatação de texto dentro dos balões](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#formata%C3%A7%C3%A3o-de-texto-dentro-dos-bal%C3%B5es)
+ - [Estilo de narrativa](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#estilo-de-narrativa)
 
-- [Personagens](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#personagens)
+ - [Forma de dialogo/narração](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#forma-de-dialogonarra%C3%A7%C3%A3o)
 
-- [Estilo gráfico do jogo (Estética)](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#estilo-gr%C3%A1fico-do-jogo-est%C3%A9tica)
+ - [Como será feito](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#como-ser%C3%A1-feito)
 
-- [ELEMENTOS DO JOGO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#elementos-do-jogo)
+ - [Limitação de movimento do personagem](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#limita%C3%A7%C3%A3o-de-movimento-do-personagem)
 
-- [Personagens jogadores](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#personagens-jogadores)
+ - [Balão de dialogo/narração](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#bal%C3%A3o-de-dialogonarra%C3%A7%C3%A3o)
 
-- [Aonde sera feito](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#aonde-sera-feito)
+ - [Formatação de texto dentro dos balões](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#formata%C3%A7%C3%A3o-de-texto-dentro-dos-bal%C3%B5es)
 
-- [Menu Inicial](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#menu-inicial)
+ - [Personagens](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#personagens)
 
-- [Criação de personagens](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#cria%C3%A7%C3%A3o-de-personagens)
+ - [Estilo gráfico do jogo (Estética)](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#estilo-gr%C3%A1fico-do-jogo-est%C3%A9tica)
 
-- [NPC (non player character)](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#npc-non-player-character)
+ - [ELEMENTOS DO JOGO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#elementos-do-jogo)
 
-- [Inimigos](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#inimigos)
+ - [Personagens jogadores](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#personagens-jogadores)
 
-- [Itens](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#itens)
+ - [Aonde sera feito](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#aonde-sera-feito)
 
-- [Estruturas](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#estruturas)
+ - [Menu Inicial](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#menu-inicial)
 
-- [Caixa Leve](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#caixa-leve)
+ - [Criação de personagens](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#cria%C3%A7%C3%A3o-de-personagens)
 
-- [Caixa Pesada](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#caixa-pesada)
+ - [NPC (non player character)](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#npc-non-player-character)
 
-- [Escada Fixa](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#escada-fixa)
+ - [Inimigos](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#inimigos)
 
-- [Escada Carregavel](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#escada-carregavel)
+ - [Itens](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#itens)
 
-- [Botão de Pressão Leve](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#bot%C3%A3o-de-press%C3%A3o-leve)
+ - [Estruturas](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#estruturas)
 
-- [Botão de Pressão Pesado](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#bot%C3%A3o-de-press%C3%A3o-pesado)
+ - [Caixa Leve](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#caixa-leve)
 
-- [Alavanca](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#alavanca)
+ - [Caixa Pesada](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#caixa-pesada)
 
-- [Porta Acionável por Gatilho](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#porta-acion%C3%A1vel-por-gatilho)
+ - [Escada Fixa](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#escada-fixa)
 
-- [Parede invisível Repulsora](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#parede-invis%C3%ADvel-repulsora)
+ - [Escada Carregavel](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#escada-carregavel)
 
-- [Espinhos](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#espinhos)
+ - [Botão de Pressão Leve](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#bot%C3%A3o-de-press%C3%A3o-leve)
 
-- [Plataforma móvel de dois estados acionável](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#plataforma-m%C3%B3vel-de-dois-estados-acion%C3%A1vel)
+ - [Botão de Pressão Pesado](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#bot%C3%A3o-de-press%C3%A3o-pesado)
 
-- [HEADS-UP DISPLAY](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#heads-up-display)
+ - [Alavanca](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#alavanca)
 
-- [Telas](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#telas)
+ - [Porta Acionável por Gatilho](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#porta-acion%C3%A1vel-por-gatilho)
 
-- [Game play](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#game-play)
+ - [Parede invisível Repulsora](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#parede-invis%C3%ADvel-repulsora)
 
-- [CONTROLES](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#controles)
+ - [Espinhos](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#espinhos)
 
-- [Roteiro Base](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#roteiro-base)
+ - [Plataforma móvel de dois estados acionável](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#plataforma-m%C3%B3vel-de-dois-estados-acion%C3%A1vel)
 
-- [PRÓLOGO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#pr%C3%93logo)
+ - [HEADS-UP DISPLAY](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#heads-up-display)
 
-- [NO GAMESHOW](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#no-gameshow)
+ - [Telas](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#telas)
 
-- [CASO DECIDA PELA DIVISÃO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#caso-decida-pela-divis%C3%83o)
+ - [Game play](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#game-play)
 
-- [CASO NÃO DECIDA PELA DIVISÃO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#caso-n%C3%83o-decida-pela-divis%C3%83o)
+ - [CONTROLES](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#controles)
 
-- [NÍVEIS (fluxo do jogo)](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#n%C3%8Dveis-fluxo-do-jogo)
+ - [Roteiro Base](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#roteiro-base)
 
-- [PROTÓTIPOS](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#prot%C3%93tipos)
+ - [PRÓLOGO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#pr%C3%93logo)
+
+ - [NO GAMESHOW](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#no-gameshow)
+
+ - [CASO DECIDA PELA DIVISÃO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#caso-decida-pela-divis%C3%83o)
+
+ - [CASO NÃO DECIDA PELA DIVISÃO](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#caso-n%C3%83o-decida-pela-divis%C3%83o)
+
+ - [NÍVEIS (fluxo do jogo)](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#n%C3%8Dveis-fluxo-do-jogo)
+
+ - [PROTÓTIPOS](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#prot%C3%93tipos)
