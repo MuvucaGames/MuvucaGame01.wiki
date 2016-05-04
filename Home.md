@@ -5,7 +5,7 @@
 ###Esta é a Página Inicial da Wiki do jogo A Tale of Two Hearts desenvolvido pela Muvuca Games###
 ![logo do jogo](https://trello-attachments.s3.amazonaws.com/56d8f2f545e3b9d06cfce42b/512x512/a1012f5ec373ce66c493e1180e0c154a/Icone_Muvuca.png)
 
-**Mas, espera aí... Você não sabe o que é a Muvuca Games?**
+###Mas, espera aí... Você não sabe o que é a Muvuca Games?###
 
 
 *Imagine um monte de gente unida para a construção de games? Sim! Essa é a ideia que partiu da peculiar mente de __Diogo Braga__ (IndieDi! e MRG): __A Muvuca Games__, uma comunidade de colaboradores que se juntaram por um objetivo: __Desenvolver jogos!__*... [Continue Lendo](https://github.com/MuvucaGames/MuvucaGame01/wiki/Sobre-a-Muvuca-Games)
