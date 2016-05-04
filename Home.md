@@ -8,13 +8,9 @@
 **Mas, espera aí... Você não sabe o que é a Muvuca Games?**
 
 
-*Imagine um monte de gente unida para a construção de games? Sim! Essa é a ideia que partiu da peculiar mente de __Diogo Braga__ (IndieDi! e MRG): __A Muvuca Games__, uma comunidade de colaboradores que se juntaram por um objetivo: __Desenvolver jogos!__*. 
+*Imagine um monte de gente unida para a construção de games? Sim! Essa é a ideia que partiu da peculiar mente de __Diogo Braga__ (IndieDi! e MRG): __A Muvuca Games__, uma comunidade de colaboradores que se juntaram por um objetivo: __Desenvolver jogos!__*... [Continue Lendo](https://github.com/MuvucaGames/MuvucaGame01/wiki/Sobre-a-Muvuca-Games)
 
 
-*A Muvuca Games é um espaço para indie developers produzirem e realizarem juntos, onde quem produz é __você__ com a sua colaboração, seja ela artística, na programação ou no roteiro do nosso game. É um projeto ambicioso onde todo mundo participa!*
-
-
-*Como um projeto colaborativo, as decisões dentro da Muvuca são tomadas em conjunto, logo, quem decidiu a temática, o estilo e o gênero do 1º jogo desenvolvido pela empresa foram os participantes e o público em geral. Hoje, o resultado é o de que a Muvuca está desenvolvendo o game __A Tale of Two Hearts__ seguindo a temática __Casamento__, decidida pela audiência em uma live no canal IndieDi.* 
 
 __________________________________________________________________________________________________________________________
 
@@ -31,11 +27,7 @@ ________________________________________________________________________________
 __________________________________________________________________________________________________________________________
 
 
-###Ok...E para que serve essa wiki?###
-
-
-
-**Esta wiki é dedicada a esse jogo, suas mecânicas, seu roteiro e todos os scripts que o formam e portanto composta por três páginas: o Game Design Document(onde você encontrará acesso aos conteúdos as mecânicas, personagens e conceitos gerais do jogo que afetam o __Game Design__), o Game Implementation Document(onde você tem acesso a documentação das implementações de Prefabs e Scripts da área de __Programação__) e a Wiki do Roteiro(onde, obviamente, você pode encontrar o __Roteiro__ do nosso jogo)**
+###[Ok...E para que serve essa wiki?](https://github.com/MuvucaGames/MuvucaGame01/wiki/Sobre-a-wiki)###
 
 __________________________________________________________________________________________________________________________
 
