@@ -38,8 +38,8 @@ ________________________________________________________________________________
 
 [O site da Muvuca Games](http://www.muvucagames.com.br/). Para se cadastrar no projeto.
 
-![Imgur](http://i.imgur.com/nrQ93A7.png)[Wiki do Roteiro](https://github.com/MuvucaGames/MuvucaGame01/wiki/Wiki-do-Roteiro). Para saber mais sobre o roteiro do jogo
+[![Imgur](http://i.imgur.com/nrQ93A7.png)Wiki do Roteiro](https://github.com/MuvucaGames/MuvucaGame01/wiki/Wiki-do-Roteiro). Para saber mais sobre o roteiro do jogo
 
-![Imgur](http://i.imgur.com/voQn1mf.png)[Game Design Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD). Para conhecer mais do Game Design do jogo
+[![Imgur](http://i.imgur.com/voQn1mf.png)Game Design Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD). Para conhecer mais do Game Design do jogo
 
-![Imgur](http://i.imgur.com/GFJHZzU.png)[Game Implementation Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GID). Para conhecer mais da Programação do jogo
+[![Imgur](http://i.imgur.com/GFJHZzU.png)Game Implementation Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GID). Para conhecer mais da Programação do jogo
