@@ -3,7 +3,7 @@
 
 
 ###Esta é a Página Inicial da Wiki do jogo A Tale of Two Hearts desenvolvido pela Muvuca Games###
-
+![logo do jogo](https://trello-attachments.s3.amazonaws.com/56d8f2f545e3b9d06cfce42b/512x512/a1012f5ec373ce66c493e1180e0c154a/Icone_Muvuca.png)
 
 **Mas, espera aí... Você não sabe o que é a Muvuca Games?**
 
@@ -43,10 +43,11 @@ ________________________________________________________________________________
 
 ##E aí?  Ficou interessado em conhecer mais sobre a Muvuca Games e o A Tale of Two Hearts? Acesse:##
 
->[O site da Muvuca Games](http://www.muvucagames.com.br/). Para se cadastrar no projeto.
 
->[Wiki do Roteiro](https://github.com/MuvucaGames/MuvucaGame01/wiki/Wiki-do-Roteiro). Para saber mais sobre o roteiro do jogo
+[O site da Muvuca Games](http://www.muvucagames.com.br/). Para se cadastrar no projeto.
 
->[Game Design Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD). Para conhecer mais do Game Design do jogo
+![Imgur](http://i.imgur.com/nrQ93A7.png)[Wiki do Roteiro](https://github.com/MuvucaGames/MuvucaGame01/wiki/Wiki-do-Roteiro). Para saber mais sobre o roteiro do jogo
 
->[Game Implementation Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GID). Para conhecer mais da Programação do jogo
+![Imgur](http://i.imgur.com/voQn1mf.png)[Game Design Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD). Para conhecer mais do Game Design do jogo
+
+![Imgur](http://i.imgur.com/GFJHZzU.png)[Game Implementation Document](https://github.com/MuvucaGames/MuvucaGame01/wiki/GID). Para conhecer mais da Programação do jogo
