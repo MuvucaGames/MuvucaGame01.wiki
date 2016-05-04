@@ -41,7 +41,7 @@ ________________________________________________________________________________
 
 **Com o avanço do projeto, começamos a sentir a necessidade de abandonar o modelo de prosa clássica que vinhamos usando até então, para substituí-lo por um roteiro mais técnico utilizando os moldes de scripts cinematográficos, obviamente, removendo as referências à foco, câmeras, etc.**
 
-**O resultado corretamente formatado está disponível no celtx.com, porém adaptamos o formato para funcionar no .** 
+**O resultado corretamente formatado está disponível no celtx.com, porém adaptamos o formato para fazê-lo funcionar aqui no GitHub.** 
 
 [Leia aqui o roteiro técnico](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-roteiro-t%C3%A9cnico)
 
@@ -49,10 +49,10 @@ ________________________________________________________________________________
 #O Roteiro em Imagens#
 
 
-*Como você provavelmente já sabe a essa altura, nosso jogo está sendo desenvolvido de uma maneira um pouco diferente. Todos os diálogos serão representados por ícones, ao invés de textos, como em jogos como Valiant Hearts e HQs como Bidu Caminhos. Dessa forma, nosso jogo passa a usar uma linguagem universal podendo ser entendido em qualquer país!*
+**Como você provavelmente já sabe a essa altura, nosso jogo está sendo desenvolvido de uma maneira um pouco diferente. Todos os diálogos serão representados por ícones, ao invés de textos, como em jogos como Valiant Hearts e HQs como Bidu Caminhos. Dessa forma, nosso jogo passa a usar uma linguagem universal podendo ser entendido em qualquer país!**
 
 
-*Para alcançar isso, decidimos desenvolver o roteiro da seguinte maneira: primeiramente desenvolvemos o jogo da forma tradicional com textos totalmente verbais como você leu acima e depois realizaríamos a conversão desses textos em imagens. A seguir você pode ler o texto e as imagens que escolhemos para corresponder aos mesmos juntamente com o pessoal das Artes.*
+**Para alcançar isso, decidimos desenvolver o roteiro da seguinte maneira: primeiramente desenvolvemos o jogo da forma tradicional com textos totalmente verbais como você leu acima e depois realizaríamos a conversão desses textos em imagens. A seguir você pode ler o texto e as imagens que escolhemos para corresponder aos mesmos juntamente com os colegas de Artes.**
 
 
 [Acesse aqui os sketches e as versões definitivas dos ícones de diálogo do nosso game](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-roteiro-em-imagens)
