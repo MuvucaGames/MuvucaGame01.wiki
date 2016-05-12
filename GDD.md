@@ -163,6 +163,43 @@ Card: https://trello.com/c/Ud1HtpIi/58-estilo-grafico-do-jogo-estetica
 
 *Explicação de tudo que compõem o game play. Serve não somente para listar o que deve ser feito, mas explicar como as coisas funcionam.*
 
+##Ordem de renderização dos elementos##
+Na Unity a ordem na qual os sprites são renderizados é definida através de duas propriedades do componente SpriteRenderer. O Sorting Layer que define uma camada onde certos sprites vão ser desenhados e o Order in Layer que define em qual ordem dentro dessa camada esses sprites vão ser desenhados.
+Os Sorting Layers criados para o projeto são os seguintes, a partir do SortingLayer que renderiza mais ao fundo ao que renderiza mais na frente.
+
+
+**Landscape**
+
+Onde fica a imagem da paisagem do level. É o elemento mais distante da câmera e fica atrás de todos os outros.
+
+**Background**
+
+Todos objetos que ficam atrás dos personagens e estruturas do level. Aqui geralmente ficam sprites de cenário como paredes ao fundo da fase, árvores, muros, grades etc…
+
+**Elements_Back**
+
+Elementos que ficam atrás dos persongens, mas a frente de elementos do Background. Um exemplo de sprite que fica nesse Sorting Layer pode ser a parede de trás de um elevador, ou a Garra do elemento Garra de Carregar.
+
+**Default**
+
+Esse Sorting Layer é padrão da Unity e não pode ser renomeado. Nele ficam os sprites que dão estrutura à fase, como o chão onde os personagens colidem, as paredes, escadas, rampas, caixas etc.
+
+**Heroes**
+
+Aqui ficam os personagens jogáveis.
+
+**Elements_Front**
+
+Nesse Sorting Layer ficam os sprites de elementos que estão na frente dos personagens. Um exemplo disso pode ser uma grade que fica na frente do elevador, ou as folhas de grama de um chão gramado.
+
+**Foreground**
+
+Os sprites mais próximos da câmera. Aqui podem ser atribuídos sprites de efeitos ou elementos que devem ficar na frente de todos os outros objetos do jogo.
+
+GIF exemplificando:
+
+![Sorting Layers](https://trello-attachments.s3.amazonaws.com/572fb94e8f632c61fb43a327/930x450/8773ddd9121d0dd6be2e45397375fa14/Exemplo.gif)
+
 ##Personagens jogadores##
 
 *Quais as habilidades e características dos personagens.*
