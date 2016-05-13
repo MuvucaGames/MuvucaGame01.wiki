@@ -60,6 +60,14 @@ Um jogo que tem uma ideia parecido de ter dois personagens e de que é necessár
 **Unity.** https://trello.com/c/8T6sEnPQ/2-resumo-da-live-001-05-06
 
 
+##Outras Ferramentas##
+
+*Outras ferramentas que auxiliam o desenvolvimento do projeto*
+
+**Tiled** http://www.mapeditor.org/
+
+**Tiled 2 Unity v1.0.4.8** https://muvucagames.slack.com/files/titooliveira/F18HUH0MN/tiled2unity1048.rar
+
 ##Periféricos##
 
 *Recursos extras necessários além da plataforma. Ex.: Kinect, Ps move, touch screen, etc.*
