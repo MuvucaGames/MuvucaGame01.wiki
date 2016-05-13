@@ -24,6 +24,7 @@
  - [Plataforma](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#plataforma)
  - [Engine](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#engine)
  - [Periféricos](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#perif%C3%A9ricos)
+ - [Outras ferramentas](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#outras-ferramentas)
  - [CONTEXTO DO JOGO (Narrativa)](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#contexto-do-jogo-narrativa)
  - [Estilo de narrativa](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#estilo-de-narrativa)
  - [Forma de dialogo/narração](https://github.com/MuvucaGames/MuvucaGame01/wiki/GDD#forma-de-dialogonarra%C3%A7%C3%A3o)
