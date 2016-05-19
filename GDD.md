@@ -471,11 +471,9 @@ Opcional: A parede pode ser totalmente invisível até que a primeira colisão c
 
 ![Elemento Acionavel]
 
-Plataforma que transita entre duas coordenadas no espaço em função do estado de algum objeto ativável, como alavancas ou botões. Se o objeto ativável ao qual o Plataforma móvel está atrelado tem o seu estado alterado durante a trajetória do Plataforma móvel, ele continua a transitar até o seu destino e, após o destino 
-alcançado, volta para a posição original.
+Plataforma que transita entre duas coordenadas no espaço em função do estado de algum objeto ativável, como alavancas ou botões.
 
-Por exemplo: O Plataforma móvel está na posição X e quando um botão é ativado ele se desloca até a posição Y. Ao desativar o botão ela volta para a posição X. Se o botão for ativado, a plataforma sai de X em direção a Y. Se no meio do trajeto o botão é desativado, o Plataforma móvel continua indo até Y e depois volta para X.
-O elevador colide com os personagens e outros objetos. Tem de haver um cuidado no Level Design para não posicionar elementos imóveis no meio do trajeto do elevador. Elementos móveis (personagens, caixas…) podem ser deslocados usando o Plataforma móvel e também podem ser usados para bloquear a trajetória dele.
+A plataforma colide com os personagens e outros objetos. Tem de haver um cuidado no Level Design para não posicionar elementos imóveis no meio do trajeto da plataforma. Elementos móveis (personagens, caixas…) podem ser deslocados usando a Plataforma móvel e também podem ser usados para bloquear a trajetória dele.
 
 Física: Elemento Semimóvel de deslocamento especifico, sólido, opaco e afetado pelo comando de gatilhos.
 
