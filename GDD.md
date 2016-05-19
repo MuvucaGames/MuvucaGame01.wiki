@@ -673,6 +673,17 @@ Objetos Acionáveis podem receber comandos de mecanismos de Gatilho que podem al
 
 *Caso existam formas diferentes de controles em ocasiões especiais como veículos, ou mini games, eles devem ser especificados.*
 
+**Andar (esquerda/direita):** *definir*
+
+**Pular:** *definir*
+
+**Agachar:** *definir*
+
+**Trocar de Personagem:** *definir*
+
+**Ação:** *definir*
+
+
 #Roteiro Base e Roteiro Final#
 
 *Tanto o Roteiro Base como o roteiro final estão disponíveis na Wiki do Roteiro. Página aqui do GDD que contém todas os textos completos dos atos do jogo. O Link pra página está aqui:* https://github.com/MuvucaGames/MuvucaGame01/wiki/Wiki-do-Roteiro
