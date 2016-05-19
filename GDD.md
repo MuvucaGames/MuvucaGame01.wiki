@@ -671,7 +671,7 @@ Objetos Acionáveis podem receber comandos de mecanismos de Gatilho que podem al
 
 *Caso existam formas diferentes de controles em ocasiões especiais como veículos, ou mini games, eles devem ser especificados.*
 
-**Andar (esquerda/direita):** *definir*
+**Movimentação:** *definir*
 
 **Pular:** *definir*
 
