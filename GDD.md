@@ -607,7 +607,7 @@ Propulsão: *precisamos testar o elemento pra poder definir um valor. Mas como p
 
 ####Garra de Carregar####
 
-A Garra de Carregar como um todo é um elemento que permite ao jogador controlar uma uma garra que transporta objetos carregáveis para locais que os personagens não conseguiriam normalmente.
+A Garra de Carregar como um todo é um elemento que permite ao jogador controlar uma garra que transporta objetos carregáveis para locais que os personagens não conseguiriam normalmente.
 Ela é composta por três objetos:
 
 -O Controlador
