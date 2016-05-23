@@ -571,6 +571,30 @@ Velocidade: variável
 
 *A velocidade é algo que precisa ser lapidado de acordo com cada situação específica. Cabe ao level designer ajustar esse valor*
 
+####Equilibrio em bola####
+
+Trata-se de uma bola que quando o Herói subir nela, a mesma irá se movimentar ao contrario do movimento do Herói. Se o Herói andar para frente, a bola vai andar para trás e vice-versa.
+
+Quando o Herói subir em cima da bola, irá ser exibido um indicador, indicando o ponto de equilibro onde o Herói deve se manter para não cair.
+
+O ponto ideal do indicador é o ponto verde, que indica o eixo 0 do Herói em cima da bola (o Herói se encontra exatamente no meio da superficie superior da bola, imagem anexa) e também indica a zona segura de equilibro em cima da bola (deve-se definir o range aceitável).
+
+Se o Herói andar para frente, ele deve manter o movimento que a bola está apresentando. Por exemplo, se o Herói começa a rolar a bola para frente (direita), ele não pode ficar parado em cima da bola, pois o indicador iria para a zona esquerda vermelha fazendo com que o Herói caia de cima da bola.
+
+Se o Herói começa a se mover para frente em uma velocidade menor do que a bola está rolando, o indicador começa a se mover em direção ao ponto vermelho direito do indicador, se o ponteiro atingir a zona vermelha, o Herói deve cair da bola. Essa lógica se repete no movimento contrário do Herói.
+
+Para o Herói se manter em cima da bola, ele deve se movimentar, mantendo-se na zona verde do ponto de equilibrio exibido no indicador.
+
+Para o Herói parar o movimento da bola, ele deve se mover na direção contrária da bola, reduzindo a velocidade da bola, até que essa interrompa seu movimento.
+
+Se o Herói pular em cima da bola, vindo do lado esquerdo, a bola deve iniciar o movimento para o lado direito, devido a direção do pulo do Héroi que vai impulsionar inicialmente a bola (lógica se repete para o movimento contrário).
+
+Dimensões(cm, largura x altura): 40x40
+
+Peso: 50kg
+
+Observação: Dimensões iguais a do elemento "Bola Rolante".
+
 ####Jogo de Cores####
 
 ![Elemento Acionavel]
