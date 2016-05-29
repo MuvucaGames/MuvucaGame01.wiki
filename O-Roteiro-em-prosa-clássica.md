@@ -299,7 +299,7 @@ Forte, rispido a(o) pergunta:
 Ágil, sem outras opções, responde:
 
 
-*-Sim, mas...
+*-Sim, mas...*
 
 
 Forte a interrompe, categoricamente dizendo:
