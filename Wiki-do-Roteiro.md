@@ -30,12 +30,15 @@ ________________________________________________________________________________
 
 #Roteiro em prosa clássica#
 
-**Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro dos atos em prosa clássica disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro em prosa está disponível no link abaixo:**
+**Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro dos atos em prosa clássica disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro em prosa está disponível nos links abaixo:**
 
 
-[Acesse aqui o roteiro em prosa clássica na sua página especial](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-Roteiro-em-prosa-cl%C3%A1ssica)
+[Acesse aqui o roteiro em prosa clássica na sua página especial formatada para facilitar o Game Design](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-Roteiro-em-prosa-cl%C3%A1ssica)
+
+[Acesse aqui o roteiro em prosa clássica na sua versão formatada para "leigos"](link em progresso)
 
 
+--------------------------------------------------------------------------------------------------------------------------
 
 #O Roteiro Técnico#
 
