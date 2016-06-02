@@ -506,6 +506,7 @@ Utilidade (s): Bloquear ou permitir o acesso de personagens, projeteis, objetos,
 A esteira é uma plataforma que desloca objetos que estão em cima dela se esses objetos forem móveis (os personagens jogáveis, caixas…). O peso desses elementos não influencia na velocidade a qual ele são deslocados.
 Visualmente o elemento esteira pode ser posto sobre um chão já existente, ocupando o mesmo espaço.
 A esteira pode funcionar automaticamente, como também pode ser ativada ou desativada em função de algum objeto acionável.
+O Herói deve conseguir andar na direção contrária da esteira, caso a sua velocidade seja superior à velocidade configurada para a esteira. Neste caso, o movimento do Herói deve ser igual a (velocidade Herói - velocidade Esteira = velocidade Movimento).
 
 Atributos:
 
