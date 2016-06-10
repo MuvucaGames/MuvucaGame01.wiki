@@ -35,10 +35,9 @@ ________________________________________________________________________________
 
 [Acesse aqui o roteiro em prosa clássica na sua página especial formatada para facilitar o Game Design](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-Roteiro-em-prosa-cl%C3%A1ssica)
 
-[Acesse aqui o roteiro em prosa clássica na sua versão formatada para "leigos"](link em progresso)
-
 
 --------------------------------------------------------------------------------------------------------------------------
+
 
 #O Roteiro Técnico#
 
