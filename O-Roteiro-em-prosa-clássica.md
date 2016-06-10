@@ -3,6 +3,7 @@
 **Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro dos atos em prosa clássica disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro em prosa está disponível abaixo:**
 
 
+
 ##Pedido de Casamento##
 
 
