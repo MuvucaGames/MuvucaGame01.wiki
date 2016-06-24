@@ -40,4 +40,7 @@ ________________________________________________________________________________
 **Cunhado**: Advogado de renome em sua pequena cidade, o Cunhado vê-se como a figura da razão e da responsabilidade dentro da caótica família de sua esposa. Ele costuma vestir-se socialmente e adora fazer observações e se intrometer nas decisões dos familiares. 
 
 
+**Atendente**: Após terminar o Ensino Médio e não encontrar uma carreira para seu futuro, Gisele, a atendente, sem muitas outras opções, decidiu que precisava arrumar um emprego e assim o fez. Conversou logo com o pai de um amigo e conseguiu um singelo emprego como atendente em um salão de festas, porém com uma renda suficiente para sustentar-lhe. Gisele sabe que aquele não será seu futuro para sempre, porém como ela mesma diz: "É o que tem pra hoje!". Dessa forma, ela encara tudo, tentando sempre exprimir sua felicidade, rindo muito e sempre estando pronta para pôr a mão na massa.
+
+
 __________________________________________________________________________________________________________________________
