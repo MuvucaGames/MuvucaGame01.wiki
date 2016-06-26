@@ -8,7 +8,6 @@
  - [O roteiro base](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-Roteiro-Base)
  - [Sobre os personagens do game](https://github.com/MuvucaGames/MuvucaGame01/wiki/Os-personagens-do-game)
  - [O roteiro em prosa clássica](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-Roteiro-em-prosa-cl%C3%A1ssica)
- - [O roteiro técnico](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-roteiro-t%C3%A9cnico)
  - [O roteiro em imagens](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-roteiro-em-imagens)
 
 * [GID](https://github.com/MuvucaGames/MuvucaGame01/wiki/GID)
