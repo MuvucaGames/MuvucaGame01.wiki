@@ -1,23 +1,17 @@
 #Roteiro em prosa clássica#
 
-**Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro dos atos em prosa clássica disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro em prosa está disponível abaixo:**
+**Com base naquilo que foi desenvolvido no roteiro base, o board de roteiro da Muvuca Games desenvolveu o roteiro dos atos em prosa clássica disponível abaixo, porém como o jogo possui um sistema de escolha de personagens jogáveis, tivemos de enfrentar o desafio de como representar isso dentro do roteiro. Como solução, decidimos sempre que nos referimos aos personagens principais/jogáveis chamá-los de Personagem Forte e Personagem Ágil. Finalmente, o roteiro em prosa está disponível abaixo, organizado dentro da estrutura clássica de três atos:**
 
+
+#ATO 1#
 
 
 ##Pedido de Casamento##
 
 
-###Prólogo-Personagem ágil###
-
-
-
 Ágil está atrasado/a. Mais atrasado/a do que o normal. 
 
 O jantar na casa de seu sogro já estava para começar. Ele/a deveria ter saído mais cedo, mas agora era muito tarde para pensar nisso, o jantar não era a única coisa que ele(a) faria naquela noite. Ele/a precisava ir para lá o mais rápido possível agora. E com isso em mente, ele/a despede-se rapidamente de sua patroa, bate o ponto e sai correndo do trabalho.
-
-
-###Prologo-Forte###
-
 
 
 Forte está atrasado/a. Muito mais atrasado/a do que o normal
@@ -56,9 +50,6 @@ Forte, apressado a responde:
 
 
 E os dois saem correndo para tentar chegar a casa do pai de Forte.
-
-
-###O Encontro###
 
  
 Depois de correr e passar por diversos obstáculos para tentar comparecer ao jantar, os dois chegam, simultaneamente, à casa do pai de Forte, e encontram-no esperando-os na porta de sua casa. A expressão de raiva em sua face é clara, o casal percebe que não deveria ter chegado atrasado em mais uma daquelas reuniões de família. Olhando para eles, irritado, o sogro diz:
@@ -121,6 +112,9 @@ Forte:
 *-Mas...*
 
 
+###Ponto Incidental###
+
+
 Ágil, interrompendo:
 
 
@@ -147,12 +141,6 @@ Forte, absurdamente alegre, diz:
 
 Ágil levanta-se do chão e abraça Forte fortemente. Um abraço como aquele eles nunca haviam dado, um sentimento novo toma eles e absortos pela felicidade, eles irrompem pela porta e adentram o jantar.
 
-
-
-
-
-###O Jantar###
- 
 
 Todos estavam lá, os sobrinhos, as noras, os cunhados, os sogros, os filhos, os tios, os primos, Ágil sentia que aquele era o momento perfeito para anunciar à todos a união do casal, afinal agora estava feito, ela/e havia aceitado.
 
@@ -237,12 +225,10 @@ Logo após o fim da frase, umas de suas tias, ousadamente diz:
 E nesse ponto, todos começam a rir e a debochar do jovem casal. E motivo de piada, o casal se sentou, triste, frente a desaprovação de seus pais e familiares. Mas a decepção não era uniforme, Ágil já esperava por aquilo, mas não esperava que o baque fosse ser tão grande, aquele entusiasmo que, antes possuía, agora ia embora de seu corpo. A confiança súbita de que havia precisado para realizar o pedido fora embora com a desaprovação e isso refletia-se em sua cabisbaixa expressão.
 
 
---------------------------------------------------------------------------------------------------------------------------
+###Fim do Ponto Incidental###
 
 
 ##Gameshow##
-
-###PRÓLOGO###
 
 Após verem a desaprovação de sua família com o casamento, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discute e zomba dos jovens e do quão novos eles ainda são para o matrimônio. Para Forte aquela era hora: ele(a) precisava provar para seus parentes que ele(a) conseguia resolver isso sozinho. Sua afirmação como adulta(o) dependia agora desse matrimônio.
 
@@ -364,11 +350,14 @@ Forte, começa melosamente, tentando convencer sua(seu) parceiro(a):
 *-Tá bom, amor. Já que você insiste tanto... A gente vai entrar nesse gameshow!*
 
 
+###Ponto de Virada 1###
 
 E, assim, os dois decidem entrar no programa e tentar conseguir o dinheiro para o tão esperado casamento.
 
 
-###NO GAMESHOW###
+
+#ATO 2#
+
 
 
 O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. Aquele Gameshow era um programa já clássico dos domingos paulistas e que tinha como único objetivo entreter a audiência enquanto colocava dois casais para lutar pela chance de ter seu pagamento pago pela produção do programa.
@@ -634,9 +623,6 @@ E os dois casais saem juntos do set de filmagem, felizes carregando o cheque que
 ##Salão##
 
 
-###PRÓLOGO( Logo após o fim do Ato do Gameshow)###
-
-
 Os noivos saem felizes com a maleta de dinheiro e Ágil diz:
 
 -Agora, vamos organizar essa festa!
@@ -652,9 +638,6 @@ Forte diz:
 Forte:
 
 -*Vamos prá casa ver que opções temos.*
-
-
-###NA CASA###
 
 
 Chegando em casa, os dois voltam ao seu sofá sentam-se e pegam um jornal. Ao lê-lo, eles vão direto para a sessão CASAMENTO e veem a opção de quatro salões.
@@ -678,8 +661,6 @@ Forte vira-se para Ágil e diz:
 
 *-Vamos logo!*
 
-
-###NO CAMINHO PARA O SALÃO###
 
 
 Os noivos vão correndo até o salão, porém acabam precisando passar por diversos obstáculos nas ruas da cidade para chegar ao salão à tempo.
@@ -722,9 +703,6 @@ Ao abrirem a porta os dois se deparam com a tia de Forte olhando para eles com s
 Os dois então conseguem vencer a tia má de Forte e finalmente falar com a atendente
 
 
-###NO SALÃO###
-
-
 Eles finalmente conseguem entrar no salão e são logo atendidos por uma atendente que lhes diz:
 
 -*Foram vocês que ligaram hoje mais cedo?*
@@ -739,26 +717,16 @@ A atendente lhes diz:
 
 Os dois comemoram e, ao fim, saem do salão felizes.
 
-
-###EPÍLOGO###
-
-
 Eles encontram a tia, agora fraca e triste, lhes fala:
 
 -*Vocês não vão conseguir nada além disso!*
 
 E subitamente ela some sem deixar nenhum vestígio e o casal sai dali ainda feliz. 
 
-
+###Midpoint do roteiro###
 --------------------------------------------------------------------------------------------------------------------------
 
 ##Alfaiataria##
-
-
-
-###CALÇADA NA FRENTE DA LOJA###
-
-
 
 O casal anda pela calçada, os dois sorrindo a toa por terem chegado até ali.
 Ágil olha para Forte e diz:
@@ -779,8 +747,6 @@ Quando finalmente depois de longa caminhada chegam ao alfaiante, o Forte:
 -*É aqui!* - Diz o Forte quando chegam na frente de uma loja chamada Unravel. Alfaiataria antiga, mas bem cuidada. 
 
 
-
-###NA ALFAIATARIA###
 
 
 
@@ -805,9 +771,6 @@ Após escolherem as roupas vão para a entrada esperar o alfaiate preparar tudo
 
 -*Finalmente! o sonho se completando!* - diz Ágil olhando para o noivo, os dois sorrindo.
 
-
-
-###APÓS A TROCA DE ROUPAS###
 
 
 Um homem entra derrubando a porta, com lança chamas e coquetéis explosivos na mão
@@ -842,8 +805,6 @@ O alfaiate sai de sua sala de costura com as roupas do casamento.
 
 
 
-###FINAL###
-
 Ao fim, o casal se vê com o alfaiate caído aos seus pés derrotado, Ágil então o levanta e o coloca numa cadeira dizendo:
 
 -*Desculpa, a gente não queria quebrar a sua loja.*
@@ -862,12 +823,12 @@ Forte, olha-o e diz:
 E os dois passam a lhe ajudar a arrumar a loja.
 
 
+###(incluir Ponto de Virada 2)### - separação do casal.
+
 --------------------------------------------------------------------------------------------------------------------------
 
+
 ##Floricultura##
-
-###PRÓLOGO###
-
 
 Os dois saem da alfaiataria felizes pelo o que conseguiram, eles sabem que estão cada vez mais perto do casamento. Logo, Forte e Ágil saem alegres e Forte diz para Ágil:
 
@@ -900,8 +861,7 @@ Está bem, Tarzan.Vamos!
 Ambos saem para procurar as flores para o casamento.
 
 
-###FLORICULTURA###
-
+#ATO 3#
 
 
 Os dois chegam ás portas da floricultura, e entram no espaço tomado por plantas e com muitas prateleiras lotadas por flores e itens não identificados.
@@ -971,9 +931,6 @@ Neste momento, todas as plantas que antes estavam estáticas, tomam vida e vão 
 (Começam assim uma série de desafios  envolvendo as plantas e o casal tem de vence-los para conseguir sair dali)
 
 
-###FINAL###
-
-
 Os noivos vencem o último desafio e veem a dona caída ao chão perto deles, ela está mexendo nos vasos quebrados de suas amadas plantas, sua face suja de terra é triste e ela continua murmurando:
 
 
@@ -986,4 +943,4 @@ Forte e Ágil ignoram ela, vão até a prateleira e pegam a única planta que n�
 ##Casamento##
 
 
-(aqui será adicionado o conteúdo do texto referente ao ato)
+(aqui será adicionado o conteúdo do texto referente ao ato e ###CLIMAX DO ROTEIRO###)
