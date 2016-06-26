@@ -39,15 +39,6 @@ ________________________________________________________________________________
 --------------------------------------------------------------------------------------------------------------------------
 
 
-#O Roteiro Técnico#
-
-**Com o avanço do projeto, começamos a sentir a necessidade de abandonar o modelo de prosa clássica que vinhamos usando até então, para substituí-lo por um roteiro mais técnico utilizando os moldes de scripts cinematográficos, obviamente, removendo as referências à foco, câmeras, etc.**
-
-**O resultado corretamente formatado está disponível no celtx.com, porém adaptamos o formato para fazê-lo funcionar aqui no GitHub.** 
-
-[Leia aqui o roteiro técnico](https://github.com/MuvucaGames/MuvucaGame01/wiki/O-roteiro-t%C3%A9cnico)
-
-
 #O Roteiro em Imagens#
 
 
