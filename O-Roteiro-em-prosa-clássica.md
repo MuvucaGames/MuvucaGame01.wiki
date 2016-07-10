@@ -230,13 +230,18 @@ E nesse ponto, todos começam a rir e a debochar do jovem casal. E motivo de pia
 
 ##Gameshow##
 
-Após verem a desaprovação de sua família com o casamento, o casal passa o resto do jantar calado apenas um olhando pro outro enquanto a família discute e zomba dos jovens e do quão novos eles ainda são para o matrimônio. Para Forte aquela era hora: ele(a) precisava provar para seus parentes que ele(a) conseguia resolver isso sozinho. Sua afirmação como adulta(o) dependia agora desse matrimônio.
 
+Forte e Ágil apenas olham para seus familiares, eles riem e riem desaprovando o casal.
 
-Assim, o jantar se passa e após uma longa hora de constrangedoras histórias e discussões inúteis, todos os parentes haviam ido embora e o casal volta preocupado, porém confiantes de sua decisão e tristes para desaprovação, para casa, onde tentarão descansar e descobrir como conseguir aquela quantidade de dinheiro. 
+Na face de Ágil vê-se o desapontamento. A confiança que ele(a) tinha quando realizou o pedido, se dissolvia a medida que os risos dos familiares aumentavam.
 
+Apenas olhando um para o outro enquanto a família discute e zomba dos jovens e do quão novos eles eram para o matrimônio, Forte e Ágil apenas esperam pelo fim daquilo, só queriam sair daquele lugar. 
 
-Em sua casa, eles sentam-se no sofá em frente à TV e Ágil diz preocupado(a):
+Forte está quase que petrificada(o), ele(a) sabia que agora, toda a sua afirmação como adulta(o) responsável dependia daquele casamento. Forte quer mais do que nunca se casar e principalmente, agora, com o amor de sua vida.
+
+Por mais algumas horas o jantar se passou e somente quando todos os parentes haviam ido embora, o casal voltou para seu apartamento, preocupados com aquela situação. 
+
+Forte e Ágil chegam em sua, os dois moram juntos há algum tempo, eles sentam-se em seu sofá e conversam. Ágil diz preocupado(a) e com um ar de desânimo:
 
 
 *-E agora...Como que a gente vai conseguir pagar essa festa?*
@@ -259,7 +264,7 @@ Irritado(a) com a súbita indecisão de seu(sua) parceiro(a), Forte retruca:
 *-Mas, como assim? Agora você não quer mais casar?*
 
 
-Ágil, surpreso(a) responde:
+Ágil, surpreso(a) com a súbita irritação responde:
 
 
 *-Você sabe que não foi isso o que eu disse! Eu só acho que talvez seja muito cedo...*
@@ -271,13 +276,13 @@ Forte o(a) interrompe bruscamente:
 *-Amor, a gente já tá junto há quase 6 anos...*
 
 
-Ágil também o interrompe dizendo:
+Ágil também o(a) interrompe dizendo:
 
 
 *-Mas...E se a gente não estiver pronto?*
 
 
-Forte, rispido a(o) pergunta:
+Forte, rispido(a) a(o) pergunta:
 
 
 *-A gente se ama, não se ama?*
@@ -294,14 +299,16 @@ Forte a interrompe, categoricamente dizendo:
 
 *-Então, isso já é mais do que o necessário pra gente se casar*  
 
+
+O casal para a discussão e Forte pega o controle da da TV, liga-a e tenta escolher um canal.
  
-Forte, então, começa a mudar os canais na TV, encerrando a discussão com o silêncio de Ágil, buscando aquilo que fosse o mais entretenimento possível, até que chega em um canal onde um gameshow de casais está acontecendo comandado por um gordo e hiperativo apresentador que está dizendo:
+Forte, então, começa a mudar os canais na TV, encerrando a discussão com o silêncio de Ágil, buscando aquilo que fosse o mais entretível possível à eles, até que chega em um canal onde um gameshow de casais está acontecendo comandado por um gordo e hiperativo apresentador que está dizendo:
 
 
 *-Ai ai, é hora!! Quem vai ganhar 20 mil reais? É o casal da direita ou o casal da esquerda? Meu coração não aguenta, minha gente! Quem é que vai ganhar esta bolada?*
 
 
-Forte fica estupefato, a expressão em sua face muda, ele(a) vira-se para Ágil e diz:
+Forte fica estupefato, uma lâmpada acende em sua cabeça, ele(a) teve uma ideia, a expressão em sua face muda e ele(a) vira-se para Ágil dizendo:
 
 
 *-Eu tenho uma ideia!*
@@ -360,13 +367,13 @@ E, assim, os dois decidem entrar no programa e tentar conseguir o dinheiro para 
 
 
 
-O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. Aquele Gameshow era um programa já clássico dos domingos paulistas e que tinha como único objetivo entreter a audiência enquanto colocava dois casais para lutar pela chance de ter seu pagamento pago pela produção do programa.
+O casal aparece no programa em um cenário de Gameshow típico de TV aberta em pé com apenas um botão vermelho na sua frente. Aquele Gameshow já era um dos mais tradicionais programas dominicais paulistas e ali, seu único objetivo era entreter a audiência enquanto botava 2 casais para lutarem por um financiamento de seus casamentos..
 
 
-Junto com os protagonistas, está no programa um outro casal que vê-se na mesma situação que eles. Entre os dois, está um apresentador robusto usando um terno que mal cabe em seu corpo e um forte relógio marcante na mão.
+Junto com os protagonistas, está no programa um outro casal que vê-se na mesma situação que eles, Ligeiro e Sagaz. Entre os dois, está um apresentador robusto usando um terno que mal cabe em seu corpo e um forte relógio marcante na mão.
 
 
-Eles ouvem o diretor do programa começar a contagem para o começo da transmissão e dizer :
+Ao longe, os casais ouvem o diretor do programa começar a contagem para o início do programa, gritando:
 
 
 *-3*
@@ -381,67 +388,57 @@ Eles ouvem o diretor do programa começar a contagem para o começo da transmiss
 *-Ok! Estamos no ar!*
 
 
-O apresentador então começa a falar:
+Com o início do show, o apresentador então começa a falar:
 
 
 *-Boa tarde minha senhora e meu senhor aí de casa! Começamos mais um Amantes Desesperados e hoje nós temos dois casais que estão em pé de guerra, os dois concorrendo a uma bolada que pode mudar as suas vidas. Quem será que vai ganhar 20 mil reais hoje aqui ao vivo no nosso programa?*
 
-*-E agora, vamos à primeira prova do dia...*
+O apresentador faz uma pausa e continua:
+
+*-Mas antes,vamos aos comercias. É rapidinho, a gente já volta!*
 
 
-Nesse ponto, ele novamente para a câmera e diz:
+O diretor grita:
+
+*-E... corta!*
 
 
-*-Mas antes,vamos aos comercias. É rapidinho, a gente já volta*
+Em sua posição, Forte cochicha para Ágil aflito:
+
+*-Eu to nervoso/a amor, talvez a gente não devesse ter vindo.*
 
 
-E o diretor grita:
-
-
-*-E corta!*
-
-
-Forte, nervoso/a cochicha para Ágil:
-
-
-*-Eu to nervoso/a, talvez  a gente não devesse ter vindo.*
-
-
-Ágil diz:
-
+Ágil, lhe olha nos olhos e diz:
 
 *-A ideia de vir aqui foi sua, agora a gente vai ficar!*
- 
-
-Após a fala de Ágil, eles ouvem o diretor gritar ao fundo:
 
 
-*-E nós voltamos em:*
+O diálogo entre o casal é interrompido pelo diretor do programa que grita:
+
+*-E nós voltamos em 3, 2, 1!*
 
 
-*-3*
+A atenção volta-se para o apresentador e ele diz:
 
-
-*-2*
-
-
-*-1*
-
-
-Quando o diretor diz isso, o apresentador volta a cena dizendo:
-
-*-E nós estamos no ar novamente e agora sim, vamos à primeira prova do dia!*
+*-E nós estamos no ar novamente e É HORA: vamos à primeira prova do dia!*
 
 
 ###PROVA 1###
 
-*- Ai Ai! É hora!  Vamos lá !* diz o apresentador animado antes de apresentar a prova.
+O apresentador vai junto com os casais, guiando-os para o cenário da primeira prova.
 
+*- Ai Ai! É hora!  Vamos lá !* - diz o apresentador animado antes de apresentar a prova.
+
+O apresentador faz uma pausa e diz:
 
 *-(adicionar aqui a descrição que o personagem dá quanto à primeira prova)!*
 
 
-**(a prova se desenrola e aparentemente tudo ocorre bem para os protagonistas, porém, quando os dois chegam ao final da fase, Forte e Ágil descobrem que o casal rival havia chegado antes deles no local final da prova)**
+A prova então começa e Forte e Ágil parecem ter começado melhor, eles seguem contentes achando que estão conseguindo vencer a prova.
+
+
+Forte e Ágil chegam ao fim da prova, e surpresos encontram Ligeiro e Sagaz esperando a chegada dos dois. Forte e Ágil haviam perdido e perdido por uma grande diferença.
+
 
 O apresentador volta à cena, olha para câmera e diz:
 
@@ -457,10 +454,10 @@ O gordo host volta-se para a audiência e fala:
 A audiência vibra e contagiado o apresentador recomeça a fala:
 
 
-*-Antes de continuarmos vamos fazer um breakzinho. É rapidin*
+*-Que bom! Mas... antes de começarmos a prova 2, vamos fazer um breakzinho. É rapidinho!*
 
 
-Percebendo a entrada dos comerciais e vendo-se derrotados logo na primeira etapa do programa, os protagonistas se preocupam e Ágil vira-se para Forte dizendo:
+Percebendo a entrada dos comerciais e vendo-se derrotados logo na primeira etapa do programa, os protagonistas se preocupam e Ágil vira-se para Forte dizendo, triste e irritado:
 
 
 *-Caramba! Que porcaria! O que a gente vai fazer agora?*
@@ -484,7 +481,7 @@ Forte, novamente tentando acalmá-lo(a) diz:
 *-Amor, só fica calma(o)*
 
 
-Enquanto isso, o casal rival comemora em sua posição, os dois (Ligeiro e Sagaz), se abraçam felizes.
+Enquanto isso, o casal rival comemora em sua posição do outro lado do estúdio, Ligeiro e Sagaz se abraçam felizes.
 
 
 *-Parece que vai ser fácil, hein?* diz Ligeiro animadíssimo.
@@ -498,7 +495,14 @@ Enquanto isso, o casal rival comemora em sua posição, os dois (Ligeiro e Sagaz
 ###PROVA 2###  
 
 
-A segunda prova se desenrola, de forma que, rapidamente os protagonistas conseguem terminar a prova e a vencem de forma esmagadora.
+O diretor avisa que eles estão novamente no ar
+
+A voz do apresentador irrompe no ambiente dizendo:
+
+-*(apresenta a segunda com seus usuais bordões)*
+
+
+A segunda prova se desenrola, de forma que, rapidamente Forte e Ágil largam e passam a frente de Ligeiro e Sagaz, rapidamente concluindo a prova e alcançando o ponto final da fase.
 
 Com a vitória, o casal principal comemora e feliz dialoga:
 
@@ -509,7 +513,7 @@ Com a vitória, o casal principal comemora e feliz dialoga:
 *-Boa! É... talvez a gente tenha uma chance mesmo!* afirma o personagem Ágil.
 
 
-Do outro lado do estúdio, o casal rival, triste, conversa:
+Ao seu lado, o casal rival, triste, conversa:
 
 
 *-Que m****, era pra gente ter ganho essa prova* diz enraivecido Ligeiro.
@@ -518,10 +522,11 @@ Do outro lado do estúdio, o casal rival, triste, conversa:
 *-Amor, eu já disse, se a gente perder não tem problema, a gente pode ganhar* tenta acalmar Sagaz.
 
 
-Sem ter nada a ver com a felicidade dos casais, o apresentador recomeça seu programa
+Indiferente às reclamações dos participantes, o apresentador recomeça animado seu programa.
 
 *-Ai, ai meu coração não aguenta! É muita tensão nesses programas, mas...Acompanha comigo essa nova prova!* diz ele animado se movendo.
 
+O apresentador move-se alegre pelo cenário e diz:
 
 *-(o apresentador explica a prova 3)*  
 
@@ -532,20 +537,22 @@ Sem ter nada a ver com a felicidade dos casais, o apresentador recomeça seu pro
 As provas 3 e 4 seguem e claramente, o casal protagonista aparenta ser muito superior ao rival vencendo as duas provas com uma diferença exorbitante. Ao fim de cada uma das provas, os protagonistas comemoram e celebram sua vitória, porém Ágil sempre parece tentar controlar o entusiasmo de forte, como se prevendo que algo daria errado.
 
 
-Em contrapartida, Ligeiro e Sagaz, tristes, a cada derrota se entristecem e Ligeiro cada vez mais se desespera e Sagaz tenta acalmá-lo, porém sabe que a situação deles está ainda mais difícil.
+Do outro lado, Sagaz e Ligeiro, tristes a cada derrota se irritam e estressam cada vez mais e Ligeiro cada vez mais se desespera, tendo Sagaz sempre ali para lhe acalmar. Sagaz tentava de tudo para também a si própria, mas sabia que a situação deles era cada vez mais difícil. 
 
 
 
 ###PROVA 5 OU PROVA FINAL###
 
 
-Ao fim da prova 4(penúltima), o apresentador olha diretamente para a câmera e fala:
+Ao fim da prova 4(penúltima), o apresentador reaparece, olha diretamente para a câmera e fala:
 
 
 *-E parece que nós já temos um resultado preliminar meu povo... MAS... A próxima fase é nova, ela vale o TRIPLO, isso mesmo, o TRIPLO das outras...-olha para os casais- E vocês aí, não fiquem bravos comigo...Não fui eu, foi o diretor... Sem mais delongas-emposta a voz- VAMOS À PROVA FINAL!!* 
 
 
-A prova começa de forma acelerada, o casal rival tenta alucinadamente correr mais rápido para o resultado, aprova é divida em 2 partes e de forma rapidíssima, o casal rival alcança o fim da primeira parte antes dos protagonistas.
+A prova, rapidamente, começa de forma acelerada, Ligeiro e Sagaz tentam alucinadamente correr mais rápido que Forte e Ágil, Ligeiro e Sagaz sabem que aquela era a única chance deles de alcançar a vitória naquele gameshow. 
+
+A última prova, como sempre naquele programa era dividida em 2 partes e com seu esforço, Ligeiro e Sagaz alcançam o fim da primeira parte muito mais rapidamente que Forte e Ágil.
 
 
 *-Aí sim! Eu falei pra você que a gente ia conseguir! Nós ainda vamos ganhar isso* diz Sagaz alegre como nunca antes estava.
@@ -554,7 +561,7 @@ A prova começa de forma acelerada, o casal rival tenta alucinadamente correr ma
 *-Isso aí, finalmente! Eu sabia que a gente era melhor do que eles* responde Ligeiro, feliz como nunca antes.
 
 
-Ao lado deles, Ágil e Forte chegam atrasados ao mesmo ponto.
+Ao lado de Sagaz, chegando tristonhos atrasados, Forte e Ágil discutem.
 
 
 *-Que porcaria! Se a gente perder isso, a gente vai perder tudo! Meu deus, caramba e agora?* diz Ágil preocupado, beirando o desespero.
@@ -562,6 +569,7 @@ Ao lado deles, Ágil e Forte chegam atrasados ao mesmo ponto.
 
 
 *-Amor, calma! Escuta... se a gente não ganhar essa prova, a gente sai daqui sem nada! A gente precisa disso e a gente vai trabalhar JUNTO pra conseguir vencer... Você tá comigo nessa?* pergunta Forte, tentando motivar seu par.
+
 
 Um silêncio toma a ocasião até que Ágil diz:
 
@@ -575,16 +583,19 @@ O apresentador, logo, anuncia o começo da segunda parte da prova e os participa
 *-Eita...Eita...Eita...Vamos ter uma reviravolta? Será? Meu coração não aguenta meu povo! Será que é justo ou não?...Bom, vamos descobrir agora! Casais preparem-se! Vão!*
 
 
-O casal protagonista sai muito mais rápido, deixando seus concorrentes para trás e vai passando pelos obstáculos de forma que o casal rival não consegue acompanhá-los.
+Forte e Ágil saem correndo em disparada, deixando poeira para Ligeiro e Sagaz. Ligeiro e Sagaz veem sua vitória escapando de suas mãos a medida que Forte e ágil passam por seu lado.
+
+Dessa forma, Forte e Ágil alcançam o fim da prova e vencem, felizes, o concurso.
 
 
-Assim, os protagonistas vencem a etapa e chegam ao seu fim. O apresentador muito animado diz:
+Com o resultado definido, o apresentador muito animado diz:
 
 *-E nós temos um resultado...Com uma vitória ESMAGADORA, Ágil e Forte vencem a prova e levam para casa 20 MIL REAIS em certificados de barras de ouro que valem mais que dinheiro. Acompanha comigo, a felicidade desse casal!* -aponta para o casal vencedor e vai até eles. 
 
 
-E o ajudante de palco do programa entra no palco do programa carregando um cheque nas mãos e entrega para o casal vencedor o papel.Os dois alegres o recebem celebrando a vitória tão árdua que tiveram.
+O ajudante de palco entra no palco do programa carregando um cheque nas mãos e entrega o papel para os vencedores. Forte e Ágil recebem alegremente aquele cheque. Forte sabia o quanto havia batalhado por aquilo.
 
+Forte e Ágil comemoram muito, felizes por sua vitória. Papel picado cai do teto em homenagem a eles.
 
 Enquanto eles comemoram sua vitória e papel picado cai do teto, o casal rival vai saindo do set triste e cabisbaixo. Após muito comemorar, Ágil os vê e diz para Forte:
 
@@ -615,7 +626,7 @@ Sua rival diz:
 *-Sim, nós não achamos justo vocês se humilharem tanto quanto a gente e não levarem nada pra casa*
 
 
-E os dois casais saem juntos do set de filmagem, felizes carregando o cheque que haviam ganhado.
+E os dois casais saem juntos do set de filmagem, felizes carregando o cheque que haviam ganho naquele curioso Gameshow.
 
 
 --------------------------------------------------------------------------------------------------------------------------
