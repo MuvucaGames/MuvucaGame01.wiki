@@ -8,7 +8,9 @@
 ###Mas, espera aí... Você não sabe o que é a Muvuca Games?###
 
 
-*Imagine um monte de gente unida para a construção de games? Sim! Essa é a ideia que partiu da peculiar mente de __Diogo Braga__ (IndieDi! e MRG): __A Muvuca Games__, uma comunidade de colaboradores que se juntaram por um objetivo: __Desenvolver jogos!__*... [Continue Lendo](https://github.com/MuvucaGames/MuvucaGame01/wiki/Sobre-a-Muvuca-Games)
+*A Muvuca Games foi criada em 2015, pelo Diogo Braga, o Didi Braguinha através do Indiedi, e é uma comunidade de jogadores e desenvolvedores que tem um objetivo em comum: desenvolver um jogo colaborativamente.*
+
+*Desde o primeiro [vídeo](https://www.youtube.com/watch?v=X-tSJpcoHlE) de apresentação do projeto, o objetivo da Muvuca Games tem sido desenvolver games em grupo, mas não como uma desenvolvedora qualquer, o objetivo da Muvuca Games vai muito além de apenas desenvolver jogos.*... [Continue Lendo](https://github.com/MuvucaGames/MuvucaGame01/wiki/Sobre-a-Muvuca-Games)
 
 
 *Hoje, a Muvuca Games está desenvolvendo o seu primeiro jogo: __A Tale of Two Hearts__*
